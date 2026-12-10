@@ -1,0 +1,520 @@
+cod,den,com,prov,ind,tip,sito,soc
+SSAA820079,ESPORLATU,ESPORLATU,SASSARI,VIA SAN FILIPPO 1,SCUOLA INFANZIA,https://www.ics-bono.edu.it/,
+CAAA848101,SAN VITTORIO EX ESMAS TUILI,TUILI,MEDIO CAMPIDANO,Non Disponibile,SCUOLA INFANZIA,https://www.istitutocomprensivovillamar.com,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivovillamar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivovillamar.com', "
+SSAA84303T,SORSO - MAROGNA,SORSO,SASSARI,VIA TIZIANO 1,SCUOLA INFANZIA,https://www.icsorso.edu.it/,
+CAAA895036,VIA I MAGGIO INFANZIA,VILLACIDRO,MEDIO CAMPIDANO,VIA NAZIONALE 337,SCUOLA INFANZIA,https://www.iclorudessi.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61571388553921
+NUAA869025,TORTOLI' - VIALE ARBATAX,TORTOLI',OGLIASTRA,VIALE ARBATAX 1,SCUOLA INFANZIA,https://www.ics1tortoli.edu.it/,Instagram: https://www.instagram.com/isti.tutocomprensivo1ditortoli
+SSAA833026,VIA CARDUCCI LA MADDALENA,LA MADDALENA,GALLURA NORD-EST SARDEGNA,VIA CARDUCCI LA MADDALENA,SCUOLA INFANZIA,https://www.ic-lamaddalena.edu.it/,
+CAAA830019,VIA SICILIA ( SENORBI'),SENORBI',CAGLIARI,LOCALITA' SIMIERI S.N.C.,SCUOLA INFANZIA,https://www.comprensivosenorbi.edu.it/,
+SSAA812014,SCUOLA INFANZIA PUTIFIGARI,VILLANOVA MONTELEONE,SASSARI,VIA CHIESA,SCUOLA INFANZIA,https://www.icvillanovam.edu.it/,
+SSAA839047,SAN GIUSEPPE - SASSARI,SASSARI,SASSARI,VIA ENRICO COSTA 63 - SASSARI,SCUOLA INFANZIA,https://www.icfarina-sangiuseppe.edu.it/,
+CAAA8AB02R,SCUOLA INFANZIA NURALLAO,NURALLAO,CAGLIARI,VIA SAN MONTE,SCUOLA INFANZIA,https://www.istitutocomprensivoisili.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoisili.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoisili.edu.it', "
+SSAA812025,SCUOLA INFANZIA VILLANOVA MONT,VILLANOVA MONTELEONE,SASSARI,VIA MONTESSORI 1,SCUOLA INFANZIA,https://www.icvillanovam.edu.it/,
+CAAA8AA021,SC. INFANZIA VIA FADDA,QUARTU SANT'ELENA,CAGLIARI,VIA FADDA 4,SCUOLA INFANZIA,https://www.ic5quartu.edu.it/,
+SSAA855023,VIA CATALOCCHINO - SASSARI,SASSARI,SASSARI,VIA CATALOCCHINO,SCUOLA INFANZIA,https://www.icpasqualetolass.it/,
+CAAA83901Q,VIA TRENTO (SANLURI),SANLURI,MEDIO CAMPIDANO,VIA TRENTO,SCUOLA INFANZIA,https://www.istitutocomprensivosanluri.edu.it/,Facebook: https://www.facebook.com/comprensivosanluri ; Instagram: https://www.instagram.com/icsanlurieserrenti
+SSAA84201X,DE AMICIS,PORTO TORRES,SASSARI,VIA AZUNI,SCUOLA INFANZIA,https://www.ic2portotorres.edu.it/,
+NUAA87401G,NUORO 2 - ISTIRITTA,NUORO,NUORO,VIA ISTIRITTA,SCUOLA INFANZIA,https://www.ic2nuoro.edu.it/,
+CAAA82001P,SCUOLA INFANZIA STATALE,CARLOFORTE,SULCIS IGLESIENTE,LOCALITA PIANA SUD,SCUOLA INFANZIA,https://comprensivocarloforte.it/,
+CAAA8AE017,"""SU DE CANELLES""",SELARGIUS,CAGLIARI,VIA EMILIO LUSSU,SCUOLA INFANZIA,https://www.comprensivoselargius1.edu.it/,Facebook: https://www.facebook.com/ICSelargius1 ; Instagram: https://www.instagram.com/ic.selargius_1
+SSAA84003A,"SC. INFANZIA ""MARCELLO MASTINO""",TEMPIO PAUSANIA,GALLURA NORD-EST SARDEGNA,VIA PORRINO - TEMPIO,SCUOLA INFANZIA,https://www.comprensivotempio.edu.it/,
+CAAA81803R,VIA AMENDOLA (GONNESA),GONNESA,SULCIS IGLESIENTE,VIA AMENDOLA,SCUOLA INFANZIA,https://comprensivoangius.edu.it/,
+CAAA808036,VIA CAVALLOTTI I (ARBUS),ARBUS,MEDIO CAMPIDANO,VIA CAVALLOTTI,SCUOLA INFANZIA,https://icgonnosfanadiga.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='icgonnosfanadiga.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='icgonnosfanadiga.edu.it', port=443): Failed to res"
+SSAA825049,FRAZ. BERCHIDEDDU,OLBIA,GALLURA NORD-EST SARDEGNA,VIA NAZIONALE,SCUOLA INFANZIA,https://www.icloiri.edu.it/,
+CAAA8AN017,PIAZZA PITAGORA,CAGLIARI,CAGLIARI,VIA ARCHIMEDE SNC,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+SSAA820013,"BONO-""SANTA CATERINA""",BONO,SASSARI,VIA CAV.VITT.VENETO 1 - BONO,SCUOLA INFANZIA,https://www.ics-bono.edu.it/,
+CAAA8AE039,VIA DANTE,SELARGIUS,CAGLIARI,VIA DANTE,SCUOLA INFANZIA,https://www.comprensivoselargius1.edu.it/,Facebook: https://www.facebook.com/ICSelargius1 ; Instagram: https://www.instagram.com/ic.selargius_1
+CAAA87701E,ZONA MONTE CRESIA(SANT'ANTIOCO),SANT'ANTIOCO,SULCIS IGLESIENTE,ZONA MONTE CRESIA(S.ANTIOCO),SCUOLA INFANZIA,https://www.icsantantiococalasetta.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icsantantiococalasetta.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icsantantiococalasetta.gov.it', port"
+ORAA829037,VIA ROMA TERRALBA,TERRALBA,ORISTANO,VIA ROMA 239,SCUOLA INFANZIA,https://www.istitutocomprensivoterralba.edu.it/,
+CAAA8AC01G,SCUOLA INFANZIA NURRI,NURRI,CAGLIARI,VIA CONVENTO,SCUOLA INFANZIA,https://www.comprensivonurri.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61586376605966
+CAAA8AB01Q,SCUOLA INFANZIA ISILI,ISILI,CAGLIARI,VIA EUROPA,SCUOLA INFANZIA,https://www.istitutocomprensivoisili.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoisili.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoisili.edu.it', "
+CAAA8AB061,SCUOLA INFANZIA NURAGUS,NURAGUS,CAGLIARI,VIA ROMA,SCUOLA INFANZIA,https://www.istitutocomprensivoisili.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoisili.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoisili.edu.it', "
+SSAA84801V,OZIERI RIONE CARMELO,OZIERI,SASSARI,VIA CARMELO,SCUOLA INFANZIA,https://www.icozieri.edu.it/,
+CAAA885111,SCUOLA INFANZIA ARMUNGIA,ARMUNGIA,CAGLIARI,Non Disponibile,SCUOLA INFANZIA,https://www.icgerrei.edu.it/,
+SSAA85105V,INFANZIA VIZILIU,SASSARI,SASSARI,VIA VIZILIU,SCUOLA INFANZIA,https://iclipunti.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoLiPunti
+CAAA82802A,SCUOLA MATERNA ST. GUAMAGGIORE,GUAMAGGIORE,CAGLIARI,VIA IV NOVEMBRE,SCUOLA INFANZIA,https://www.comprensivoguasila.it/,Facebook: https://www.facebook.com/profile.php?id=100086183356283 ; Instagram: https://www.instagram.com/ic_gaetanocima_guasila
+NUAA87505G,NUORO 3 - VIA TEMPIO,NUORO,NUORO,VIA TEMPIO,SCUOLA INFANZIA,https://www.ic3nuoro.edu.it/,
+SSAA811029,SCUOLA INFANZIA DI SEDINI,SEDINI,SASSARI,VIA ASILO,SCUOLA INFANZIA,https://iccastelsardo.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='iccastelsardo.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='iccastelsardo.gov.it', port=443): Failed to resolve '"
+SSAA84504E,FRAZ. S.MARIA LA PALMA,ALGHERO,SASSARI,VIA ZIRRA - FRAZ. S. MARIA LA PALMA,SCUOLA INFANZIA,https://istitutocomprensivo3alghero.edu.it/,
+SSAA849093,V.PERTINI-V.BERLINGUER -SASSARI,SASSARI,SASSARI,VIA BERLINGUER - SASSARI,SCUOLA INFANZIA,https://www.icmonteroselloaltoss.edu.it/,Facebook: https://www.facebook.com/icmonteroselloalto
+CAAA895047,VIA CAVOUR INFANZIA,VILLACIDRO,MEDIO CAMPIDANO,VIA CAVOUR 1,SCUOLA INFANZIA,https://www.iclorudessi.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61571388553921
+NUAA87503D,NUORO 3 - VIA FUNTANA BUDDIA,NUORO,NUORO,VIA FUNTANA BUDDIA,SCUOLA INFANZIA,https://www.ic3nuoro.edu.it/,
+CAAA882045,VIA BONARIA,QUARTU SANT'ELENA,CAGLIARI,VIA BONARIA,SCUOLA INFANZIA,https://www.icporcusatta.edu.it/,
+NUAA87504E,NUORO 3 - VIA IGLESIAS,NUORO,NUORO,VIA IGLESIAS 33,SCUOLA INFANZIA,https://www.ic3nuoro.edu.it/,
+SSAA84005C,AGGIUS - REG.NE COLTIS,AGGIUS,GALLURA NORD-EST SARDEGNA,VIA COLTIS 17 - AGGIUS,SCUOLA INFANZIA,https://www.comprensivotempio.edu.it/,
+CAAA81802Q,TRAV. NAPOLI (PORTOSCUSO),PORTOSCUSO,SULCIS IGLESIENTE,VIA PORTOPAGLIETTO,SCUOLA INFANZIA,https://comprensivoangius.edu.it/,
+NUAA86704G,LEI,LEI,NUORO,VIA BRIGATA SASSARI,SCUOLA INFANZIA,https://www.binnadalmasso.edu.it/,
+SSAA84004B,S.GIUSEPPE - TEMPIO,TEMPIO PAUSANIA,GALLURA NORD-EST SARDEGNA,VIA BELLUNO 6 - TEMPIO,SCUOLA INFANZIA,https://www.comprensivotempio.edu.it/,
+ORAA82202B,GHILARZA - VIA 16 MARZO,GHILARZA,ORISTANO,VIA 16 MARZO,SCUOLA INFANZIA,https://www.istitutocomprensivoghilarza.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoghilarza.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoghilarza.edu"
+SSAA849082,VIA ARDARA - SASSARI,SASSARI,SASSARI,VIA ARDARA - SASSARI,SCUOLA INFANZIA,https://www.icmonteroselloaltoss.edu.it/,Facebook: https://www.facebook.com/icmonteroselloalto
+NUAA869014,TORTOLI' - VIA ORISTANO,TORTOLI',OGLIASTRA,VIA ORISTANO 1,SCUOLA INFANZIA,https://www.ics1tortoli.edu.it/,Instagram: https://www.instagram.com/isti.tutocomprensivo1ditortoli
+NUAA870018,LOTZORAI - VIA DANTE,LOTZORAI,OGLIASTRA,VIA DANTE,SCUOLA INFANZIA,https://www.ic2tortoli.edu.it/,
+SSAA82009B,"SCUOLA INFANZIA ""SAN GIUSEPPE""",BENETUTTI,SASSARI,VIA MARCONI 5 - BENETUTTI,SCUOLA INFANZIA,https://www.ics-bono.edu.it/,
+CAAA82502V,SCUOLA INFANZIA SANTADI,SANTADI,SULCIS IGLESIENTE,VIA RISORGIMENTO,SCUOLA INFANZIA,https://icsantadi.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivosantadinarcao
+CAAA895014,VIA FARINA INFANZIA,VILLACIDRO,MEDIO CAMPIDANO,VIA TOGLIATTI 2,SCUOLA INFANZIA,https://www.iclorudessi.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61571388553921
+CAAA8AB04V,SCUOLA INFANZIA ESCOLCA,ESCOLCA,CAGLIARI,VIA SANT'ANTONIO 1,SCUOLA INFANZIA,https://www.istitutocomprensivoisili.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoisili.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoisili.edu.it', "
+CAAA87102L,VIA S. CATERINA (CARBONIA),CARBONIA,SULCIS IGLESIENTE,VIA S. CATERINA,SCUOLA INFANZIA,https://comprensivosatta.edu.it/,
+NUAA87402L,NUORO 2 - VIA TRENTO,NUORO,NUORO,VIA TRENTO,SCUOLA INFANZIA,https://www.ic2nuoro.edu.it/,
+CAAA894029,JURIJ GAGARIN,SESTU,CAGLIARI,VIA GAGARIN 26,SCUOLA INFANZIA,https://www.icsestu.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoSestu ; YouTube: https://www.youtube.com/channel/UCcM1ND5trJThga-mlOKoV-A
+ORAA82201A,GHILARZA CENTRO,GHILARZA,ORISTANO,VIA ALGHERO,SCUOLA INFANZIA,https://www.istitutocomprensivoghilarza.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoghilarza.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoghilarza.edu"
+ORAA82101E,ALES CENTRO,CURCURIS,ORISTANO,VIA ASSUNTA N.2,SCUOLA INFANZIA,https://istitutocomprensivodiales.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivoales5352 ; Instagram: https://www.instagram.com/ic_alesnonsiferma
+CAAA895025,VIA MELIS INFANZIA,VILLACIDRO,MEDIO CAMPIDANO,VIA G.B. MELIS 7,SCUOLA INFANZIA,https://www.iclorudessi.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61571388553921
+CAAA887015,SERRA PERDOSA(IGLESIAS),IGLESIAS,SULCIS IGLESIENTE,RIONE SERRA PERDOSA,SCUOLA INFANZIA,https://www.icnivolaiglesias.edu.it/,Facebook: https://www.facebook.com/icnivolaiglesias ; Instagram: https://www.instagram.com/icnivola
+SSAA85106X,INFANZIA VILLA GORIZIA,SASSARI,SASSARI,VIA DE MARTINI,SCUOLA INFANZIA,https://iclipunti.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoLiPunti
+ORAA81902G,MOGORO,MOGORO,ORISTANO,VIA GRAZIA DELEDDA 9,SCUOLA INFANZIA,https://www.icmogoro.edu.it/,Facebook: https://www.facebook.com/61564982073987 ; Instagram: https://www.instagram.com/stories/istituto.comprensivo.mogoro/3448354275765439769
+CAAA033096,COLLODI,SESTU,CAGLIARI,VIA OTTAVIANO AUGUSTO,SCUOLA INFANZIA,https://www.primocircolosgboscosestu.edu.it/,Facebook: https://www.facebook.com/primocircolosestu
+ORAA82206G,PAULILATINO,PAULILATINO,ORISTANO,VIA GRAZIA DELEDDA,SCUOLA INFANZIA,https://www.istitutocomprensivoghilarza.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoghilarza.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoghilarza.edu"
+SSAA02510N,PORTO ROTONDO,OLBIA,GALLURA NORD-EST SARDEGNA,PIAZZA QUADRA - PORTO ROTONDO,SCUOLA INFANZIA,https://www.ddprimocircoloolbia.edu.it/,
+NUAA86803A,ORGOSOLO - VIA CARDUCCI,ORGOSOLO,NUORO,VIA CARDUCCI,SCUOLA INFANZIA,https://www.icoliena.edu.it/,Facebook: https://www.facebook.com/p/Istituto-Comprensivo-di-Oliena-NU-100066760441735
+NUAA82301P,ORANI - VIA REPUBBLICA,ORANI,NUORO,VIA REPUBBLICA,SCUOLA INFANZIA,https://www.scuoleorani.edu.it/,
+ORAA823038,SIMAXIS STATALE,SIMAXIS,ORISTANO,Non Disponibile,SCUOLA INFANZIA,https://www.icsimaxis-villaurbana.edu.it/,Facebook: https://www.facebook.com/search/top
+ORAA81205X,BARATILI SAN PIETRO,BARATILI SAN PIETRO,ORISTANO,VIA BERIAGAS,SCUOLA INFANZIA,https://www.icsanveromilis.edu.it/,
+NUAA87404P,NUORO 1 - VIA SANT'ONOFRIO,NUORO,NUORO,VIA SANT'ONOFRIO11,SCUOLA INFANZIA,https://www.ic2nuoro.edu.it/,
+NUAA86005T,GAIRO - VIA SARDEGNA,GAIRO,OGLIASTRA,VIA SARDEGNA,SCUOLA INFANZIA,https://www.istitutocomprensivojerzu.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivojerzu.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivojerzu.edu.it', "
+CAAA873017,VIA PIRIA,QUARTUCCIU,CAGLIARI,VIA PIRIA,SCUOLA INFANZIA,https://istitutocomprensivoquartucciu.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063962265463&locale=it_IT ; Instagram: https://www.instagram.com/icermannocortis
+CAAA8AB094,SCUOLA INFANZIA SIURGUSDONIGALA,SIURGUS DONIGALA,CAGLIARI,VIA GIOVANNI XXIII N. 10,SCUOLA INFANZIA,https://www.istitutocomprensivoisili.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoisili.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoisili.edu.it', "
+ORAA81901E,SCUOLA INFANZIA -GONNOSTRAMATZA,GONNOSTRAMATZA,ORISTANO,VIA SARAGAT,SCUOLA INFANZIA,https://www.icmogoro.edu.it/,Facebook: https://www.facebook.com/61564982073987 ; Instagram: https://www.instagram.com/stories/istituto.comprensivo.mogoro/3448354275765439769
+CAAA8AB083,SCUOLA INFANZIA GESICO,GESICO,CAGLIARI,VIA PONTE NUOVO N. 3,SCUOLA INFANZIA,https://www.istitutocomprensivoisili.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoisili.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoisili.edu.it', "
+NUAA865084,AUSTIS - VIA ROMA,AUSTIS,NUORO,VIA ROMA,SCUOLA INFANZIA,https://www.comprensivoatzara.edu.it/,
+CAAA890033,VIA PERRA,SINNAI,CAGLIARI,VIA DELL'OLEIFICIO,SCUOLA INFANZIA,https://www.icsinnaiunodue.edu.it/,YouTube: https://www.youtube.com/channel/UChQia78bVaBEKEHldCVsyrw
+ORAA823027,OLLASTRA,OLLASTRA,ORISTANO,VIA LAMARMORA N78,SCUOLA INFANZIA,https://www.icsimaxis-villaurbana.edu.it/,Facebook: https://www.facebook.com/search/top
+SSAA849071,-,SASSARI,SASSARI,Non Disponibile,SCUOLA INFANZIA,https://www.icmonteroselloaltoss.edu.it/,Facebook: https://www.facebook.com/icmonteroselloalto
+CAAA807018,VIA GARIBALDI (MARACALAGONIS),MARACALAGONIS,CAGLIARI,VIA GARIBALDI,SCUOLA INFANZIA,https://icmaracalagonis.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61554165147908
+CAAA82804C,SCUOLA MATERNA ST. PIMENTEL,PIMENTEL,CAGLIARI,VIA MURATORI,SCUOLA INFANZIA,https://www.comprensivoguasila.it/,Facebook: https://www.facebook.com/profile.php?id=100086183356283 ; Instagram: https://www.instagram.com/ic_gaetanocima_guasila
+SSAA83803A,Q.RE S.ORSOLA - SASSARI,SASSARI,SASSARI,Q.RE S.ORSOLA - SASSARI,SCUOLA INFANZIA,https://www.iclattedolceagro.edu.it/,
+CAAA8AK01Q,POGGIO DEI PINI (CAPOTERRA),CAPOTERRA,CAGLIARI,POGGIO DEI PINI,SCUOLA INFANZIA,https://www.istitutocomprensivo2selargius.edu.it/,Facebook: https://www.facebook.com/people/Ic2selargius/61565405282742 ; Instagram: https://www.instagram.com/ic2selargius
+NUAA865073,TETI - VIA MAZZINI,TETI,NUORO,VIA MAZZINI,SCUOLA INFANZIA,https://www.comprensivoatzara.edu.it/,
+CAAA845046,INFANZIA DOMUS DE MARIA,DOMUS DE MARIA,CAGLIARI,PIAZZA IS ARGIOLAS,SCUOLA INFANZIA,https://www.comprensivopula.edu.it/,
+CAAA87606X,BARBUSI CARBONIA,CARBONIA,SULCIS IGLESIENTE,VIA S. M. DELLE GRAZIE,SCUOLA INFANZIA,https://www.deleddapascolicarbonia.edu.it/,
+SSAA02506C,Q.RE POLTU CUADU - OLBIA,OLBIA,GALLURA NORD-EST SARDEGNA,VIA MODENA,SCUOLA INFANZIA,https://www.ddprimocircoloolbia.edu.it/,
+CAAA86301L,VIA MACHIAVELLI,SAN GAVINO MONREALE,MEDIO CAMPIDANO,VIA MACHIAVELLI,SCUOLA INFANZIA,https://www.icsangavino.edu.it/,
+CAAA88507Q,VIA PILIA (GONI),GONI,CAGLIARI,VIA PILIA,SCUOLA INFANZIA,https://www.icgerrei.edu.it/,
+SSAA84905V,SCUOLA OSPEDALIERA - SASSARI,SASSARI,SASSARI,VIALE SAN PIETRO - SASSARI,SCUOLA INFANZIA,https://www.icmonteroselloaltoss.edu.it/,Facebook: https://www.facebook.com/icmonteroselloalto
+SSAA803019,SANTA TERESA GALLURA,SANTA TERESA GALLURA,GALLURA NORD-EST SARDEGNA,VIA DON FRANCESCO TEDDE,SCUOLA INFANZIA,https://www.icmagnonsantateresagallura.edu.it/,
+CAAA8AB03T,SCUOLA INFANZIA GERGEI,GERGEI,CAGLIARI,VIA RESISTENZA 1,SCUOLA INFANZIA,https://www.istitutocomprensivoisili.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoisili.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoisili.edu.it', "
+SSAA85103R,FRAZ. LI PUNTI - VIA CAMBONI,SASSARI,SASSARI,VIA CAMBONI,SCUOLA INFANZIA,https://iclipunti.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoLiPunti
+SSAA841014,F. FIGARI,PORTO TORRES,SASSARI,VIA BALAI,SCUOLA INFANZIA,https://www.comprensivo1portotorres.edu.it/,
+SSAA84402L,ASFODELO - ALGHERO,ALGHERO,SASSARI,VIA XXIV MAGGIO - ALGHERO,SCUOLA INFANZIA,https://www.istitutocomprensivo1alghero.edu.it/,
+CAAA8AF035,SAN NICOLO',SELARGIUS,CAGLIARI,VIA CANOVA,SCUOLA INFANZIA,https://www.istitutocomprensivo2selargius.edu.it/,Facebook: https://www.facebook.com/people/Ic2selargius/61565405282742 ; Instagram: https://www.instagram.com/ic2selargius
+CAAA83003B,MADONNA DI FATIMA BARRALI,BARRALI,CAGLIARI,VIA TRENTO S.N.C.,SCUOLA INFANZIA,https://www.comprensivosenorbi.edu.it/,
+CAAA825052,FRAZ. TERRASEO (NARCAO),NARCAO,SULCIS IGLESIENTE,FRAZIONE TERRASEO,SCUOLA INFANZIA,https://icsantadi.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivosantadinarcao
+CAAA8AK03T,CORTE PISCEDDA (CAPOTERRA),CAPOTERRA,CAGLIARI,CORTE PISCEDDA,SCUOLA INFANZIA,https://www.istitutocomprensivo2selargius.edu.it/,Facebook: https://www.facebook.com/people/Ic2selargius/61565405282742 ; Instagram: https://www.instagram.com/ic2selargius
+NUAA865062,TIANA - VICO NAZIONALE,TIANA,NUORO,VICO NAZIONALE 3,SCUOLA INFANZIA,https://www.comprensivoatzara.edu.it/,
+ORAA803055,NUGHEDU S.VITTORIA,NUGHEDU SANTA VITTORIA,ORISTANO,VIA MARCONI,SCUOLA INFANZIA,https://www.comprensivosamugheo.edu.it/,
+SSAA85703Q,OSILO - VIA BRIGATA SASSARI,OSILO,SASSARI,OSILO - VIA BRIGATA SASSARI,SCUOLA INFANZIA,https://www.icpertinibiasisassari.edu.it/,Facebook: https://www.facebook.com/ICPertiniBiasi
+CAAA8AL01G,VIA CAPRERA (CAPOTERRA),CAPOTERRA,CAGLIARI,VIA CAPRERA,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+CAAA824078,GIBA,GIBA,SULCIS IGLESIENTE,VIA VILLARIOS N. 21,SCUOLA INFANZIA,https://www.icsuergiu.it/,
+ORAA82207L,DOMUSNOVAS CANALES,NORBELLO,ORISTANO,VIA MONS. CORRIAS,SCUOLA INFANZIA,https://www.istitutocomprensivoghilarza.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoghilarza.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoghilarza.edu"
+NUAA87902Q,SINISCOLA - SA SEDDA,SINISCOLA,NUORO,VIA SARCIDANO,SCUOLA INFANZIA,https://www.icsiniscola2.edu.it/,
+NUAA87003A,TORTOLI' - VIA FRUGONI,TORTOLI',OGLIASTRA,VIA FRUGONI,SCUOLA INFANZIA,https://www.ic2tortoli.edu.it/,
+NUAA84104B,POSADA - INFANZIA,POSADA,NUORO,VIA VITTORIO VENETO 1,SCUOLA INFANZIA,https://www.ictorpe.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ictorpe.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ictorpe.it', port=443): Failed to resolve 'www.ictorpe."
+SSAA83804B,VIA GESSI - SASSARI,SASSARI,SASSARI,VIA R. GESSI,SCUOLA INFANZIA,https://www.iclattedolceagro.edu.it/,
+SSAA80303B,AGLIENTU,AGLIENTU,GALLURA NORD-EST SARDEGNA,VIA TRENTINO N.45,SCUOLA INFANZIA,https://www.icmagnonsantateresagallura.edu.it/,
+CAAA8AK02R,VIA CESARE BATTISTI (CAPOTERRA),CAPOTERRA,CAGLIARI,VIA BATTISTI,SCUOLA INFANZIA,https://www.istitutocomprensivo2selargius.edu.it/,Facebook: https://www.facebook.com/people/Ic2selargius/61565405282742 ; Instagram: https://www.instagram.com/ic2selargius
+CAAA889051,VIA PULLO(IGLESIAS),IGLESIAS,SULCIS IGLESIENTE,VIA CRISPI,SCUOLA INFANZIA,https://www.comprensivoallori.edu.it/,
+NUAA82302Q,ONIFERI - VIA NAZIONALE,ONIFERI,NUORO,VIA NAZIONALE,SCUOLA INFANZIA,https://www.scuoleorani.edu.it/,
+SSAA83002P,"SC.INFANZIA ""S.MATTIOLI"" -MONTI",MONTI,GALLURA NORD-EST SARDEGNA,VIA MONTESSORI 11,SCUOLA INFANZIA,https://www.icmonti.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icmonti.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icmonti.gov.it', port=443): Failed to resolve 'www."
+CAAA824067,VIA SALAZAR (PISCINAS),PISCINAS,SULCIS IGLESIENTE,VIA SALAZAR9,SCUOLA INFANZIA,https://www.icsuergiu.it/,
+CAAA84204P,RIONE S.GIUSEPPE,SILIQUA,CAGLIARI,VIA MATTEOTTI,SCUOLA INFANZIA,https://www.comprensivodecimoputzu.edu.it/,
+SSAA85302B,VIA RINAGGIU,SAN TEODORO,GALLURA NORD-EST SARDEGNA,VIA RINAGGIU,SCUOLA INFANZIA,https://www.icbudoni.edu.it/,
+CAAA879016,INFANZIA VIA CAPO D'ORSO,MONSERRATO,CAGLIARI,VIA CAPO D'ORSO,SCUOLA INFANZIA,https://www.istitutocomprensivomonserrato.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100088210637458
+CAAA887026,CAMPO ROMANO (IGLESIAS),IGLESIAS,SULCIS IGLESIENTE,VIA BRESCIA,SCUOLA INFANZIA,https://www.icnivolaiglesias.edu.it/,Facebook: https://www.facebook.com/icnivolaiglesias ; Instagram: https://www.instagram.com/icnivola
+NUAA83003X,SCUOLA INFANZIA GALTELLI',GALTELLI',NUORO,VIA NAZIONALE,SCUOLA INFANZIA,https://www.icsorodelitala.edu.it/,
+CAAA88901R,VIA G.DELEDDA(IGLESIAS),IGLESIAS,SULCIS IGLESIENTE,VIA G.DELEDDA,SCUOLA INFANZIA,https://www.comprensivoallori.edu.it/,
+NUAA86703E,BIRORI - VIA VITT. EMANUELE,BIRORI,NUORO,VIA VITTORIO EMANUELE,SCUOLA INFANZIA,https://www.binnadalmasso.edu.it/,
+CAAA87702G,MARIA BAMBINA EX ESMAS,SANT'ANTIOCO,SULCIS IGLESIENTE,VIA LAZIO,SCUOLA INFANZIA,https://www.icsantantiococalasetta.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icsantantiococalasetta.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icsantantiococalasetta.gov.it', port"
+CAAA88403Q,COLLODI (GUSPINI),GUSPINI,MEDIO CAMPIDANO,VIA GIARDINI,SCUOLA INFANZIA,https://www.istitutocomprensivoguspini.edu.it/,
+CAAA87604T,VIA LIGURIA(CARBONIA),CARBONIA,SULCIS IGLESIENTE,VIA LIGURIA,SCUOLA INFANZIA,https://www.deleddapascolicarbonia.edu.it/,
+SSAA80002V,ERULA,ERULA,SASSARI,VIA WALTER FRAU,SCUOLA INFANZIA,https://www.ic-perfugas.edu.it/,
+CAAA83302T,OLIA SPECIOSA (CASTIADAS),CASTIADAS,CAGLIARI,OLIA SPECIOSA,SCUOLA INFANZIA,https://www.icvillasimius.it/,
+CAAA825041,SCUOLA INFANZIA RIO MURTAS,NARCAO,SULCIS IGLESIENTE,VIA EUROPA,SCUOLA INFANZIA,https://icsantadi.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivosantadinarcao
+NUAA88001V,FONNI - SCUOLA INFANZIA STATALE,FONNI,NUORO,VIA MANNIRONI,SCUOLA INFANZIA,https://www.icfonni.edu.it/,
+SSAA83004R,OSCHIRI - VIA SEGNI,OSCHIRI,GALLURA NORD-EST SARDEGNA,VIA SEGNI - OSCHIRI,SCUOLA INFANZIA,https://www.icmonti.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icmonti.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icmonti.gov.it', port=443): Failed to resolve 'www."
+CAAA879049,INFANZIA VIA MONTE ARQUERI',MONSERRATO,CAGLIARI,VIA MONTE ARQUERI',SCUOLA INFANZIA,https://www.istitutocomprensivomonserrato.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100088210637458
+CAAA874013,PIAZZA SANTA GIUSTA (UTA),UTA,CAGLIARI,PIAZZA SANTA GIUSTA,SCUOLA INFANZIA,https://www.ics-uta.edu.it/,
+ORAA82105P,SINI,SINI,ORISTANO,VIA DELLE SCUOLE S.N.C,SCUOLA INFANZIA,https://istitutocomprensivodiales.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivoales5352 ; Instagram: https://www.instagram.com/ic_alesnonsiferma
+NUAA86002P,ULASSAI - VIA PLEBISCITO,ULASSAI,OGLIASTRA,VIALE PLEBISCITO 1,SCUOLA INFANZIA,https://www.istitutocomprensivojerzu.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivojerzu.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivojerzu.edu.it', "
+CAAA87003T,""" SAN MICHELE""",CAGLIARI,CAGLIARI,VIA REDIPUGLIA,SCUOLA INFANZIA,https://www.icdevinu.edu.it/,
+ORAA81202R,ZEDDIANI,ZEDDIANI,ORISTANO,VIA XXIV MAGGIO 34,SCUOLA INFANZIA,https://www.icsanveromilis.edu.it/,
+NUAA877024,OROSEI - VIA KENNEDY,OROSEI,NUORO,VIA KENNEDY,SCUOLA INFANZIA,https://www.icorosei.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivoorosei4629
+CAAA87001Q,SCUOLA DELL'INFANZIA CAULI,CAGLIARI,CAGLIARI,VIA BEATO ANGELICO,SCUOLA INFANZIA,https://www.icdevinu.edu.it/,
+CAAA88904X,SCUOLA DELL'INFANZIA -NEBIDA,IGLESIAS,SULCIS IGLESIENTE,VIA S'ARGIOLA,SCUOLA INFANZIA,https://www.comprensivoallori.edu.it/,
+CAAA808014,VITTORIO BACHELET,GONNOSFANADIGA,MEDIO CAMPIDANO,VIA U. FOSCOLO,SCUOLA INFANZIA,https://icgonnosfanadiga.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='icgonnosfanadiga.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='icgonnosfanadiga.edu.it', port=443): Failed to res"
+ORAA82002Q,VIA CAMPANIA,ORISTANO,ORISTANO,VIA CAMPANIA,SCUOLA INFANZIA,https://www.istitutocomprensivo1-2oristano.edu.it/,
+NUAA85402B,LULA - VIA ANTONIO GRAMSCI,LULA,NUORO,VIA ANTONIO GRAMSCI 113,SCUOLA INFANZIA,https://www.icsbitti.it/,
+SSAA80205N,PADRIA+MARA,MARA,SASSARI,VIA MANNU,SCUOLA INFANZIA,https://www.icpozzomaggiore.edu.it/,
+CAAA84806Q,TURRI,TURRI,MEDIO CAMPIDANO,CORSO VITT.EMANUELE,SCUOLA INFANZIA,https://www.istitutocomprensivovillamar.com,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivovillamar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivovillamar.com', "
+NUAA86007X,SCUOLA DELL'INFANZIA SEUI,SEUI,OGLIASTRA,VIA WAGNER,SCUOLA INFANZIA,https://www.istitutocomprensivojerzu.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivojerzu.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivojerzu.edu.it', "
+CAAA8AG01V,MARIA IMMACOLATA EX ESMAS,CAGLIARI,CAGLIARI,VIA QUESADA,SCUOLA INFANZIA,https://www.icgiovannililliu.edu.it/,YouTube: https://www.youtube.com/channel/UCO9OKKxUb-ODC82QsPBBLQg/featured
+CAAA84001X,VIA PORRINO (VILLASOR),VILLASOR,CAGLIARI,VIA PORRINO,SCUOLA INFANZIA,https://www.istitutocomprensivovillasor.edu.it/,
+CAAA86701X,SATTA,CAGLIARI,CAGLIARI,VIA GIO' MARIA ANGIOI,SCUOLA INFANZIA,https://www.istitutocomprensivosattaspanodeamicis.edu.it/,
+CAAA88404R,RODARI (GUSPINI),GUSPINI,MEDIO CAMPIDANO,VIA SEGNI,SCUOLA INFANZIA,https://www.istitutocomprensivoguspini.edu.it/,
+NUAA871025,DORGALI - VIA FRATELLI CERVI,DORGALI,NUORO,VIA FRATELLI CERVI,SCUOLA INFANZIA,https://www.istitutocomprensivodorgali.edu.it/,Facebook: https://www.facebook.com/people/Istituto-Comprensivo-Gisellu-Dorgali/100076873419884
+ORAA82806E,TRESNURAGHES,TRESNURAGHES,ORISTANO,VIA CESARE BATTISTI,SCUOLA INFANZIA,https://www.istitutocomprensivobosa.edu.it/,
+CAAA87002R,SCUOLA DELL'INFANZIA LA ROTONDA,CAGLIARI,CAGLIARI,VIA PIERO DELLA FRANCESCA,SCUOLA INFANZIA,https://www.icdevinu.edu.it/,
+SSAA83602N,ITTIRI - VIA BOCCACCIO,ITTIRI,SASSARI,VIA BOCCACCIO,SCUOLA INFANZIA,https://www.icittiri-usini.edu.it/,
+SSAA83805C,VIA CILEA - SASSARI,SASSARI,SASSARI,VIA CILEA 5 -LATTE DOLCE,SCUOLA INFANZIA,https://www.iclattedolceagro.edu.it/,
+CAAA89802L,FOXI,QUARTU SANT'ELENA,CAGLIARI,VIA DEI CICLONI,SCUOLA INFANZIA,https://ic6quartu.edu.it/,Facebook: https://www.facebook.com/ic63quartu
+ORAA82108T,MOGORELLA,MOGORELLA,ORISTANO,VIA DELLE AIE 3,SCUOLA INFANZIA,https://istitutocomprensivodiales.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivoales5352 ; Instagram: https://www.instagram.com/ic_alesnonsiferma
+SSAA838029,FRAZ. CAMPANEDDA,SASSARI,SASSARI,PIAZZA RUIU SORO,SCUOLA INFANZIA,https://www.iclattedolceagro.edu.it/,
+CAAA84809V,VIA DE GASPERI - GESTURI,GESTURI,MEDIO CAMPIDANO,VIA DE GASPERI,SCUOLA INFANZIA,https://www.istitutocomprensivovillamar.com,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivovillamar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivovillamar.com', "
+SSAA82902E,SCUOLA INFANZIA VIA CIVITAVECCHIA,OLBIA,GALLURA NORD-EST SARDEGNA,VIA CIVITAVECCHIA 50,SCUOLA INFANZIA,https://icolbia.edu.it/,YouTube: https://www.youtube.com/channel/UCBmnKiYcqfcI8u_pqqnwJJQ ; Instagram: https://www.instagram.com/icolbia_ss
+CAAA81202R,""" PAULO FREIRE""",CAGLIARI,CAGLIARI,BORGO SANT'ELIA,SCUOLA INFANZIA,https://www.randaccio-tuveri-donmilani-colombo.edu.it/,
+SSAA848053,OZIERI RIONE SA PASTIA,OZIERI,SASSARI,VIA KENNEDY,SCUOLA INFANZIA,https://www.icozieri.edu.it/,
+CAAA824056,MATZACCARA (SAN GIOV.SUERGIU),SAN GIOVANNI SUERGIU,SULCIS IGLESIENTE,VIA I MAGGIO,SCUOLA INFANZIA,https://www.icsuergiu.it/,
+SSAA820046,VIA MANZONI BONO,BONO,SASSARI,VIA MANZONI BONO,SCUOLA INFANZIA,https://www.ics-bono.edu.it/,
+CAAA83903T,VIA SANT'ANTIOCO(SANLURI),SANLURI,MEDIO CAMPIDANO,VIA SANT'ANTIOCO,SCUOLA INFANZIA,https://www.istitutocomprensivosanluri.edu.it/,Facebook: https://www.facebook.com/comprensivosanluri ; Instagram: https://www.instagram.com/icsanlurieserrenti
+ORAA82307C,SOLARUSSA,SOLARUSSA,ORISTANO,VIA VERDI,SCUOLA INFANZIA,https://www.icsimaxis-villaurbana.edu.it/,Facebook: https://www.facebook.com/search/top
+CAAA89901B,VIA PRATI (QUARTU S.E.),QUARTU SANT'ELENA,CAGLIARI,VIA PRATI,SCUOLA INFANZIA,https://www.comprensivo4quartu.edu.it/,
+CAAA879027,INFANZIA VIA DECIO MURE,MONSERRATO,CAGLIARI,VIA DECIO MURE,SCUOLA INFANZIA,https://www.istitutocomprensivomonserrato.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100088210637458
+CAAA867021,VIA FALZAREGO,CAGLIARI,CAGLIARI,VIA FALZAREGO,SCUOLA INFANZIA,https://www.istitutocomprensivosattaspanodeamicis.edu.it/,
+CAAA8AJ021,D.SSA GIUSEPPINA CONCAS,ASSEMINI,CAGLIARI,VIA SAN GIOVANNI,SCUOLA INFANZIA,https://WWW.CIRCOLO2ASSEMINI.EDU.IT,ERRORE: timeout di connessione
+NUAA87201X,MACOMER 1 - VIA CARDUCCI,MACOMER,NUORO,VIA G. CARDUCCI,SCUOLA INFANZIA,https://www.istitutocomprensivocaria.edu.it/,
+SSAA85102Q,FRAZ. LI PUNTI - VIA ERA,SASSARI,SASSARI,VIA ERA 7,SCUOLA INFANZIA,https://iclipunti.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoLiPunti
+ORAA803077,ULA TIRSO,ULA' TIRSO,ORISTANO,VIA CAGLIARI,SCUOLA INFANZIA,https://www.comprensivosamugheo.edu.it/,
+SSAA84401G,VIA VITTORIO EMANUELE -ALGHERO,ALGHERO,SASSARI,VIA VITTORIO EMANUELE - ALGHERO,SCUOLA INFANZIA,https://www.istitutocomprensivo1alghero.edu.it/,
+SSAA80806N,VIA REGINA ELENA - VALLEDORIA,VALLEDORIA,SASSARI,VIA REGINA ELENA 4 - VALLEDORIA,SCUOLA INFANZIA,https://www.icbadesi.edu.it/,
+CAAA87603R,VIA MAGALDI (CORTOGHIANA),CARBONIA,SULCIS IGLESIENTE,VIA MAGALDI,SCUOLA INFANZIA,https://www.deleddapascolicarbonia.edu.it/,
+CAAA86401C,SAN GIUSEPPE EX ESMAS,CAGLIARI,CAGLIARI,VIA E. TOTI,SCUOLA INFANZIA,https://www.comprensivopirri.edu.it/,
+ORAA82807G,SCANO MONTIFERRO,SCANO DI MONTIFERRO,ORISTANO,C/SO VITT.EMANUELE,SCUOLA INFANZIA,https://www.istitutocomprensivobosa.edu.it/,
+NUAA872043,DUALCHI - VIA S. LEONARDO,DUALCHI,NUORO,VIA S.LEONARDO 1,SCUOLA INFANZIA,https://www.istitutocomprensivocaria.edu.it/,
+CAAA8AH02Q,EX ESMAS ASSEMINI,ASSEMINI,CAGLIARI,VIA PORTO TORRES,SCUOLA INFANZIA,https://icassemini.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='icassemini.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='icassemini.edu.it', port=443): Failed to resolve 'icasse"
+SSAA81103A,NOSTRA SIG.RA DI TERGU,TERGU,SASSARI,CORSO ITALIA - TERGU,SCUOLA INFANZIA,https://iccastelsardo.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='iccastelsardo.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='iccastelsardo.gov.it', port=443): Failed to resolve '"
+SSAA84404P,FRAZ. SA SEGADA- ALGHERO,ALGHERO,SASSARI,REG. SA SEGADA,SCUOLA INFANZIA,https://www.istitutocomprensivo1alghero.edu.it/,
+ORAA82107R,NURECI,NURECI,ORISTANO,VIA UNGHERIA 10,SCUOLA INFANZIA,https://istitutocomprensivodiales.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivoales5352 ; Instagram: https://www.instagram.com/ic_alesnonsiferma
+SSAA80807P,SANTA MARIA COGHINAS,SANTA MARIA COGHINAS,SASSARI,VIALE SARDEGNA,SCUOLA INFANZIA,https://www.icbadesi.edu.it/,
+CAAA840032,SAN GIUSEPPE (VILLASOR),VILLASOR,CAGLIARI,Non Disponibile,SCUOLA INFANZIA,https://www.istitutocomprensivovillasor.edu.it/,
+CAAA81203T,SCUOLA MATERNA DI MONTEMIXI,CAGLIARI,CAGLIARI,VIA LUIGI ROLANDO,SCUOLA INFANZIA,https://www.randaccio-tuveri-donmilani-colombo.edu.it/,
+NUAA830041,SCUOLA INFANZIA ONIFAI,ONIFAI,NUORO,VIA SAN GIORGIO 2,SCUOLA INFANZIA,https://www.icsorodelitala.edu.it/,
+CAAA8AL02L,RIO SAN GIROLAMO,CAPOTERRA,CAGLIARI,VIALE EUROPA,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+CAAA87801A,VIALE EUROPA (DOLIANOVA),DOLIANOVA,CAGLIARI,VIALE EUROPA,SCUOLA INFANZIA,https://www.comprensivodolianova.edu.it/,
+CAAA824034,FRAZ.PALMAS (S.GIOV.NI SUERGIU),SAN GIOVANNI SUERGIU,SULCIS IGLESIENTE,VIA MADONNA DELLE GRAZIE,SCUOLA INFANZIA,https://www.icsuergiu.it/,
+SSAA813054,SCUOLA INFANZIA,FLORINAS,SASSARI,VIA REGINA ELENA 18,SCUOLA INFANZIA,https://www.icantoniogramsciossi.edu.it/,Instagram: https://www.instagram.com/icgramsciossi
+ORAA803033,SCUOLA INFANZIA ALLAI,ALLAI,ORISTANO,VIA PONTE NUOVO,SCUOLA INFANZIA,https://www.comprensivosamugheo.edu.it/,
+SSAA80001T,PERFUGAS,PERFUGAS,SASSARI,VIA TOTI,SCUOLA INFANZIA,https://www.ic-perfugas.edu.it/,
+ORAA81401B,CABRAS,CABRAS,ORISTANO,VIA MACHIAVELLI,SCUOLA INFANZIA,https://www.istitutocomprensivocabras.edu.it/,
+SSAA83604Q,URI SCUOLA MATERNA STATALE,URI,SASSARI,VIA SASSARI - URI,SCUOLA INFANZIA,https://www.icittiri-usini.edu.it/,
+SSAA85301A,BUDONI - VIA NAZIONALE,BUDONI,GALLURA NORD-EST SARDEGNA,VIA NAZIONALE,SCUOLA INFANZIA,https://www.icbudoni.edu.it/,
+CAAA824023,IS URIGUS (SAN GIOVANNI SUERGIU,SAN GIOVANNI SUERGIU,SULCIS IGLESIENTE,VIA UNGARETTI,SCUOLA INFANZIA,https://www.icsuergiu.it/,
+SSAA811018,SCUOLA INFANZIA CASTELSARDO,CASTELSARDO,SASSARI,VIA VESPUCCI,SCUOLA INFANZIA,https://iccastelsardo.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='iccastelsardo.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='iccastelsardo.gov.it', port=443): Failed to resolve '"
+CAAA89403A,VIA PIAVE (SESTU),SESTU,CAGLIARI,VIA PIAVE,SCUOLA INFANZIA,https://www.icsestu.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoSestu ; YouTube: https://www.youtube.com/channel/UCcM1ND5trJThga-mlOKoV-A
+SSAA83202A,ARZACHENA FRAZ. CANNIGIONE,ARZACHENA,GALLURA NORD-EST SARDEGNA,VIA ELBA 21,SCUOLA INFANZIA,https://www.comprensivoarzachena1.edu.it/,
+CAAA808058,INFANZIA VIA BOLOGNA,PABILLONIS,MEDIO CAMPIDANO,VIA BOLOGNA,SCUOLA INFANZIA,https://icgonnosfanadiga.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='icgonnosfanadiga.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='icgonnosfanadiga.edu.it', port=443): Failed to res"
+SSAA02505B,OLBIA -VIA LEONARDO DA VINCI,OLBIA,GALLURA NORD-EST SARDEGNA,VIA LEONARDO DA VINCI,SCUOLA INFANZIA,https://www.ddprimocircoloolbia.edu.it/,
+CAAA87605V,VIA DALMAZIA( CARBONIA ),CARBONIA,SULCIS IGLESIENTE,VIA DALMAZIA,SCUOLA INFANZIA,https://www.deleddapascolicarbonia.edu.it/,
+SSAA84304V,VIA SU MONTE SENNORI,SENNORI,SASSARI,VIA SU MONTE SENNORI,SCUOLA INFANZIA,https://www.icsorso.edu.it/,
+SSAA849105,P.ZZA SACRO CUORE - SASSARI,SASSARI,SASSARI,P.ZZA SACRO CUORE - SASSARI,SCUOLA INFANZIA,https://www.icmonteroselloaltoss.edu.it/,Facebook: https://www.facebook.com/icmonteroselloalto
+SSAA025028,GOLFO ARANCI,GOLFO ARANCI,GALLURA NORD-EST SARDEGNA,VIA CALA MORESCA,SCUOLA INFANZIA,https://www.ddprimocircoloolbia.edu.it/,
+ORAA82109V,SCUOLA INFANZIA LACONI,LACONI,ORISTANO,VIA ALDO MORO N.9,SCUOLA INFANZIA,https://istitutocomprensivodiales.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivoales5352 ; Instagram: https://www.instagram.com/ic_alesnonsiferma
+SSAA85201E,S.DONATO-VIA MOSCATELLO-SASSARI,SASSARI,SASSARI,VIA MOSCATELLO,SCUOLA INFANZIA,https://www.icsandonato.edu.it/,
+SSAA84903R,VIA NIEVO - SASSARI,SASSARI,SASSARI,VIA IPPOLITO NIEVO,SCUOLA INFANZIA,https://www.icmonteroselloaltoss.edu.it/,Facebook: https://www.facebook.com/icmonteroselloalto
+CAAA879038,INFANZIA VIA MONTE LINAS,MONSERRATO,CAGLIARI,VIA MONTE LINAS 8,SCUOLA INFANZIA,https://www.istitutocomprensivomonserrato.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100088210637458
+SSAA825027,LOIRI - FRAZ.MONTELITTU,LOIRI PORTO SAN PAOLO,GALLURA NORD-EST SARDEGNA,VIALE DANTE 4,SCUOLA INFANZIA,https://www.icloiri.edu.it/,
+NUAA86501R,ATZARA - VIA LAMARMORA,ATZARA,NUORO,VIA LAMARMORA 15,SCUOLA INFANZIA,https://www.comprensivoatzara.edu.it/,
+NUAA868018,OLIENA - VIA EINAUDI,OLIENA,NUORO,VIA EINAUDI 1,SCUOLA INFANZIA,https://www.icoliena.edu.it/,Facebook: https://www.facebook.com/p/Istituto-Comprensivo-di-Oliena-NU-100066760441735
+ORAA819112,URAS,URAS,ORISTANO,VIA V. EMANUELE,SCUOLA INFANZIA,https://www.icmogoro.edu.it/,Facebook: https://www.facebook.com/61564982073987 ; Instagram: https://www.instagram.com/stories/istituto.comprensivo.mogoro/3448354275765439769
+SSAA84305X,SENNORI MONTIGEDDU,SENNORI,SASSARI,Q.RE MONTIGEDDU,SCUOLA INFANZIA,https://www.icsorso.edu.it/,
+CAAA84602X,EX ESMAS VILLA S.PIETRO,VILLA SAN PIETRO,CAGLIARI,VIA ASILO 7,SCUOLA INFANZIA,https://www.comprensivosarroch.edu.it/,
+SSAA800052,MARTIS SCUOLA MATERNA STATALE,MARTIS,SASSARI,MARTIS - VIA CAGLIARI,SCUOLA INFANZIA,https://www.ic-perfugas.edu.it/,
+CAAA866025,VIA RINASCITA (SERRAMANNA ),SERRAMANNA,MEDIO CAMPIDANO,VIA RINASCITA,SCUOLA INFANZIA,https://www.comprensivoserramanna.edu.it/,
+NUAA85401A,BITTI - VIA SAN TOMMASO,BITTI,NUORO,VIA SAN TOMMASO,SCUOLA INFANZIA,https://www.icsbitti.it/,
+NUAA864088,ELINI - VIA GRAZIA DELEDDA,ELINI,OGLIASTRA,VIA GRAZIA DELEDDA,SCUOLA INFANZIA,https://www.iclanusei.it/,Facebook: https://www.facebook.com/iclanusei ; Instagram: https://www.instagram.com/iclanusei
+CAAA87103N,VIA VITTORIA,CARBONIA,SULCIS IGLESIENTE,VIA VITTORIA SNC,SCUOLA INFANZIA,https://comprensivosatta.edu.it/,
+NUAA86001N,JERZU - VIA TORINO,JERZU,OGLIASTRA,VIA TORINO 1,SCUOLA INFANZIA,https://www.istitutocomprensivojerzu.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivojerzu.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivojerzu.edu.it', "
+CAAA87501V,F.BARACCA,DOMUSNOVAS,SULCIS IGLESIENTE,VIA CAGLIARI 102,SCUOLA INFANZIA,https://istitutocomprensivodomusnovas.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='istitutocomprensivodomusnovas.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='istitutocomprensivodomusnovas.it', port=4"
+NUAA863037,TRIEI - VIALE EUROPA,TRIEI,OGLIASTRA,VIALE EUROPA 4,SCUOLA INFANZIA,https://comprensivobaunei.edu.it/,
+CAAA870083,VIA BRIANZA,CAGLIARI,CAGLIARI,VIA MEILOGU,SCUOLA INFANZIA,https://www.icdevinu.edu.it/,
+SSAA027075,OLBIA - ISTICADEDDU,OLBIA,GALLURA NORD-EST SARDEGNA,OLBIA - ISTICADEDDU,SCUOLA INFANZIA,https://www.terzocircolo.com/,
+CAAA87703L,VIA D'AZEGLIO,SANT'ANTIOCO,SULCIS IGLESIENTE,Non Disponibile,SCUOLA INFANZIA,https://www.icsantantiococalasetta.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icsantantiococalasetta.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icsantantiococalasetta.gov.it', port"
+ORAA82306B,VILLAURBANA,VILLAURBANA,ORISTANO,VIA MANNU N7,SCUOLA INFANZIA,https://www.icsimaxis-villaurbana.edu.it/,Facebook: https://www.facebook.com/search/top
+SSAA813021,SCUOLA DELL'INFANZIA P.FANCELLU,OSSI,SASSARI,VIA TEVERE,SCUOLA INFANZIA,https://www.icantoniogramsciossi.edu.it/,Instagram: https://www.instagram.com/icgramsciossi
+NUAA86203B,INFANZIA CARDEDU,CARDEDU,OGLIASTRA,VIA AMSICORA,SCUOLA INFANZIA,https://www.icbarisardo.edu.it/,Instagram: https://www.instagram.com/icbarisardo_tertenia
+SSAA80805L,SCUOLA INFANZIA LA MUDDIZZA,VALLEDORIA,SASSARI,VIA P.MICCA_FRAZ. LA MUDDIZZA,SCUOLA INFANZIA,https://www.icbadesi.edu.it/,
+NUAA86702D,MACOMER 2 - VIALE NENNI,MACOMER,NUORO,VIALE NENNI,SCUOLA INFANZIA,https://www.binnadalmasso.edu.it/,
+SSAA85205P,FRAZ. LA LANDRIGGA,SASSARI,SASSARI,VIA MARMILLA,SCUOLA INFANZIA,https://www.icsandonato.edu.it/,
+SSAA839058,SCUOLA DELL'INFANZIA PORCELLANA,SASSARI,SASSARI,PIAZZA CADUTI DEL LAVORO - SNC,SCUOLA INFANZIA,https://www.icfarina-sangiuseppe.edu.it/,
+CAAA89301C,SCUOLA DELL'INFANZIA RIVA,CAGLIARI,CAGLIARI,PIAZZA GARIBALDI,SCUOLA INFANZIA,https://www.istitutocomprensivosantacaterina.edu.it/,
+CAAA89803N,VIA SANT'ANTONIO,QUARTU SANT'ELENA,CAGLIARI,VIA SANT'ANTONIO,SCUOLA INFANZIA,https://ic6quartu.edu.it/,Facebook: https://www.facebook.com/ic63quartu
+CAAA870061,"VIA SERBARIU ""CAGLIARI""",CAGLIARI,CAGLIARI,VIA SERBARIU,SCUOLA INFANZIA,https://www.icdevinu.edu.it/,
+SSAA80801C,BADESI,BADESI,GALLURA NORD-EST SARDEGNA,VIA DELEDDA11 - BADESI,SCUOLA INFANZIA,https://www.icbadesi.edu.it/,
+SSAA83601L,ITTIRI VIA PORCHEDDU,ITTIRI,SASSARI,ITTIRI VIA PORCHEDDU,SCUOLA INFANZIA,https://www.icittiri-usini.edu.it/,
+ORAA803044,ARDAULI,ARDAULI,ORISTANO,VIA F.TOMMASO,SCUOLA INFANZIA,https://www.comprensivosamugheo.edu.it/,
+CAAA8AH01P,CARLO COLLODI,ASSEMINI,CAGLIARI,VIA POLA,SCUOLA INFANZIA,https://icassemini.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='icassemini.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='icassemini.edu.it', port=443): Failed to resolve 'icasse"
+ORAA810047,VIRGO POTENS ARBOREA,ARBOREA,ORISTANO,PIAZZA MARIA AUSILIATRICE,SCUOLA INFANZIA,https://www.comprensivomarrubiu.edu.it/,
+CAAA033052,SAN SALVATORE EX ESMAS,SESTU,CAGLIARI,VIA LACONI,SCUOLA INFANZIA,https://www.primocircolosgboscosestu.edu.it/,Facebook: https://www.facebook.com/primocircolosestu
+NUAA841018,TORPE' - INFANZIA,TORPE',NUORO,VIA NIGIA CARAI,SCUOLA INFANZIA,https://www.ictorpe.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ictorpe.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ictorpe.it', port=443): Failed to resolve 'www.ictorpe."
+SSAA80603V,SCUOLA INFANZIA PATTADA,PATTADA,SASSARI,VIA GIOVANNI XXIII,SCUOLA INFANZIA,https://www.istitutocomprensivobudduso.edu.it/,Instagram: https://www.instagram.com/ic.d.a.azuni.budduso
+SSAA848086,NUGHEDU SAN NICOLO',NUGHEDU SAN NICOLO',SASSARI,VIA GARIBALDI,SCUOLA INFANZIA,https://www.icozieri.edu.it/,
+SSAA846028,"""IL CARMINE""- ALGHERO",ALGHERO,SASSARI,LOCALITA' IL CARMINE - ALGHERO,SCUOLA INFANZIA,https://www.istitutocomprensivo2alghero.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivo2alghero ; Instagram: https://www.instagram.com/istitutocomprensivo2alghero
+SSAA85603X,SASSARI - VIA TOGLIATTI,SASSARI,SASSARI,VIA TOGLIATTI,SCUOLA INFANZIA,https://www.icbrigatasassari.edu.it/,
+CAAA887059,SCUOLA MATERNA BUGGERRU,BUGGERRU,SULCIS IGLESIENTE,VIA ROMA,SCUOLA INFANZIA,https://www.icnivolaiglesias.edu.it/,Facebook: https://www.facebook.com/icnivolaiglesias ; Instagram: https://www.instagram.com/icnivola
+SSAA848075,OZIERI - FRAZ. CHILIVANI,OZIERI,SASSARI,CHILIVANI,SCUOLA INFANZIA,https://www.icozieri.edu.it/,
+NUAA83001T,SCUOLA INFANZIA IRGOLI,IRGOLI,NUORO,VIA ROMA 14,SCUOLA INFANZIA,https://www.icsorodelitala.edu.it/,
+SSAA80305D,SCUOLA INFANZIA,SANT'ANTONIO DI GALLURA,GALLURA NORD-EST SARDEGNA,PIAZZA FAUSTO PAPI,SCUOLA INFANZIA,https://www.icmagnonsantateresagallura.edu.it/,
+NUAA864099,ARZANA - VIA MONS. VIRGILIO41,ARZANA,OGLIASTRA,VIA MONS. VIRGILIO41,SCUOLA INFANZIA,https://www.iclanusei.it/,Facebook: https://www.facebook.com/iclanusei ; Instagram: https://www.instagram.com/iclanusei
+SSAA80302A,SANTA TERESA- FRAZ.PORTO POZZO,SANTA TERESA GALLURA,GALLURA NORD-EST SARDEGNA,VIALE ALDO MORO,SCUOLA INFANZIA,https://www.icmagnonsantateresagallura.edu.it/,
+SSAA832019,ARZACHENA VIA PIETRO NENNI,ARZACHENA,GALLURA NORD-EST SARDEGNA,VIA PIETRO NENNI ARZACHENA 10,SCUOLA INFANZIA,https://www.comprensivoarzachena1.edu.it/,
+CAAA88502E,VIA UMBERTO 1 (S.N. GERREI),SAN NICOLO' GERREI,CAGLIARI,VIA UMBERTO 1,SCUOLA INFANZIA,https://www.icgerrei.edu.it/,
+SSAA820068,BOTTIDDA,BOTTIDDA,SASSARI,VIA NUORO 17A,SCUOLA INFANZIA,https://www.ics-bono.edu.it/,
+CAAA8AN028,VIA BANDELLO,CAGLIARI,CAGLIARI,VIA BANDELLO SNC,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+CAAA84701P,BIA SINNAI (SETTIMO SAN PIETRO),SETTIMO SAN PIETRO,CAGLIARI,LEONARDO DA VINCI,SCUOLA INFANZIA,https://www.scuolasettimo.edu.it/,
+CAAA84702Q,VIA SARDEGNA (SETTIMO S.PIETRO),SETTIMO SAN PIETRO,CAGLIARI,VIA SARDEGNA,SCUOLA INFANZIA,https://www.scuolasettimo.edu.it/,
+CAAA845013,INFANZIA S.MARGHERITA,PULA,CAGLIARI,FRAZIONE S. MARGHERITA,SCUOLA INFANZIA,https://www.comprensivopula.edu.it/,
+CAAA8AF013,VIA BELLINI,SELARGIUS,CAGLIARI,VIA BELLINI,SCUOLA INFANZIA,https://www.istitutocomprensivo2selargius.edu.it/,Facebook: https://www.facebook.com/people/Ic2selargius/61565405282742 ; Instagram: https://www.instagram.com/ic2selargius
+SSAA826012,CALANGIANUS,CALANGIANUS,GALLURA NORD-EST SARDEGNA,VIA TEMPIO N?3,SCUOLA INFANZIA,https://www.icscalangianus.edu.it/,Facebook: https://www.facebook.com/icscalangianus
+CAAA87202C,VIA DE GASPERI (USSANA),USSANA,CAGLIARI,VIA DE GASPERI,SCUOLA INFANZIA,https://www.icmonastir.edu.it/,
+CAAA874024,PIAZZA GARIBALDI UTA,UTA,CAGLIARI,PIAZZA GARIBALDI 1,SCUOLA INFANZIA,https://www.ics-uta.edu.it/,
+SSAA800041,SCUOLA MATERNA-CHIARAMONTI,CHIARAMONTI,SASSARI,VIA CIRIACO CARRU - CHIARAMONTI,SCUOLA INFANZIA,https://www.ic-perfugas.edu.it/,
+CAAA8AN05B,"""MEREU"" (CAGLIARI)",CAGLIARI,CAGLIARI,VIA BASILICATA 24,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+NUAA869047,TORTOLI' - PORTO FRAILIS,TORTOLI',OGLIASTRA,VIALE EUROPA 1,SCUOLA INFANZIA,https://www.ics1tortoli.edu.it/,Instagram: https://www.instagram.com/isti.tutocomprensivo1ditortoli
+SSAA80208R,VIA GARAU THIESI,THIESI,SASSARI,VIA GARAU THIESI,SCUOLA INFANZIA,https://www.icpozzomaggiore.edu.it/,
+NUAA872054,BORORE - VIA DON MILANI,BORORE,NUORO,VIA DON MILANI,SCUOLA INFANZIA,https://www.istitutocomprensivocaria.edu.it/,
+SSAA84302R,SORSO - RIONE SANT'ANNA,SORSO,SASSARI,SORSO - RIONE SANT'ANNA,SCUOLA INFANZIA,https://www.icsorso.edu.it/,
+NUAA87904T,SCUOLA INFANZIA VIA GRAMSCI,SINISCOLA,NUORO,VIA GRAMSCI,SCUOLA INFANZIA,https://www.icsiniscola2.edu.it/,
+CAAA83503E,VIA MONTESSORI (MURAVERA),MURAVERA,CAGLIARI,VIA MONTESSORI,SCUOLA INFANZIA,https://icvillaputzusanvito.edu.it/,
+CAAA87601P,VIA BRIGATA SASSARI (CARBONIA),CARBONIA,SULCIS IGLESIENTE,VIA ROMA S.N.C.,SCUOLA INFANZIA,https://www.deleddapascolicarbonia.edu.it/,
+SSAA05206R,SAN PANTALEO,OLBIA,GALLURA NORD-EST SARDEGNA,VIA LIVORNO - SAN PANTALEO,SCUOLA INFANZIA,https://www.olbia4circolo.edu.it/,
+ORAA80601C,SANTULUSSURGIU,SANTU LUSSURGIU,ORISTANO,PIAZZA BARTOLOMEO MELONI,SCUOLA INFANZIA,https://www.icsantulussurgiu.edu.it/,
+SSAA84901P,VIA SULCIS - SASSARI,SASSARI,SASSARI,VIA SULCIS,SCUOLA INFANZIA,https://www.icmonteroselloaltoss.edu.it/,Facebook: https://www.facebook.com/icmonteroselloalto
+NUAA821013,GAVOI - VIA CAGLIARI,GAVOI,NUORO,VIA CAGLIARI,SCUOLA INFANZIA,https://www.icgavoi.edu.it/,
+SSAA85206Q,VIA DEMURO- SASSARI,SASSARI,SASSARI,VIA DEMURO-SASSARI,SCUOLA INFANZIA,https://www.icsandonato.edu.it/,
+CAAA84202L,PIAZZA S. GIORGIO (DECIMOPUTZU),DECIMOPUTZU,CAGLIARI,VIA DEGLI AGRICOLTORI,SCUOLA INFANZIA,https://www.comprensivodecimoputzu.edu.it/,
+CAAA82806E,SELEGAS,SELEGAS,CAGLIARI,VIA MARCONI N. 16,SCUOLA INFANZIA,https://www.comprensivoguasila.it/,Facebook: https://www.facebook.com/profile.php?id=100086183356283 ; Instagram: https://www.instagram.com/ic_gaetanocima_guasila
+CAAA81205X,SCUOLA MATERNA DI VIA CORSICA,CAGLIARI,CAGLIARI,VIA CORSICA,SCUOLA INFANZIA,https://www.randaccio-tuveri-donmilani-colombo.edu.it/,
+CAAA88503G,SILIUS (VIA RINASCITA),SILIUS,CAGLIARI,VIA RIANSCITA,SCUOLA INFANZIA,https://www.icgerrei.edu.it/,
+NUAA868029,OLIENA - VIA SICILIA,OLIENA,NUORO,VIA SICILIA,SCUOLA INFANZIA,https://www.icoliena.edu.it/,Facebook: https://www.facebook.com/p/Istituto-Comprensivo-di-Oliena-NU-100066760441735
+SSAA825016,FRAZ. PORTO S.PAOLO,LOIRI PORTO SAN PAOLO,GALLURA NORD-EST SARDEGNA,VIA GIOVANNI PAOLO II,SCUOLA INFANZIA,https://www.icloiri.edu.it/,
+SSAA80003X,LAERRU,LAERRU,SASSARI,VIA GRAZIA DELEDDA,SCUOLA INFANZIA,https://www.ic-perfugas.edu.it/,
+NUAA870029,GIRASOLE - VIA NAZIONALE,GIRASOLE,OGLIASTRA,VIA NAZIONALE 10,SCUOLA INFANZIA,https://www.ic2tortoli.edu.it/,
+SSAA813065,SCUOLA INFANZIA MUROS,MUROS,SASSARI,PIAZZA CADUTI DI NASSIRYA,SCUOLA INFANZIA,https://www.icantoniogramsciossi.edu.it/,Instagram: https://www.instagram.com/icgramsciossi
+SSAA83203B,SCUOLA INFANZIA SAN VINCENZO,ARZACHENA,GALLURA NORD-EST SARDEGNA,VIA CAGLIARI 6,SCUOLA INFANZIA,https://www.comprensivoarzachena1.edu.it/,
+CAAA84807R,LUNAMATRONA,LUNAMATRONA,MEDIO CAMPIDANO,PIAZZA MARTIRI,SCUOLA INFANZIA,https://www.istitutocomprensivovillamar.com,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivovillamar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivovillamar.com', "
+ORAA82205E,ABBASANTA,ABBASANTA,ORISTANO,VIA GRAZIA DELEDDA,SCUOLA INFANZIA,https://www.istitutocomprensivoghilarza.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoghilarza.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoghilarza.edu"
+CAAA84203N,EX ESMAS VILLASPECIOSA,VILLASPECIOSA,CAGLIARI,VIA KENNEDY,SCUOLA INFANZIA,https://www.comprensivodecimoputzu.edu.it/,
+SSAA85202G,SCUOLA INFANZIA - SASSARI,SASSARI,SASSARI,VIA ARTIGLIERIA 19- SASSARI,SCUOLA INFANZIA,https://www.icsandonato.edu.it/,
+CAAA88509T,SCUOLA DELL'INFANZIA VILLASALTO,VILLASALTO,CAGLIARI,VIA TERRAPIENO 1,SCUOLA INFANZIA,https://www.icgerrei.edu.it/,
+CAAA87803C,LOC. SU ZURRU (DONORI),DONORI,CAGLIARI,LOC. SU ZURRU,SCUOLA INFANZIA,https://www.comprensivodolianova.edu.it/,
+CAAA824012,VIA GRAMSCI (SAN GIOV. SUERGIU),SAN GIOVANNI SUERGIU,SULCIS IGLESIENTE,VIA PORRINO,SCUOLA INFANZIA,https://www.icsuergiu.it/,
+NUAA862019,INFANZIA BARI SARDO,BARI SARDO,OGLIASTRA,VIA MANNIRONI,SCUOLA INFANZIA,https://www.icbarisardo.edu.it/,Instagram: https://www.instagram.com/icbarisardo_tertenia
+SSAA82010D,SCUOLA INFANZIA BULTEI,BULTEI,SASSARI,VIA STAZIONE,SCUOLA INFANZIA,https://www.ics-bono.edu.it/,
+NUAA864055,VILLAGRANDE S. - VIA DEFFENU,VILLAGRANDE STRISAILI,OGLIASTRA,VIA DEFFENU,SCUOLA INFANZIA,https://www.iclanusei.it/,Facebook: https://www.facebook.com/iclanusei ; Instagram: https://www.instagram.com/iclanusei
+SSAA84802X,OZIERI - VIA PIETRO MICCA,OZIERI,SASSARI,VIA TOUFANI,SCUOLA INFANZIA,https://www.icozieri.edu.it/,
+CAAA824089,MAD. DI LOURDES MASAINAS,MASAINAS,SULCIS IGLESIENTE,VIA FONTANA N. 3,SCUOLA INFANZIA,https://www.icsuergiu.it/,
+CAAA840021,VIA DONORI (NURAMINIS),NURAMINIS,CAGLIARI,VIA DONORI,SCUOLA INFANZIA,https://www.istitutocomprensivovillasor.edu.it/,
+CAAA825074,'VICO I MARCONI' NARCAO,NARCAO,SULCIS IGLESIENTE,VICO I MARCONI,SCUOLA INFANZIA,https://icsantadi.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivosantadinarcao
+ORAA82804C,"MONTRESTA ""DON BOSCO""",MONTRESTA,ORISTANO,VIA ROMA,SCUOLA INFANZIA,https://www.istitutocomprensivobosa.edu.it/,
+CAAA82501T,SCUOLA INFANZIA VILLAPERUCCIO,VILLAPERUCCIO,SULCIS IGLESIENTE,VIA QUINTINO SELLA,SCUOLA INFANZIA,https://icsantadi.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivosantadinarcao
+NUAA87004B,TALANA - SC. INFANZIA GENZIANA,TALANA,OGLIASTRA,VIA GIUSEPPE VERDI,SCUOLA INFANZIA,https://www.ic2tortoli.edu.it/,
+CAAA83904V,VIA ELEONORA D'ARBOREA,SERRENTI,MEDIO CAMPIDANO,VIA ELEONORA D'ARBOREA,SCUOLA INFANZIA,https://www.istitutocomprensivosanluri.edu.it/,Facebook: https://www.facebook.com/comprensivosanluri ; Instagram: https://www.instagram.com/icsanlurieserrenti
+SSAA02508E,OLBIA - VIA S. SIMPLICIO,OLBIA,GALLURA NORD-EST SARDEGNA,OLBIA - VIA S. SIMPLICIO,SCUOLA INFANZIA,https://www.ddprimocircoloolbia.edu.it/,
+SSAA846017,LA PEDRERA - ALGHERO,ALGHERO,SASSARI,LA PEDRERA - ALGHERO,SCUOLA INFANZIA,https://www.istitutocomprensivo2alghero.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivo2alghero ; Instagram: https://www.instagram.com/istitutocomprensivo2alghero
+SSAA80201D,LA MADONNINA - POZZOMAGGIORE,POZZOMAGGIORE,SASSARI,VIA LA MADONNINA-POZZOMAGGIORE,SCUOLA INFANZIA,https://www.icpozzomaggiore.edu.it/,
+NUAA87903R,SINISCOLA - VIA VIVALDI,SINISCOLA,NUORO,VIA VIVALDI,SCUOLA INFANZIA,https://www.icsiniscola2.edu.it/,
+NUAA864077,ILBONO - VIA DETTORI,ILBONO,OGLIASTRA,VIA DETTORI 9,SCUOLA INFANZIA,https://www.iclanusei.it/,Facebook: https://www.facebook.com/iclanusei ; Instagram: https://www.instagram.com/iclanusei
+SSAA85702P,VIA GORIZIA - SASSARI,SASSARI,SASSARI,VIA GORIZIA - SASSARI,SCUOLA INFANZIA,https://www.icpertinibiasisassari.edu.it/,Facebook: https://www.facebook.com/ICPertiniBiasi
+NUAA871014,DORGALI - VIA ENRICO FERMI,DORGALI,NUORO,VIA ENRICO FERMI,SCUOLA INFANZIA,https://www.istitutocomprensivodorgali.edu.it/,Facebook: https://www.facebook.com/people/Istituto-Comprensivo-Gisellu-Dorgali/100076873419884
+NUAA82303R,OTTANA - SCUOLA DELL'INFANZIA,OTTANA,NUORO,VIA LIBERTA',SCUOLA INFANZIA,https://www.scuoleorani.edu.it/,
+NUAA88002X,MAMOIADA - SCUOLA INFANZIA STAT,MAMOIADA,NUORO,VIA BERLINGUER,SCUOLA INFANZIA,https://www.icfonni.edu.it/,
+NUAA82304T,OROTELLI - SCUOLA DELL'INFANZIA,OROTELLI,NUORO,VIA MANNU N. 30,SCUOLA INFANZIA,https://www.scuoleorani.edu.it/,
+CAAA845024,INFANZIA SU RONDO',PULA,CAGLIARI,VIA CAVAGNINO,SCUOLA INFANZIA,https://www.comprensivopula.edu.it/,
+ORAA803088,FORDONGIANUS,FORDONGIANUS,ORISTANO,VIA TRAIANO N.1,SCUOLA INFANZIA,https://www.comprensivosamugheo.edu.it/,
+CAAA87201B,VIA MICHELANGELO (MONASTIR),MONASTIR,CAGLIARI,VIA MICHELANGELO,SCUOLA INFANZIA,https://www.icmonastir.edu.it/,
+CAAA87502X,SCUOLA DELL'INFANZIA MUSEI,DOMUSNOVAS,SULCIS IGLESIENTE,VIA SARDEGNA13,SCUOLA INFANZIA,https://istitutocomprensivodomusnovas.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='istitutocomprensivodomusnovas.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='istitutocomprensivodomusnovas.it', port=4"
+CAAA83301R,SCUOLA INFANZIA VILLASIMIUS,VILLASIMIUS,CAGLIARI,VIA MAZZINI 31,SCUOLA INFANZIA,https://www.icvillasimius.it/,
+SSAA85601T,VIA MARRAS - SASSARI,SASSARI,SASSARI,VIA MARRAS - SASSARI,SCUOLA INFANZIA,https://www.icbrigatasassari.edu.it/,
+SSAA813043,SCUOLA INFANZIA,CODRONGIANOS,SASSARI,VIA ROMA 6,SCUOLA INFANZIA,https://www.icantoniogramsciossi.edu.it/,Instagram: https://www.instagram.com/icgramsciossi
+NUAA87403N,NUORO 1 - VIA MALTA,NUORO,NUORO,VIA MALTA 22,SCUOLA INFANZIA,https://www.ic2nuoro.edu.it/,
+CAAA890022,VIA GENOVA (SINNAI),SINNAI,CAGLIARI,VIA GENOVA,SCUOLA INFANZIA,https://www.icsinnaiunodue.edu.it/,YouTube: https://www.youtube.com/channel/UChQia78bVaBEKEHldCVsyrw
+CAAA8AC04P,SCUOLA INFANZIA SADALI- RIONE PAULI,SADALI,CAGLIARI,VIA TOSCANINI 1,SCUOLA INFANZIA,https://www.comprensivonurri.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61586376605966
+NUAA86701C,SINDIA - VIA DELLA RESISTENZA,SINDIA,NUORO,VIA DELLA RESISTENZA,SCUOLA INFANZIA,https://www.binnadalmasso.edu.it/,
+SSAA842032,MONTE ANGELLU,PORTO TORRES,SASSARI,VIA MONTE ANGELLU,SCUOLA INFANZIA,https://www.ic2portotorres.edu.it/,
+CAAA882056,VIA MILANO,QUARTU SANT'ELENA,CAGLIARI,VIA MILANO,SCUOLA INFANZIA,https://www.icporcusatta.edu.it/,
+ORAA829048,VIA ASILO TERRALBA,TERRALBA,ORISTANO,VIA ASILO N.15,SCUOLA INFANZIA,https://www.istitutocomprensivoterralba.edu.it/,
+CAAA84801E,M.T. DI CALCUTTA(FURTEI),FURTEI,MEDIO CAMPIDANO,VIA CIRCONVALLAZIONE 20,SCUOLA INFANZIA,https://www.istitutocomprensivovillamar.com,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivovillamar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivovillamar.com', "
+CAAA89804P,VIA CIMABUE,QUARTU SANT'ELENA,CAGLIARI,VIA CIMABUE,SCUOLA INFANZIA,https://ic6quartu.edu.it/,Facebook: https://www.facebook.com/ic63quartu
+CAAA8AN04A,""" GABRIO CASATI """,CAGLIARI,CAGLIARI,VIALE SAN VINCENZO,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+SSAA833037,FRAZ. MONETA,LA MADDALENA,GALLURA NORD-EST SARDEGNA,VIA VESPUCCI,SCUOLA INFANZIA,https://www.ic-lamaddalena.edu.it/,
+CAAA885122,SCUOLA INFANZIA ESCALAPLANO,ESCALAPLANO,CAGLIARI,VIA SAVOIA 259,SCUOLA INFANZIA,https://www.icgerrei.edu.it/,
+CAAA866036,ZONA PALATZIU (SAMASSI),SAMASSI,MEDIO CAMPIDANO,VIA BERLINGUER,SCUOLA INFANZIA,https://www.comprensivoserramanna.edu.it/,
+CAAA88903V,COL DI LANA EX ESMAS,IGLESIAS,SULCIS IGLESIENTE,VIA BASILICATA,SCUOLA INFANZIA,https://www.comprensivoallori.edu.it/,
+SSAA843061,SANTA VITTORIA SENNORI,SENNORI,SASSARI,VIA SANTA VITTORIA S.N.C.,SCUOLA INFANZIA,https://www.icsorso.edu.it/,
+CAAA82503X,SCUOLA INFANZIA NUXIS,NUXIS,SULCIS IGLESIENTE,VIA G.M.ANGIOY,SCUOLA INFANZIA,https://icsantadi.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivosantadinarcao
+CAAA88510X,SCUOLA DELL'INFANZIA BALLAO,BALLAO,CAGLIARI,VIA 25 APRILE 6,SCUOLA INFANZIA,https://www.icgerrei.edu.it/,
+SSAA84503D,ALGHERO - VIA MATTEOTTI,ALGHERO,SASSARI,VIA MATTEOTTI 58,SCUOLA INFANZIA,https://istitutocomprensivo3alghero.edu.it/,
+NUAA85404D,ORUNE - VIA CUCCURETTETI,ORUNE,NUORO,VIA CUCCURETTETI 1,SCUOLA INFANZIA,https://www.icsbitti.it/,
+CAAA8AL03N,FRUTTI D'ORO,CAPOTERRA,CAGLIARI,VIA ALBATROS,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+CAAA875031,EX ESMAS VILLAMASSARGIA,VILLAMASSARGIA,SULCIS IGLESIENTE,LARGO CASTELLO,SCUOLA INFANZIA,https://istitutocomprensivodomusnovas.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='istitutocomprensivodomusnovas.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='istitutocomprensivodomusnovas.it', port=4"
+ORAA828019,SUNI,SUNI,ORISTANO,VIA TINNURA 37,SCUOLA INFANZIA,https://www.istitutocomprensivobosa.edu.it/,
+NUAA86502T,SORGONO - VIA FRATELLI COSTA,SORGONO,NUORO,VIA FRATELLI COSTA,SCUOLA INFANZIA,https://www.comprensivoatzara.edu.it/,
+CAAA890011,PIAZZA SCUOLE (SINNAI),SINNAI,CAGLIARI,PIAZZA SCUOLE,SCUOLA INFANZIA,https://www.icsinnaiunodue.edu.it/,YouTube: https://www.youtube.com/channel/UChQia78bVaBEKEHldCVsyrw
+CAAA8AJ01X,LAURA MARISTONI,ASSEMINI,CAGLIARI,VIA TEVERE,SCUOLA INFANZIA,https://WWW.CIRCOLO2ASSEMINI.EDU.IT,ERRORE: timeout di connessione
+NUAA863015,BAUNEI - VIA L. RADICE,BAUNEI,OGLIASTRA,VIA LOMBARDO RADICE,SCUOLA INFANZIA,https://comprensivobaunei.edu.it/,
+CAAA8AM02C,VIA PARIGI,CAGLIARI,CAGLIARI,VIA PARIGI,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+CAAA807029,SCUOLA INFANZIA EX ESMAS,MARACALAGONIS,CAGLIARI,VIA UMBERTO S.N.C.,SCUOLA INFANZIA,https://icmaracalagonis.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61554165147908
+SSAA840018,TEMPIO - VIA EPISCOPIO,TEMPIO PAUSANIA,GALLURA NORD-EST SARDEGNA,VIA EPISCOPIO,SCUOLA INFANZIA,https://www.comprensivotempio.edu.it/,
+ORAA81402C,CABRAS,CABRAS,ORISTANO,VIA LEOPARDI 2,SCUOLA INFANZIA,https://www.istitutocomprensivocabras.edu.it/,
+CAAA84703R,VIA SAN GIOVANNI (SETTIMO S.P.),SETTIMO SAN PIETRO,CAGLIARI,VIA SAN GIOVANNI,SCUOLA INFANZIA,https://www.scuolasettimo.edu.it/,
+SSAA81105C,NULVI-SCUOLA MATERNA STATALE,NULVI,SASSARI,VIA ASILO NULVI,SCUOLA INFANZIA,https://iccastelsardo.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='iccastelsardo.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='iccastelsardo.gov.it', port=443): Failed to resolve '"
+CAAA808047,Non Disponibile,PABILLONIS,MEDIO CAMPIDANO,Non Disponibile,SCUOLA INFANZIA,https://icgonnosfanadiga.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='icgonnosfanadiga.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='icgonnosfanadiga.edu.it', port=443): Failed to res"
+SSAA800063,PLOAGHE - VIA SALIS 62,PLOAGHE,SASSARI,VIA SALIS 62,SCUOLA INFANZIA,https://www.ic-perfugas.edu.it/,
+NUAA86204C,SCUOLA DELL' INFANZIA,TERTENIA,OGLIASTRA,VIA SARDEGNA 95,SCUOLA INFANZIA,https://www.icbarisardo.edu.it/,Instagram: https://www.instagram.com/icbarisardo_tertenia
+NUAA872076,BOLOTANA - VIA DELLA LIBERTA',BOLOTANA,NUORO,VIA DELLA LIBERTA' 2,SCUOLA INFANZIA,https://www.istitutocomprensivocaria.edu.it/,
+SSAA05202L,OLBIA -FRAZ. PUTZOLU,OLBIA,GALLURA NORD-EST SARDEGNA,VIA PUTZOLU,SCUOLA INFANZIA,https://www.olbia4circolo.edu.it/,
+SSAA83005T,BERCHIDDA - VIA G.DELEDDA,BERCHIDDA,GALLURA NORD-EST SARDEGNA,VIA G.DELEDDA,SCUOLA INFANZIA,https://www.icmonti.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icmonti.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icmonti.gov.it', port=443): Failed to resolve 'www."
+SSAA848064,OZIERI RIONE GESCAL,OZIERI,SASSARI,VIA COMIDA,SCUOLA INFANZIA,https://www.icozieri.edu.it/,
+SSAA80802D,BADESI - FRAZ. MUNTIGGIONI,BADESI,GALLURA NORD-EST SARDEGNA,VIA C.ALBERTO14,SCUOLA INFANZIA,https://www.icbadesi.edu.it/,
+ORAA81404E,RIOLA SARDO,RIOLA SARDO,ORISTANO,VIA MONTESSORI,SCUOLA INFANZIA,https://www.istitutocomprensivocabras.edu.it/,
+CAAA812072,S'ARRULLONI ( CAGLIARI ),CAGLIARI,CAGLIARI,VIA DEL SESTANTE,SCUOLA INFANZIA,https://www.randaccio-tuveri-donmilani-colombo.edu.it/,
+SSAA80203G,VIA NURRA COSSOINE,COSSOINE,SASSARI,VIA TOMASO NURRA,SCUOLA INFANZIA,https://www.icpozzomaggiore.edu.it/,
+CAAA84601V,VIA VERDI (SARROCH ),SARROCH,CAGLIARI,VIA VERDI 66,SCUOLA INFANZIA,https://www.comprensivosarroch.edu.it/,
+NUAA87501B,NUORO 3 - VIA AOSTA,NUORO,NUORO,VIALE DELLA COSTITUZIONE 1,SCUOLA INFANZIA,https://www.ic3nuoro.edu.it/,
+CAAA890044,RIONE SA PEDRALLA (SINNAI),SINNAI,CAGLIARI,RIONE SA PEDRALLA,SCUOLA INFANZIA,https://www.icsinnaiunodue.edu.it/,YouTube: https://www.youtube.com/channel/UChQia78bVaBEKEHldCVsyrw
+CAAA882012,IS ARENAS (QUARTU S.ELENA),QUARTU SANT'ELENA,CAGLIARI,VIA PIZZETTI,SCUOLA INFANZIA,https://www.icporcusatta.edu.it/,
+NUAA87901P,SINISCOLA - LA CALETTA,SINISCOLA,NUORO,VIA FIRENZE,SCUOLA INFANZIA,https://www.icsiniscola2.edu.it/,
+CAAA825063,PERDAXIUS,PERDAXIUS,SULCIS IGLESIENTE,VIA SARDEGNA,SCUOLA INFANZIA,https://icsantadi.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivosantadinarcao
+CAAA8AA01X,SC. INFANZIA VIA BONN,QUARTU SANT'ELENA,CAGLIARI,VIA BONN,SCUOLA INFANZIA,https://www.ic5quartu.edu.it/,
+CAAA824045,TRATALIAS,TRATALIAS,SULCIS IGLESIENTE,VIA MATTEOTTI,SCUOLA INFANZIA,https://www.icsuergiu.it/,
+NUAA841029,FRAZ. BRUNELLA-TORPE'-INFANZIA,TORPE',NUORO,VIA GIOTTO,SCUOLA INFANZIA,https://www.ictorpe.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ictorpe.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ictorpe.it', port=443): Failed to resolve 'www.ictorpe."
+CAAA8AM01B,VIA DUBLINO (CAGLIARI),CAGLIARI,CAGLIARI,VIA DUBLINO,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+ORAA80602D,SCUOLA INFANZIA CUGLIERI,CUGLIERI,ORISTANO,VIALE DELLE RIMEMBRANZE,SCUOLA INFANZIA,https://www.icsantulussurgiu.edu.it/,
+CAAA84301B,COMUNALE EX ESMAS,DECIMOMANNU,CAGLIARI,Non Disponibile,SCUOLA INFANZIA,https://www.icdecimomannu.edu.it/,
+SSAA813032,SCUOLA DELL'INFANZIA,TISSI,SASSARI,VIA SPINA SANTA,SCUOLA INFANZIA,https://www.icantoniogramsciossi.edu.it/,Instagram: https://www.instagram.com/icgramsciossi
+CAAA8AC05Q,SCUOLA INFANZIA ESTERZILI,ESTERZILI,CAGLIARI,VIA MAZZINI 4,SCUOLA INFANZIA,https://www.comprensivonurri.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61586376605966
+CAAA882034,VIA VESPUCCI(QUARTU SANT'ELENA),QUARTU SANT'ELENA,CAGLIARI,VIA BONARIA,SCUOLA INFANZIA,https://www.icporcusatta.edu.it/,
+CAAA82805D,SCUOLA MATERNA ST. SAMATZAI,SAMATZAI,CAGLIARI,VIA CORTE 19,SCUOLA INFANZIA,https://www.comprensivoguasila.it/,Facebook: https://www.facebook.com/profile.php?id=100086183356283 ; Instagram: https://www.instagram.com/ic_gaetanocima_guasila
+NUAA869036,TORTOLI' - ARBATAX,TORTOLI',OGLIASTRA,PIAZZA CADUTI XXIII APRILE 1,SCUOLA INFANZIA,https://www.ics1tortoli.edu.it/,Instagram: https://www.instagram.com/isti.tutocomprensivo1ditortoli
+ORAA819123,SAN NICOLO D'ARCIDANO,SAN NICOLO' D'ARCIDANO,ORISTANO,VIALE RINASCITA N. 10,SCUOLA INFANZIA,https://www.icmogoro.edu.it/,Facebook: https://www.facebook.com/61564982073987 ; Instagram: https://www.instagram.com/stories/istituto.comprensivo.mogoro/3448354275765439769
+SSAA052102,OLBIA - VIA VERONESE,OLBIA,GALLURA NORD-EST SARDEGNA,VIA VERONESE,SCUOLA INFANZIA,https://www.olbia4circolo.edu.it/,
+CAAA81801P,FR.PARINGIANU (PORTOSCUSO),PORTOSCUSO,SULCIS IGLESIENTE,FRA. PARINGIANU,SCUOLA INFANZIA,https://comprensivoangius.edu.it/,
+CAAA887048,VIA ARGIOLAS (FLUMINIMAGGIORE),FLUMINIMAGGIORE,SULCIS IGLESIENTE,VIA ARGIOLAS,SCUOLA INFANZIA,https://www.icnivolaiglesias.edu.it/,Facebook: https://www.facebook.com/icnivolaiglesias ; Instagram: https://www.instagram.com/icnivola
+NUAA86705L,SILANUS - VIA STAZIONE,SILANUS,NUORO,VIA STAZIONE,SCUOLA INFANZIA,https://www.binnadalmasso.edu.it/,
+NUAA864066,VILLANOVA STRISAILI,VILLAGRANDE STRISAILI,OGLIASTRA,VIA CARDUCCI 1,SCUOLA INFANZIA,https://www.iclanusei.it/,Facebook: https://www.facebook.com/iclanusei ; Instagram: https://www.instagram.com/iclanusei
+SSAA85104T,INFANZIA OTTAVA,SASSARI,SASSARI,VIA DIANA,SCUOLA INFANZIA,https://iclipunti.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoLiPunti
+SSAA84502C,"""S.AGOSTINO"" - ALGHERO",ALGHERO,SASSARI,VIA G.DELEDDA 21 (EX V. MARCONI),SCUOLA INFANZIA,https://istitutocomprensivo3alghero.edu.it/,
+ORAA82308D,ZERFALIU,ZERFALIU,ORISTANO,V.CO P.UMBERTO,SCUOLA INFANZIA,https://www.icsimaxis-villaurbana.edu.it/,Facebook: https://www.facebook.com/search/top
+SSAA85701N,VIALE TRIESTE - SASSARI,SASSARI,SASSARI,VIALE TRIESTE - SASSARI,SCUOLA INFANZIA,https://www.icpertinibiasisassari.edu.it/,Facebook: https://www.facebook.com/ICPertiniBiasi
+NUAA871047,DORGALI - VIA LAMARMORA,DORGALI,NUORO,VIA LAMARMORA,SCUOLA INFANZIA,https://www.istitutocomprensivodorgali.edu.it/,Facebook: https://www.facebook.com/people/Istituto-Comprensivo-Gisellu-Dorgali/100076873419884
+CAAA8AC02L,SCUOLA INFANZIA VILLANOVATULO,VILLANOVA TULO,CAGLIARI,VIA AIE N.1,SCUOLA INFANZIA,https://www.comprensivonurri.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61586376605966
+CAAA86403E,PIRRI-IS BINGIAS 2,CAGLIARI,CAGLIARI,VIA CORONA-PIRRI,SCUOLA INFANZIA,https://www.comprensivopirri.edu.it/,
+CAAA80703A,BURCEI,BURCEI,CAGLIARI,VIA SERPEDDI',SCUOLA INFANZIA,https://icmaracalagonis.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61554165147908
+CAAA86402D,"PIRRI "" BINGIAS "" I",CAGLIARI,CAGLIARI,VIA DEI GENIERI 1,SCUOLA INFANZIA,https://www.comprensivopirri.edu.it/,
+CAAA8AE028,V. NINO BIXIO (SELARGIUS),SELARGIUS,CAGLIARI,VIA NINO BIXIO,SCUOLA INFANZIA,https://www.comprensivoselargius1.edu.it/,Facebook: https://www.facebook.com/ICSelargius1 ; Instagram: https://www.instagram.com/ic.selargius_1
+ORAA82701D,VIALE DIAZ,ORISTANO,ORISTANO,VIALE DIAZ,SCUOLA INFANZIA,https://www.ic3-4oristano.edu.it/,
+SSAA82901D,OLBIA - MARIA ROCCA,OLBIA,GALLURA NORD-EST SARDEGNA,VIA COMO,SCUOLA INFANZIA,https://icolbia.edu.it/,YouTube: https://www.youtube.com/channel/UCBmnKiYcqfcI8u_pqqnwJJQ ; Instagram: https://www.instagram.com/icolbia_ss
+SSAA826023,LURAS,LURAS,GALLURA NORD-EST SARDEGNA,VIA GRAZIA DELEDDA,SCUOLA INFANZIA,https://www.icscalangianus.edu.it/,Facebook: https://www.facebook.com/icscalangianus
+ORAA82703G,VIA LANUSEI,ORISTANO,ORISTANO,VIA LANUSEI,SCUOLA INFANZIA,https://www.ic3-4oristano.edu.it/,
+CAAA89902C,VIA ALLEGRI,QUARTU SANT'ELENA,CAGLIARI,VIA ALLEGRI,SCUOLA INFANZIA,https://www.comprensivo4quartu.edu.it/,
+SSAA841025,G. GABRIEL,PORTO TORRES,SASSARI,VIA DELLE VIGNE,SCUOLA INFANZIA,https://www.comprensivo1portotorres.edu.it/,
+SSAA848031,TULA,TULA,SASSARI,VIA PIETRO NENNI,SCUOLA INFANZIA,https://www.icozieri.edu.it/,
+CAAA83501C,VIA MAZZINI (VILLAPUTZU),VILLAPUTZU,CAGLIARI,VIA MAZZINI,SCUOLA INFANZIA,https://icvillaputzusanvito.edu.it/,
+NUAA835055,GADONI - VIA CUI POLLA,GADONI,NUORO,VIA CUI POLLA RAFFAELA,SCUOLA INFANZIA,https://www.comprensivodesulo.edu.it/,
+ORAA82001P,SANTA GIUSTA,SANTA GIUSTA,ORISTANO,VIA DARSENA,SCUOLA INFANZIA,https://www.istitutocomprensivo1-2oristano.edu.it/,
+ORAA803066,BUSACHI,BUSACHI,ORISTANO,VIA DE GASPERI,SCUOLA INFANZIA,https://www.comprensivosamugheo.edu.it/,
+ORAA81204V,TRAMATZA,TRAMATZA,ORISTANO,VIA JENNE SN,SCUOLA INFANZIA,https://www.icsanveromilis.edu.it/,
+CAAA84804N,SCUOLA MATERNA STATALE(SEGARIU),SEGARIU,MEDIO CAMPIDANO,VIA DELLA PINETA,SCUOLA INFANZIA,https://www.istitutocomprensivovillamar.com,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivovillamar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivovillamar.com', "
+NUAA84103A,LODE' - INFANZIA,LODE',NUORO,VIA LUCA BANDIS,SCUOLA INFANZIA,https://www.ictorpe.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ictorpe.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ictorpe.it', port=443): Failed to resolve 'www.ictorpe."
+CAAA84802G,BEATA VERGINE D'ITRIA(VILLAMAR),VILLAMAR,MEDIO CAMPIDANO,VIA CONCA MACCETU,SCUOLA INFANZIA,https://www.istitutocomprensivovillamar.com,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivovillamar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivovillamar.com', "
+CAAA83004C,EX ESMAS SAN BASILIO,SAN BASILIO,CAGLIARI,VIA SURCURI,SCUOLA INFANZIA,https://www.comprensivosenorbi.edu.it/,
+NUAA86202A,INFANZIA LOCERI,LOCERI,OGLIASTRA,VIA NAZARIO SAURO,SCUOLA INFANZIA,https://www.icbarisardo.edu.it/,Instagram: https://www.instagram.com/icbarisardo_tertenia
+CAAA8AN039,VIA CASTIGLIONE,CAGLIARI,CAGLIARI,VIA CASTIGLIONE. 108,SCUOLA INFANZIA,https://www.capoterra2.edu.it/,
+SSAA84501B,ALGHERO S. ANNA,ALGHERO,SASSARI,VIA S.ANNA 32,SCUOLA INFANZIA,https://istitutocomprensivo3alghero.edu.it/,
+CAAA84808T,SAN FRANCESCO BARUMINI,BARUMINI,MEDIO CAMPIDANO,PIAZZA S. FRANCESCO,SCUOLA INFANZIA,https://www.istitutocomprensivovillamar.com,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivovillamar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivovillamar.com', "
+NUAA87405Q,NUORO 1 - CAP. FRANCO STRAULLU,NUORO,NUORO,VIA DELLE FRASCHE 29,SCUOLA INFANZIA,https://www.ic2nuoro.edu.it/,
+CAAA873039,VIA BISERTA,QUARTUCCIU,CAGLIARI,VIA BISERTA,SCUOLA INFANZIA,https://istitutocomprensivoquartucciu.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063962265463&locale=it_IT ; Instagram: https://www.instagram.com/icermannocortis
+NUAA872032,MACOMER 1 - VIA ALDO MORO,MACOMER,NUORO,VIA ALDO MORO,SCUOLA INFANZIA,https://www.istitutocomprensivocaria.edu.it/,
+SSAA84006D,REGINA DEL CARMELO-BORTIGIADAS,BORTIGIADAS,GALLURA NORD-EST SARDEGNA,VIA TEMPIO - BORTIGIADAS,SCUOLA INFANZIA,https://www.comprensivotempio.edu.it/,
+CAAA8AC03N,SCUOLA INFANZIA ORROLI,ORROLI,CAGLIARI,VIA GIARDINI DELL'INFANZIA,SCUOLA INFANZIA,https://www.comprensivonurri.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61586376605966
+NUAA864011,SCUOLA INFANZIA -LANUSEI,LANUSEI,OGLIASTRA,VIA DELEDDA 3,SCUOLA INFANZIA,https://www.iclanusei.it/,Facebook: https://www.facebook.com/iclanusei ; Instagram: https://www.instagram.com/iclanusei
+SSAA80808Q,SCUOLA INFANZIA - VIDDALBA,VIDDALBA,SASSARI,VICOLO SCUOLE,SCUOLA INFANZIA,https://www.icbadesi.edu.it/,
+SSAA83603P,USINI-SCUOLA MATERNA STATALE,USINI,SASSARI,VIA PAGANINI - USINI,SCUOLA INFANZIA,https://www.icittiri-usini.edu.it/,
+CAAA870072,BINGIA MATTA (CAGLIARI),CAGLIARI,CAGLIARI,VIA BRIANZA,SCUOLA INFANZIA,https://www.icdevinu.edu.it/,
+NUAA86004R,PERDASDEFOGU - VIA BACCAREDDA,PERDASDEFOGU,OGLIASTRA,VIA BACCAREDDA 26,SCUOLA INFANZIA,https://www.istitutocomprensivojerzu.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivojerzu.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivojerzu.edu.it', "
+CAAA88902T,MONTEPONI (IGLESIAS),IGLESIAS,SULCIS IGLESIENTE,PIAZZA SANTA BARBARA,SCUOLA INFANZIA,https://www.comprensivoallori.edu.it/,
+NUAA87502C,NUORO 3 - APP. SANTO LANZAFAME,NUORO,NUORO,VIA TOGLIATTI 21,SCUOLA INFANZIA,https://www.ic3nuoro.edu.it/,
+CAAA8AB072,SCUOLA INFANZIA MANDAS,MANDAS,CAGLIARI,PIAZZA SATTA N.1,SCUOLA INFANZIA,https://www.istitutocomprensivoisili.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoisili.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoisili.edu.it', "
+SSAA80207Q,GIAVE,GIAVE,SASSARI,Non Disponibile,SCUOLA INFANZIA,https://www.icpozzomaggiore.edu.it/,
+SSAA027042,OLBIA - VIA CIMABUE,OLBIA,GALLURA NORD-EST SARDEGNA,OLBIA - VIA CIMABUE,SCUOLA INFANZIA,https://www.terzocircolo.com/,
+NUAA835077,SCUOLA INFANZIA SEULO,SEULO,NUORO,VIA OSPITONE,SCUOLA INFANZIA,https://www.comprensivodesulo.edu.it/,
+SSAA80304C,SCUOLA INFANZIA,PALAU,GALLURA NORD-EST SARDEGNA,VIA LA GALATEA,SCUOLA INFANZIA,https://www.icmagnonsantateresagallura.edu.it/,
+SSAA84902Q,VIA MANZONI - SASSARI,SASSARI,SASSARI,VIA MANZONI 1,SCUOLA INFANZIA,https://www.icmonteroselloaltoss.edu.it/,Facebook: https://www.facebook.com/icmonteroselloalto
+CAAA84101Q,SCUOLA MATERNA SAN SPERATE,SAN SPERATE,CAGLIARI,VIA GARAU,SCUOLA INFANZIA,https://www.scuolasansperate.edu.it/,
+CAAA89801G,FLUMINI (QUARTU S.ELENA),QUARTU SANT'ELENA,CAGLIARI,VIA DEI NASTURZI,SCUOLA INFANZIA,https://ic6quartu.edu.it/,Facebook: https://www.facebook.com/ic63quartu
+SSAA840029,Non Disponibile,TEMPIO PAUSANIA,GALLURA NORD-EST SARDEGNA,Non Disponibile,SCUOLA INFANZIA,https://www.comprensivotempio.edu.it/,
+CAAA033063,SCUOLA MATERNA VIA VERDI,SESTU,CAGLIARI,VIA VERDI,SCUOLA INFANZIA,https://www.primocircolosgboscosestu.edu.it/,Facebook: https://www.facebook.com/primocircolosestu
+SSAA80206P,VIA GIOVANNI XXIII 11- BONORVA,BONORVA,SASSARI,VIA GIOVANNI XXIII11 - BONORVA,SCUOLA INFANZIA,https://www.icpozzomaggiore.edu.it/,
+CAAA83502D,VIA ALDO MORO (SAN VITO),SAN VITO,CAGLIARI,VIA ALDO MORO,SCUOLA INFANZIA,https://icvillaputzusanvito.edu.it/,
+CAAA844017,VIA TEMO (ELMAS),ELMAS,CAGLIARI,VIA TEMO,SCUOLA INFANZIA,https://www.comprensivoelmas.edu.it/,
+SSAA825038,FRAZ MURTA MARIA,OLBIA,GALLURA NORD-EST SARDEGNA,VIA SAN GIUSEPPE,SCUOLA INFANZIA,https://www.icloiri.edu.it/,
+NUAA821068,OVODDA - VIA PUDDU,OVODDA,NUORO,VIA DOTTOR VINCENZO PUDDU,SCUOLA INFANZIA,https://www.icgavoi.edu.it/,
+SSAA81301X,SCUOLA DELL'INFANZIA,OSSI,SASSARI,VIA FIORDALISO,SCUOLA INFANZIA,https://www.icantoniogramsciossi.edu.it/,Instagram: https://www.instagram.com/icgramsciossi
+SSAA833015,DUE STRADE,LA MADDALENA,GALLURA NORD-EST SARDEGNA,VIA TERRALUGIANA,SCUOLA INFANZIA,https://www.ic-lamaddalena.edu.it/,
+CAAA882023,VIA PALESTRINA,QUARTU SANT'ELENA,CAGLIARI,VIA BOCCHERINI,SCUOLA INFANZIA,https://www.icporcusatta.edu.it/,
+SSAA80602T,SCUOLA INFANZIA BUDDUSO',BUDDUSO',GALLURA NORD-EST SARDEGNA,VIA MONSIGNOR SINI,SCUOLA INFANZIA,https://www.istitutocomprensivobudduso.edu.it/,Instagram: https://www.instagram.com/ic.d.a.azuni.budduso
+CAAA82103L,SCUOLA INFANZIA S.ANNA ARRESI,SANT'ANNA ARRESI,SULCIS IGLESIENTE,VIA CAGLIARI N. 6,SCUOLA INFANZIA,https://www.istitutocomprensivoteulada.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoteulada.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoteulada.it', port"
+CAAA870094,"""ADA NEGRI """,CAGLIARI,CAGLIARI,VIA CASTAGNE VIZZA,SCUOLA INFANZIA,https://www.icdevinu.edu.it/,
+CAAA82102G,SCUOLA INFANZIA TEULADA,TEULADA,SULCIS IGLESIENTE,VIA BRIGATA SASSARI,SCUOLA INFANZIA,https://www.istitutocomprensivoteulada.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoteulada.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoteulada.it', port"
+SSAA83806D,VIA VIVALDI- SASSARI,SASSARI,SASSARI,VIA VIVALDI- SASSARI,SCUOLA INFANZIA,https://www.iclattedolceagro.edu.it/,
+SSAA820024,ANELA,ANELA,SASSARI,VIA NUOVA N. 31,SCUOLA INFANZIA,https://www.ics-bono.edu.it/,
+SSAA842043,STINTINO,STINTINO,SASSARI,VIA LEPANTO,SCUOLA INFANZIA,https://www.ic2portotorres.edu.it/,
+ORAA81203T,MILIS,MILIS,ORISTANO,VIA FRABASSALLUS SN,SCUOLA INFANZIA,https://www.icsanveromilis.edu.it/,
+NUAA835011,DESULO - ISSIRIA,DESULO,NUORO,VIA ANTONIO GRAMSCI 70,SCUOLA INFANZIA,https://www.comprensivodesulo.edu.it/,
+ORAA803011,SAMUGHEO,SAMUGHEO,ORISTANO,VIA PRINCIPE AMEDEO,SCUOLA INFANZIA,https://www.comprensivosamugheo.edu.it/,
+SSAA85204N,FRAZ. CANIGA,SASSARI,SASSARI,S.V. SANT'ANATOLIA,SCUOLA INFANZIA,https://www.icsandonato.edu.it/,
+CAAA812061,VIA SCIROCCO ( CAGLIARI ),CAGLIARI,CAGLIARI,VIA SCIROCCO,SCUOLA INFANZIA,https://www.randaccio-tuveri-donmilani-colombo.edu.it/,
+SSAA82008A,BURGOS,BURGOS,SASSARI,VIA PIO IX,SCUOLA INFANZIA,https://www.ics-bono.edu.it/,
+CAAA8AF024,VIA DELLE ORCHIDEE,SELARGIUS,CAGLIARI,VIA DELLE ORCHIDEE,SCUOLA INFANZIA,https://www.istitutocomprensivo2selargius.edu.it/,Facebook: https://www.facebook.com/people/Ic2selargius/61565405282742 ; Instagram: https://www.instagram.com/ic2selargius
+SSAA80803E,TRINITA' D'AGULTU E VIGNOLA,TRINITA' D'AGULTU E VIGNOLA,GALLURA NORD-EST SARDEGNA,VIA DEI MILLE,SCUOLA INFANZIA,https://www.icbadesi.edu.it/,
+SSAA855012,QUARTIERE RIZZEDDU- SASSARI,SASSARI,SASSARI,QUARTIERE RIZZEDDU,SCUOLA INFANZIA,https://www.icpasqualetolass.it/,
+CAAA89805Q,VIA INGHILTERRA,QUARTU SANT'ELENA,CAGLIARI,VIA INGHILTERRA,SCUOLA INFANZIA,https://ic6quartu.edu.it/,Facebook: https://www.facebook.com/ic63quartu
+SSAA83204C,SCUOLA INFANZIA DI PORTO CERVO,ARZACHENA,GALLURA NORD-EST SARDEGNA,VIA CALA ROMANTICA 1,SCUOLA INFANZIA,https://www.comprensivoarzachena1.edu.it/,
+NUAA835044,ARITZO - VIA NUOVA,ARITZO,NUORO,VIA NUOVA,SCUOLA INFANZIA,https://www.comprensivodesulo.edu.it/,
+NUAA86006V,USSASSAI - VIA DON BOSCO,USSASSAI,OGLIASTRA,VIA EUROPA,SCUOLA INFANZIA,https://www.istitutocomprensivojerzu.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivojerzu.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivojerzu.edu.it', "
+SSAA05209X,OLBIA - SACRA FAMIGLIA,OLBIA,GALLURA NORD-EST SARDEGNA,VIA ESTONIA,SCUOLA INFANZIA,https://www.olbia4circolo.edu.it/,
+ORAA810014,MARRUBIU,MARRUBIU,ORISTANO,VIA GRAMSCI N.5,SCUOLA INFANZIA,https://www.comprensivomarrubiu.edu.it/,
+SSAA02507D,VIA ROMA - OLBIA,OLBIA,GALLURA NORD-EST SARDEGNA,VIA ROMA - OLBIA,SCUOLA INFANZIA,https://www.ddprimocircoloolbia.edu.it/,
+ORAA81403D,SOLANAS - CABRAS,CABRAS,ORISTANO,VIA REG. GIOVANNA 25,SCUOLA INFANZIA,https://www.istitutocomprensivocabras.edu.it/,
+NUAA835066,TONARA - VIA SANT'ANTONIO,TONARA,NUORO,VIA SANT'ANTONIO,SCUOLA INFANZIA,https://www.comprensivodesulo.edu.it/,
+SSAA85602V,SASSARI - VIA ORIANI,SASSARI,SASSARI,VIA ORIANI,SCUOLA INFANZIA,https://www.icbrigatasassari.edu.it/,
+CAAA845035,INFANZIA SANTA CROCE,PULA,CAGLIARI,VIA S.EFISIO,SCUOLA INFANZIA,https://www.comprensivopula.edu.it/,
+SSAA84403N,ALGHERO - FRAZ. FERTILIA,ALGHERO,SASSARI,LUNGOMARE ROVIGNO 17,SCUOLA INFANZIA,https://www.istitutocomprensivo1alghero.edu.it/,
+SSAA820057,ILLORAI,ILLORAI,SASSARI,VIA SAN PIETRO 26,SCUOLA INFANZIA,https://www.ics-bono.edu.it/,
+NUAA86306A,URZULEI - VIA GRAZIA DELEDDA,URZULEI,OGLIASTRA,VIA GRAZIA DELEDDA,SCUOLA INFANZIA,https://comprensivobaunei.edu.it/,
+CAAA83905X,SCUOLA INFANZIA EX ESMAS SERRENTI,SERRENTI,MEDIO CAMPIDANO,VIA NAZIONALE,SCUOLA INFANZIA,https://www.istitutocomprensivosanluri.edu.it/,Facebook: https://www.facebook.com/comprensivosanluri ; Instagram: https://www.instagram.com/icsanlurieserrenti
+NUAA872065,NORAGUGUME - PIAZZA IV NOVEMBRE,NORAGUGUME,NUORO,PIAZZA IV NOVEMBRE,SCUOLA INFANZIA,https://www.istitutocomprensivocaria.edu.it/,
+ORAA829026,VIA E.D'ARBOREA TERRALBA,TERRALBA,ORISTANO,VIA ELEONORA D'ARBOREA,SCUOLA INFANZIA,https://www.istitutocomprensivoterralba.edu.it/,
+SSAA812036,SCUOLA INFANZIA ROMANA,ROMANA,SASSARI,VIA ROMA,SCUOLA INFANZIA,https://www.icvillanovam.edu.it/,
+SSAA838018,FRAZ. LA CORTE,SASSARI,SASSARI,VIA GIRARDENGO,SCUOLA INFANZIA,https://www.iclattedolceagro.edu.it/,
+ORAA82802A,"BOSA - ""COLLODI""",BOSA,ORISTANO,VIA G.A. PISCHEDDA,SCUOLA INFANZIA,https://www.istitutocomprensivobosa.edu.it/,
+SSAA83003Q,SC.INFANZIA V. MONTESSORI-TELTI,TELTI,GALLURA NORD-EST SARDEGNA,VIA MONTESSORI 3A,SCUOLA INFANZIA,https://www.icmonti.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icmonti.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icmonti.gov.it', port=443): Failed to resolve 'www."
+SSAA85203L,FRAZ. BANCALI,SASSARI,SASSARI,VIA BANCALEDDU,SCUOLA INFANZIA,https://www.icsandonato.edu.it/,
+SSAA812047,SCUOLA INFANZIA OLMEDO,OLMEDO,SASSARI,VIA XVI LUGLIO,SCUOLA INFANZIA,https://www.icvillanovam.edu.it/,
+ORAA82003R,SCUOLA DELL'INFANZIA DI SILI',ORISTANO,ORISTANO,VIA MARTIRI DEL CONGO - SILI',SCUOLA INFANZIA,https://www.istitutocomprensivo1-2oristano.edu.it/,
+NUAA865051,MEANA SARDO - CORSO G.M. AGUS,MEANA SARDO,NUORO,CORSO G. MURA AGUS 4,SCUOLA INFANZIA,https://www.comprensivoatzara.edu.it/,
+CAAA86302N,VIA CALABRIA (SARDARA),SARDARA,MEDIO CAMPIDANO,VIA CALABRIA 2,SCUOLA INFANZIA,https://www.icsangavino.edu.it/,
+CAAA84205Q,EX ESMAS VALLERMOSA,VALLERMOSA,CAGLIARI,VIA ROMA 39,SCUOLA INFANZIA,https://www.comprensivodecimoputzu.edu.it/,
+NUAA85403C,ONANI' - VIA CAVOUR,ONANI',NUORO,VIA CAVOUR 16,SCUOLA INFANZIA,https://www.icsbitti.it/,
+CAAA87005X,"SCUOLA MAT.OSPEDALE ""BROTZU"" CA",CAGLIARI,CAGLIARI,VIA PERETTI,SCUOLA INFANZIA,https://www.icdevinu.edu.it/,
+NUAA877013,OROSEI - SCUOLA DELL'INFANZIA,OROSEI,NUORO,VIA SAN FRANCESCO 1,SCUOLA INFANZIA,https://www.icorosei.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivoorosei4629
+SSAA82505A,SCUOLA INFANZIA PADRU,PADRU,GALLURA NORD-EST SARDEGNA,VIA KENNEDY,SCUOLA INFANZIA,https://www.icloiri.edu.it/,
+NUAA835022,DESULO - OVOLACCIO,DESULO,NUORO,VIA CAGLIARI 66,SCUOLA INFANZIA,https://www.comprensivodesulo.edu.it/,
+CAAA873028,VIA DELLE SERRE (QUARTUCCIU),QUARTUCCIU,CAGLIARI,VIA DELLE SERRE,SCUOLA INFANZIA,https://istitutocomprensivoquartucciu.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063962265463&locale=it_IT ; Instagram: https://www.instagram.com/icermannocortis
+ORAA82803B,"BOSA - ""RODARI""",BOSA,ORISTANO,PIAZZA ANGIOY,SCUOLA INFANZIA,https://www.istitutocomprensivobosa.edu.it/,
+SSAA826045,LUOGOSANTO,LUOGOSANTO,GALLURA NORD-EST SARDEGNA,Non Disponibile,SCUOLA INFANZIA,https://www.icscalangianus.edu.it/,Facebook: https://www.facebook.com/icscalangianus
+CAAA866014,VIA FRATELLI CERVI (SERRAMANNA),SERRAMANNA,MEDIO CAMPIDANO,VIA FRATELLI CERVI,SCUOLA INFANZIA,https://www.comprensivoserramanna.edu.it/,
+SSAA842021,VILLAGGIO SATELLITE - BELLIENI,PORTO TORRES,SASSARI,VIA DELLA CULTURA ANG. VIA DELLA RIN,SCUOLA INFANZIA,https://www.ic2portotorres.edu.it/,
+CAAA86201R,SU PLANU (SELARGIUS),SELARGIUS,CAGLIARI,VIA METASTASIO,SCUOLA INFANZIA,https://www.istitutocomprensivosuplanu.edu.it/,
+CAAA88405T,COLLE ZEPPARA,GUSPINI,MEDIO CAMPIDANO,VIA MARABINI 12,SCUOLA INFANZIA,https://www.istitutocomprensivoguspini.edu.it/,
+CAAA828019,SCUOLA MATERNA ST. GUASILA,GUASILA,CAGLIARI,VIA E. D'ARBOREA,SCUOLA INFANZIA,https://www.comprensivoguasila.it/,Facebook: https://www.facebook.com/profile.php?id=100086183356283 ; Instagram: https://www.instagram.com/ic_gaetanocima_guasila
+ORAA82203C,SEDILO,SEDILO,ORISTANO,VIA CARLO ALBERTO,SCUOLA INFANZIA,https://www.istitutocomprensivoghilarza.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivoghilarza.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivoghilarza.edu"
+SSAA84301Q,SORSO - VIA CAPPUCCINI,SORSO,SASSARI,SORSO - VIA CAPPUCCINI,SCUOLA INFANZIA,https://www.icsorso.edu.it/,
+CAAA87802B,VIA S. MARIA (DOLIANOVA),DOLIANOVA,CAGLIARI,VIA S. MARIA,SCUOLA INFANZIA,https://www.comprensivodolianova.edu.it/,
+SSAA841036,BORGONA,PORTO TORRES,SASSARI,VIA PRINCIPE DI PIEMONTE 27/29,SCUOLA INFANZIA,https://www.comprensivo1portotorres.edu.it/,
+NUAA821057,OLLOLAI,OLLOLAI,NUORO,VIA REPUBBLICA 1,SCUOLA INFANZIA,https://www.icgavoi.edu.it/,
+ORAA82104N,GONNOSNO',GONNOSNO',ORISTANO,CORSO UMBERTO,SCUOLA INFANZIA,https://istitutocomprensivodiales.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivoales5352 ; Instagram: https://www.instagram.com/ic_alesnonsiferma
+NUAA86003Q,OSINI - VIA MARCONI,OSINI,OGLIASTRA,VIA MARCONI 1,SCUOLA INFANZIA,https://www.istitutocomprensivojerzu.edu.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivojerzu.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivojerzu.edu.it', "
+SSAA85101P,Non Disponibile,SASSARI,SASSARI,Non Disponibile,SCUOLA INFANZIA,https://iclipunti.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoLiPunti
+CAAA8AG02X,SS.GIORGIO E CATERINA EX ESMAS,CAGLIARI,CAGLIARI,VIA LEO,SCUOLA INFANZIA,https://www.icgiovannililliu.edu.it/,YouTube: https://www.youtube.com/channel/UCO9OKKxUb-ODC82QsPBBLQg/featured
+ORAA81201Q,SAN VERO MILIS,SAN VERO MILIS,ORISTANO,VIA UMBERTO I N. 1,SCUOLA INFANZIA,https://www.icsanveromilis.edu.it/,
+CAAA83005D,SUELLI,SUELLI,CAGLIARI,VIA LEOPARDI N.4,SCUOLA INFANZIA,https://www.comprensivosenorbi.edu.it/,
+NUAA863026,SANTA MARIA NAVARRESE,BAUNEI,OGLIASTRA,VIA PLAMMAS25,SCUOLA INFANZIA,https://comprensivobaunei.edu.it/,
+NUAA871036,DORGALI - CALA GONONE,DORGALI,NUORO,VIA DELLE GROTTE,SCUOLA INFANZIA,https://www.istitutocomprensivodorgali.edu.it/,Facebook: https://www.facebook.com/people/Istituto-Comprensivo-Gisellu-Dorgali/100076873419884

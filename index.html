@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maschera di ricerca – Scuole in fiera</title>
+<style>
+:root{
+  --bg:#f5f4fb;--card:#fff;--ink:#241f45;--muted:#6b6890;--line:#e5e2f2;
+  --c1:#5b4bdb;--c2:#d63a72;--c3:#0b8577;--c1s:#ece9ff;--c2s:#ffe7f0;--c3s:#dcf5f0;
+  --on:#fff;--ok:#0b7a52;--shadow:0 1px 2px rgba(36,31,69,.05),0 10px 28px rgba(36,31,69,.07);
+  --display:'Trebuchet MS',system-ui,sans-serif;--body:system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#15122b;--card:#1f1b3b;--ink:#f1efff;--muted:#aca8cf;--line:#352f60;
+  --c1:#a79bff;--c2:#ff8fb3;--c3:#4fd8c8;--c1s:#2b2560;--c2s:#47203f;--c3s:#143f3e;
+  --on:#16122c;--ok:#4fd8a0;--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.28);color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);
+  background-image:radial-gradient(700px 380px at 0% -4%,var(--c1s),transparent 70%),radial-gradient(640px 360px at 100% 0%,var(--c2s),transparent 70%);background-repeat:no-repeat}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--display);margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.05;font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.top{padding-top:34px}
+.eyebrow{font-size:13px;font-weight:600;color:var(--muted);margin-bottom:10px}
+.sub{color:var(--muted);max-width:60ch;margin-top:10px;font-size:17px}
+.stack{display:flex;flex-direction:column;gap:18px;padding:26px 0 60px}
+.panel{background:var(--card);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+.ph{display:flex;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.ph .pn{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--c1s);color:var(--c1);font:700 16px var(--display)}
+.ph h3{flex:1}
+.tools{display:flex;gap:8px}
+label,.lbl{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-bottom:5px}
+input[type=text],input[type=number],select,textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid var(--c1s);border-color:var(--c1)}
+input[type=radio],input[type=checkbox]{accent-color:var(--c1);width:17px;height:17px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.radios{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px}
+.radios label{display:flex;align-items:center;gap:8px;margin:0;color:var(--ink);font-size:15px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 14px;font:500 14px var(--body);cursor:pointer}
+.chip:hover{background:var(--c1s)}
+.chip[aria-pressed="true"]{background:var(--c1);color:var(--on);border-color:var(--c1)}
+.grp{font-size:13px;font-weight:700;color:var(--muted);margin:14px 0 8px}
+.grp:first-child{margin-top:0}
+.btn{border:1.5px solid var(--c1);background:var(--card);color:var(--c1);padding:10px 20px;border-radius:999px;font:700 15px var(--body);cursor:pointer}
+.btn:hover{box-shadow:var(--shadow)}
+.btn.pri{background:var(--c1);color:var(--on)}
+.btn.sm{padding:6px 14px;font-size:14px;font-weight:600;border-color:var(--line);color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.note{font-size:14px;color:var(--muted)}
+.xbtn{border:0;background:transparent;color:var(--muted);font-size:20px;cursor:pointer;padding:0 6px;margin-left:-6px}
+.xbtn:hover{color:var(--c2)}
+.fold{padding:0}
+.fold>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:18px 22px;cursor:pointer;font:700 17px var(--display)}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+.fold[open]>summary::after{transform:rotate(225deg)}
+.fold>summary small{font:500 14px var(--body);color:var(--muted)}
+.fold>.fb{padding:0 22px 22px}
+.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:0 0 18px}
+.step{background:var(--bg);border-radius:16px;padding:12px 16px;border-left:5px solid var(--c1)}
+.step:nth-child(2){border-left-color:var(--c2)}.step:nth-child(3){border-left-color:var(--c3)}.step:nth-child(4){border-left-color:#e6b422}
+.step .t{font:700 16px var(--display)}.step .d{font-size:14px;color:var(--muted)}
+.step label{display:flex;align-items:center;gap:8px;margin:8px 0 0;color:var(--ink);font-size:14px;font-weight:500}
+.opt{display:flex;gap:10px;align-items:flex-start;font-size:15px;font-weight:500;color:var(--ink);margin-top:12px}
+.opt input{margin-top:3px}
+.out{background:var(--c3);color:var(--on)}
+.out h3{color:var(--on)}
+.out .note{color:var(--on);opacity:.9}
+.out textarea{min-height:360px;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;resize:vertical;color:var(--ink)}
+.out .btn{background:var(--on);color:var(--c3);border-color:var(--on)}
+.msg{font-size:14px;font-weight:600}
+</style>
+</head>
+<body>
+<header class="top wrap">
+  <div class="eyebrow">Gruppo buone pratiche</div>
+  <h1>Maschera di ricerca</h1>
+  <p class="sub">Scegli territorio, tipi di scuola e fonti: in fondo alla pagina trovi il prompt di ricerca già pronto da copiare.</p>
+</header>
+
+<main class="wrap">
+<div class="stack">
+
+  <div class="panel">
+    <div class="ph"><span class="pn">1</span><h3>Territorio</h3><span class="tools"><button class="btn sm" type="button" data-act="reset">Pulisci tutto</button></span></div>
+    <div class="row">
+      <div><label for="regione">Regione</label><select id="regione"></select></div>
+      <div><label for="provincia">Provincia</label><select id="provincia"></select></div>
+      <div><label for="comune">Comune</label><input type="text" id="comune" placeholder="es. Legnano" autocomplete="off"></div>
+    </div>
+    <div class="radios" role="radiogroup" aria-label="Ambito della ricerca">
+      <label><input type="radio" name="ambito" value="comune"> Solo il comune</label>
+      <label><input type="radio" name="ambito" value="provincia"> Tutta la provincia</label>
+      <label><input type="radio" name="ambito" value="regione"> Tutta la regione</label>
+    </div>
+    <p class="note" style="margin-top:10px">Con "Solo il comune" le scuole dei comuni vicini restano escluse, anche se i progetti sono migliori.</p>
+  </div>
+
+  <div class="panel">
+    <div class="ph"><span class="pn">2</span><h3>Tipo di scuola</h3><span class="tools"><button class="btn sm" type="button" data-act="tipiTutti">Seleziona tutte</button><button class="btn sm" type="button" data-act="tipiNessuno">Nessuna</button></span></div>
+    <div id="tipi"></div>
+    <div class="radios" role="radiogroup" aria-label="Scuole paritarie">
+      <label><input type="radio" name="parit" value="si"> Includi paritarie</label>
+      <label><input type="radio" name="parit" value="no"> Solo statali</label>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="ph"><span class="pn">3</span><h3>Fonti</h3><span class="tools"><button class="btn sm" type="button" data-act="fontiTutte">Seleziona tutte</button><button class="btn sm" type="button" data-act="fontiNessuna">Nessuna</button></span></div>
+    <div id="fonti"></div>
+    <div class="actions"><input type="text" id="nuovaFonte" placeholder="Aggiungi una fonte (es. Il Cittadino di Lodi)" aria-label="Nuova fonte" style="flex:1;min-width:200px"><button class="btn sm" type="button" data-act="addFonte">Aggiungi</button></div>
+  </div>
+
+  <div class="panel">
+    <div class="ph"><span class="pn">4</span><h3>Tematica dei progetti <small class="note" style="font-weight:500">(facoltativa)</small></h3></div>
+    <label for="tema">Scrivi a mano una tematica specifica</label>
+    <textarea id="tema" rows="2" placeholder="es. intelligenza artificiale, sostenibilità e ambiente, robotica, teatro e linguaggi artistici, cittadinanza digitale…" style="resize:vertical"></textarea>
+    <p class="note" style="margin-top:8px">Se la lasci vuota, la ricerca cerca progetti di qualsiasi tema.</p>
+  </div>
+
+  <details class="panel fold">
+    <summary>Opzioni avanzate <small>periodo, numero di scuole, dati, fasi</small></summary>
+    <div class="fb">
+      <div class="row">
+        <div><label for="anni">Periodo (ultimi anni)</label><select id="anni"><option value="2">2 anni</option><option value="3">3 anni</option><option value="5">5 anni</option></select></div>
+        <div><label for="max">Numero massimo di scuole</label><input type="number" id="max" min="3" max="40"></div>
+      </div>
+      <div class="lbl" style="margin-top:18px">Dati da restituire</div>
+      <div class="chips" id="campi"></div>
+      <div class="lbl" style="margin-top:8px">Fasi della ricerca</div>
+      <div class="pipe" id="pipe"></div>
+      <label class="opt"><input type="checkbox" id="db"><span>Parti dal database delle scuole statali italiane<br><span class="note">Inserisce nel prompt l'elenco delle scuole già filtrato (codici, indirizzi, siti, social): l'assistente non deve aprire nessun file.</span></span></label>
+      <label class="opt"><input type="checkbox" id="istr"><span>Includi le istruzioni complete nel prompt<br><span class="note">Così funziona con qualsiasi assistente AI, anche senza skill o istruzioni installate.</span></span></label>
+    </div>
+  </details>
+
+  <div class="panel out" id="outBox">
+    <div class="ph"><h3>Il tuo prompt di ricerca</h3></div>
+    <p class="note" style="margin-bottom:12px">Si aggiorna da solo a ogni scelta. Copialo e incollalo in una chat con l'assistente AI che preferisci (con accesso al web).</p>
+    <label for="promptOut" style="color:var(--on)">Prompt</label>
+    <textarea id="promptOut" readonly></textarea>
+    <div class="actions"><button class="btn" type="button" data-act="copy">Copia il prompt</button><span class="msg" id="msg" role="status"></span><span class="note" id="count" style="margin-left:auto"></span></div>
+  </div>
+
+</div>
+</main>
+
+<script>
+(function(){
+var KEY='maschera-ricerca-scuole-v1';
+var STEPS=[
+ {k:'cand',n:'Candidati',skill:'ricerca-scuole-candidati',d:'Cerca scuole e progetti su giornali locali, siti scolastici e premi.'},
+ {k:'anag',n:'Anagrafica',skill:'ricerca-scuole-anagrafica',d:'Codice meccanografico, tipo di scuola, indirizzo.'},
+ {k:'val',n:'Valutazione',skill:'ricerca-scuole-valutazione',d:'Impatto, interattività, tratto distintivo e Gardner.'},
+ {k:'cons',n:'Consegna',skill:'ricerca-scuole-consegna',d:'Elenco finale con fonti, lacune e prossimo passo.'}
+];
+var PROV={
+ 'Abruzzo':['Chieti','L\'Aquila','Pescara','Teramo'],
+ 'Basilicata':['Matera','Potenza'],
+ 'Calabria':['Catanzaro','Cosenza','Crotone','Reggio Calabria','Vibo Valentia'],
+ 'Campania':['Avellino','Benevento','Caserta','Napoli','Salerno'],
+ 'Emilia-Romagna':['Bologna','Ferrara','Forlì-Cesena','Modena','Parma','Piacenza','Ravenna','Reggio Emilia','Rimini'],
+ 'Friuli-Venezia Giulia':['Gorizia','Pordenone','Trieste','Udine'],
+ 'Lazio':['Frosinone','Latina','Rieti','Roma','Viterbo'],
+ 'Liguria':['Genova','Imperia','La Spezia','Savona'],
+ 'Lombardia':['Bergamo','Brescia','Como','Cremona','Lecco','Lodi','Mantova','Milano','Monza e della Brianza','Pavia','Sondrio','Varese'],
+ 'Marche':['Ancona','Ascoli Piceno','Fermo','Macerata','Pesaro e Urbino'],
+ 'Molise':['Campobasso','Isernia'],
+ 'Piemonte':['Alessandria','Asti','Biella','Cuneo','Novara','Torino','Verbano-Cusio-Ossola','Vercelli'],
+ 'Puglia':['Bari','Barletta-Andria-Trani','Brindisi','Foggia','Lecce','Taranto'],
+ 'Sardegna':['Cagliari','Gallura Nord-Est Sardegna','Medio Campidano','Nuoro','Ogliastra','Oristano','Sassari','Sulcis Iglesiente'],
+ 'Sicilia':['Agrigento','Caltanissetta','Catania','Enna','Messina','Palermo','Ragusa','Siracusa','Trapani'],
+ 'Toscana':['Arezzo','Firenze','Grosseto','Livorno','Lucca','Massa-Carrara','Pisa','Pistoia','Prato','Siena'],
+ 'Trentino-Alto Adige':['Bolzano','Trento'],
+ 'Umbria':['Perugia','Terni'],
+ 'Valle d\'Aosta':['Aosta'],
+ 'Veneto':['Belluno','Padova','Rovigo','Treviso','Venezia','Verona','Vicenza']
+};
+var REGIONI=Object.keys(PROV);
+var TIPI={
+ 'Licei':['Liceo scientifico','Liceo classico','Liceo linguistico','Liceo scienze umane','Liceo artistico','Liceo musicale e coreutico'],
+ 'Istituti tecnici':['Tecnico economico','Tecnico tecnologico'],
+ 'Istituti professionali':['Professionale alberghiero','Professionale servizi','Professionale industria e artigianato'],
+ 'Altro':['IIS e omnicomprensivi (multi-indirizzo)'],
+ 'Altri ordini':['Scuola dell\'infanzia','Scuola primaria','Scuola secondaria di I grado','Istituto comprensivo','CPIA (centri territoriali)','Convitti','Educandati']
+};
+var FONTI={
+ 'Stampa scuola':['Orizzonte Scuola','Tecnica della Scuola'],
+ 'Social':['Instagram','Facebook','YouTube','TikTok'],
+ 'Siti ufficiali':['Siti delle scuole e PTOF','Cataloghi istituzionali (Regione, USR)'],
+ 'Premi e reti':['Premi e concorsi regionali','Università e musei partner'],
+ 'Reti e programmi nazionali ed europei':['INDIRE (reti e Avanguardie educative)','Erasmus+','eTwinning','SAFI (Scuola di Alta Formazione, safi.istruzione.it)']
+};
+var GENERICA='Quotidiani e siti locali del territorio indicato';
+var GIORNALI_REG={
+ 'Abruzzo':['Il Centro','Il Messaggero Abruzzo','AbruzzoWeb','PrimaDaNoi'],
+ 'Basilicata':['Il Quotidiano del Sud','La Gazzetta del Mezzogiorno','Basilicata24','SassiLive'],
+ 'Calabria':['Gazzetta del Sud','Il Quotidiano del Sud','Corriere della Calabria','LaC News24'],
+ 'Campania':['Il Mattino','Repubblica Napoli','Corriere del Mezzogiorno','NapoliToday','Il Roma'],
+ 'Emilia-Romagna':['Il Resto del Carlino','Gazzetta di Parma','Gazzetta di Modena','Gazzetta di Reggio','Libertà (Piacenza)','Corriere Romagna','Repubblica Bologna','Corriere di Bologna','BolognaToday','RavennaToday'],
+ 'Friuli-Venezia Giulia':['Il Piccolo','Messaggero Veneto','Il Friuli','UdineToday','TriestePrima'],
+ 'Lazio':['Il Messaggero','RomaToday','Repubblica Roma','Corriere Roma','Il Tempo','LatinaToday'],
+ 'Liguria':['Il Secolo XIX','Repubblica Genova','GenovaToday','Genova24'],
+ 'Lombardia':['Il Giorno','Corriere della Sera (Lombardia)','Repubblica Milano','MilanoToday'],
+ 'Marche':['Corriere Adriatico','Il Resto del Carlino','Cronache Maceratesi','AnconaToday'],
+ 'Molise':['Primonumero','Il Quotidiano del Molise'],
+ 'Piemonte':['La Stampa','Repubblica Torino','Corriere Torino','TorinoToday','Torino Oggi'],
+ 'Puglia':['La Gazzetta del Mezzogiorno','Repubblica Bari','BariToday','Il Nuovo Quotidiano di Puglia','LecceInPrima'],
+ 'Sardegna':['L\'Unione Sarda','La Nuova Sardegna','Sardinia Post','CagliariPad'],
+ 'Sicilia':['Giornale di Sicilia','La Sicilia','Repubblica Palermo','PalermoToday','CataniaToday','LiveSicilia'],
+ 'Toscana':['La Nazione','Il Tirreno','Corriere Fiorentino','Repubblica Firenze','FirenzeToday'],
+ 'Trentino-Alto Adige':['L\'Adige','Alto Adige','Il Dolomiti','Salto.bz'],
+ 'Umbria':['Corriere dell\'Umbria','La Nazione Umbria','PerugiaToday','Umbria24'],
+ 'Valle d\'Aosta':['AostaSera','La Vallée Notizie'],
+ 'Veneto':['Il Gazzettino','Corriere del Veneto','Il Mattino di Padova','La Nuova Venezia','L\'Arena','Il Giornale di Vicenza','TrevisoToday','PadovaOggi','VeneziaToday']
+};
+var GIORNALI_LOC={
+ 'milano':['MilanoToday','Corriere Milano','Repubblica Milano','Il Giorno Milano'],
+ 'legnano':['LegnanoNews'],
+ 'varese':['VareseNews','La Prealpina','MalpensaNews'],
+ 'busto arsizio':['VareseNews','MalpensaNews'],
+ 'gallarate':['VareseNews','MalpensaNews'],
+ 'bergamo':['L\'Eco di Bergamo','BergamoNews','Prima Bergamo'],
+ 'brescia':['Giornale di Brescia','Brescia Oggi','BresciaToday'],
+ 'como':['La Provincia di Como','Prima Como','ComoZero'],
+ 'pavia':['La Provincia Pavese'],
+ 'lecco':['Lecco Notizie','LeccoToday'],
+ 'monza':['Il Cittadino di Monza e Brianza','MBNews','MonzaToday'],
+ 'monza e della brianza':['Il Cittadino di Monza e Brianza','MBNews','MonzaToday'],
+ 'cremona':['La Provincia di Cremona','Cremona Oggi'],
+ 'mantova':['La Gazzetta di Mantova','MantovaUno'],
+ 'lodi':['Il Cittadino di Lodi'],
+ 'sondrio':['La Provincia di Sondrio'],
+ 'torino':['TorinoToday','Torino Oggi','La Stampa Torino'],
+ 'genova':['GenovaToday','Genova24','Il Secolo XIX'],
+ 'bologna':['BolognaToday','Repubblica Bologna','Corriere di Bologna'],
+ 'firenze':['FirenzeToday','Repubblica Firenze','Corriere Fiorentino'],
+ 'roma':['RomaToday','Repubblica Roma','Corriere Roma'],
+ 'napoli':['NapoliToday','Il Mattino','Repubblica Napoli'],
+ 'palermo':['PalermoToday','Giornale di Sicilia','LiveSicilia'],
+ 'bari':['BariToday','Repubblica Bari']
+};
+var CAMPI=[['link','Link alle fonti'],['codice','Codice meccanografico'],['tipo','Tipo di scuola'],['gardner','Intelligenza di Gardner'],['motivo','Motivo per essere presenti'],['sito','Sito e social della scuola']];
+
+function defaults(){return {regione:'',provincia:'',comune:'',ambito:'comune',tipi:[],paritarie:true,fonti:[],extraFonti:[],anni:3,max:10,istruzioni:true,db:true,tema:'',campi:['link','codice','tipo','gardner','motivo','sito'],pipe:{anag:true,val:true,cons:true}}}
+var C=defaults();
+try{var raw=localStorage.getItem(KEY);if(raw){var o=JSON.parse(raw);if(o&&typeof o==='object'){C=Object.assign(defaults(),o);C.pipe=Object.assign(defaults().pipe,o.pipe||{})}}}catch(e){}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(C))}catch(e){}}
+
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function nn(s){return String(s||'').trim().toLowerCase()}
+function allTipi(){var a=[];for(var g in TIPI)a=a.concat(TIPI[g]);return a}
+function allFonti(){var a=[];for(var g in FONTI)a=a.concat(FONTI[g]);return a}
+function fontiTerritorio(){
+ var reg=C.regione&&GIORNALI_REG[C.regione]?GIORNALI_REG[C.regione]:[],loc=[],seen={};
+ [C.comune,C.provincia].forEach(function(x){var k=nn(x);if(k&&GIORNALI_LOC[k]&&!seen[k]){seen[k]=1;GIORNALI_LOC[k].forEach(function(n){if(loc.indexOf(n)<0&&reg.indexOf(n)<0)loc.push(n)})}});
+ return {reg:reg,loc:loc,gen:!!(C.regione||C.provincia||C.comune)};
+}
+function sanFonti(){
+ var t=fontiTerritorio(),ok=allFonti().concat(C.extraFonti,t.reg,t.loc,t.gen?[GENERICA]:[]);
+ C.fonti=C.fonti.filter(function(f){return ok.indexOf(f)>=0});
+}
+
+/* ---------- prompt ---------- */
+var DBBASE='https://raw.githubusercontent.com/giadycan3-commits/database-scuole/main/data/csv/';
+var DBORD={'Liceo scientifico':'licei','Liceo classico':'licei','Liceo linguistico':'licei','Liceo scienze umane':'licei','Liceo artistico':'licei','Liceo musicale e coreutico':'licei','Tecnico economico':'istituti-tecnici','Tecnico tecnologico':'istituti-tecnici','Professionale alberghiero':'istituti-professionali','Professionale servizi':'istituti-professionali','Professionale industria e artigianato':'istituti-professionali','IIS e omnicomprensivi (multi-indirizzo)':'sec-ii-non-indicato','Scuola dell\'infanzia':'infanzia','Scuola primaria':'primaria','Scuola secondaria di I grado':'secondaria-i-grado','Istituto comprensivo':'istituto-comprensivo','CPIA (centri territoriali)':'altro','Convitti':'altro','Educandati':'altro'};
+var CACHE={},PENDING={},CAP=300;
+var TIPRE={'Liceo scientifico':/SCIENTIFICO/,'Liceo classico':/CLASSICO/,'Liceo linguistico':/MAGISTRALE|SUPERIORE/,'Liceo scienze umane':/MAGISTRALE/,'Liceo artistico':/ARTISTICO|D'ARTE/,'Liceo musicale e coreutico':/MAGISTRALE|SUPERIORE/,'Tecnico economico':/COMMERCIALE|TURISMO|GEOMETRI|ECONOMICO|SOCIALI/,'Tecnico tecnologico':/INDUSTRIALE|AGRARIO|NAUTICO|AERONAUTICO|GEOMETRI|TECNOLOGICO/,'Professionale alberghiero':/ALBERGHIER/,'Professionale servizi':/SERVIZI|COMMERCIALI/,'Professionale industria e artigianato':/INDUSTRIA|AGRICOLTURA/};
+function slugReg(r){return r==='Friuli-Venezia Giulia'?'friuli-venezia-g':r.toLowerCase().replace(/[^a-z0-9]+/g,'-')}
+function norm(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z0-9]/g,'')}
+function parseCSV(t){var rows=[],r=[],f='',q=false,i=0,c;for(;i<t.length;i++){c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);rows.push(r);r=[];f=''}else if(c!=='\r')f+=c}if(f!==''||r.length){r.push(f);rows.push(r)}return rows}
+function ordiniNecessari(){
+ var ord=[];C.tipi.forEach(function(t){var o=DBORD[t];if(o&&ord.indexOf(o)<0)ord.push(o)});
+ if(ord.some(function(o){return o==='licei'||o==='istituti-tecnici'||o==='istituti-professionali'})&&ord.indexOf('sec-ii-non-indicato')<0)ord.push('sec-ii-non-indicato');
+ return ord;
+}
+function pathsNecessari(){
+ if(!C.regione||C.regione==='Trentino-Alto Adige'||C.regione==='Valle d\'Aosta')return [];
+ return ordiniNecessari().map(function(o){return o+'/'+slugReg(C.regione)});
+}
+function ensureData(){
+ pathsNecessari().forEach(function(p){
+  if(p in CACHE||PENDING[p])return;
+  PENDING[p]=1;
+  fetch('data/'+p+'.csv').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+   var rr=parseCSV(t),h=rr.shift();CACHE[p]=rr.filter(function(x){return x.length>=8}).map(function(x){var o={};h.forEach(function(k,i){o[k]=x[i]||''});return o});
+  }).catch(function(){CACHE[p]=false}).then(function(){delete PENDING[p];renderPrompt()});
+ });
+}
+function righeFiltrate(){
+ var righe=[],tutti=true,fallito=false,attesa=false;
+ ordiniNecessari().forEach(function(o){
+  var p=o+'/'+slugReg(C.regione),d=CACHE[p];
+  if(d===undefined){attesa=true;return}
+  if(d===false){fallito=true;return}
+  var sel=C.tipi.filter(function(t){return DBORD[t]===o});
+  d.forEach(function(r){
+   if(o==='licei'||o==='istituti-tecnici'||o==='istituti-professionali'){
+    if(sel.length&&!sel.some(function(t){return TIPRE[t]&&TIPRE[t].test(r.tip)}))return;
+   }
+   if(C.ambito==='comune'&&C.comune&&norm(r.com)!==norm(C.comune))return;
+   if(C.ambito==='provincia'&&C.provincia&&norm(r.prov)!==norm(C.provincia))return;
+   righe.push(r);
+  });
+ });
+ righe.sort(function(a,b){return (a.prov+a.com+a.den).localeCompare(b.prov+b.com+b.den)});
+ return {righe:righe,fallito:fallito,attesa:attesa};
+}
+function dbPrompt(){
+ var reg=C.regione;
+ if(!reg)return 'Punto di partenza: il database delle scuole statali italiane. Scegli una regione e dei tipi di scuola per includere qui l\'elenco delle scuole già filtrato.';
+ if(reg==='Trentino-Alto Adige'||reg==='Valle d\'Aosta')return 'Il database delle scuole statali italiane non contiene '+reg+': per questo territorio cerca le scuole sul web.';
+ if(!C.tipi.length)return 'Punto di partenza: il database delle scuole statali italiane. Scegli almeno un tipo di scuola per includere qui l\'elenco già filtrato.';
+ var R=righeFiltrate();
+ if(R.attesa)return 'Punto di partenza: il database delle scuole statali. Caricamento dell\'elenco in corso, attendi un istante (il prompt si aggiorna da solo).';
+ if(R.fallito)return dbPromptOld();
+ var n=R.righe.length,sh=R.righe.slice(0,CAP);
+ var s='Punto di partenza: il database delle scuole statali italiane (anno scolastico 2026/27, dati MIM). L\'elenco delle scuole che interessano è QUI SOTTO, già filtrato per territorio e tipo: non devi aprire nessun file né link. Righe nel formato: codice meccanografico | denominazione | comune (provincia) | indirizzo | tipologia | sito web | social trovati nella home del sito. Usa codice, indirizzo, sito e social senza cercarli di nuovo sul web. Nella colonna social, ERRORE significa che il sito non si è aperto; vuoto significa che in home non ci sono link social: in questi casi cerca sul web. Il database contiene solo scuole statali'+(C.paritarie?': le paritarie vanno cercate sul web':'')+'. Usa il web per i progetti e le attività. Nota: i plessi di uno stesso istituto condividono lo stesso sito; alcune scuole sono state accorpate di recente, quindi se un sito non corrisponde alla scuola, cercalo.\n\nELENCO SCUOLE ('+n+' trovate'+(n>CAP?', mostrate le prime '+CAP+': per le altre usa il web o restringi l\'area':'')+'):\n';
+ if(!n)return s+'(nessuna scuola corrisponde ai filtri: controlla il nome del comune o cerca sul web)';
+ return s+sh.map(function(r){return [r.cod,r.den,r.com+' ('+r.prov+')',r.ind,r.tip,r.sito,r.soc.replace(/ERRORE.*$/,'ERRORE')].join(' | ')}).join('\n');
+}
+function dbPromptOld(){
+ var reg=C.regione;
+ if(reg==='Trentino-Alto Adige'||reg==='Valle d\'Aosta')return 'Il database delle scuole statali italiane (file CSV pubblici su GitHub) non contiene '+reg+': per questo territorio cerca le scuole sul web.';
+ var slug=reg?(reg==='Friuli-Venezia Giulia'?'friuli-venezia-g':reg.toLowerCase().replace(/[^a-z0-9]+/g,'-')):null;
+ var ord=[];C.tipi.forEach(function(t){var o=DBORD[t];if(o&&ord.indexOf(o)<0)ord.push(o)});
+ if(C.tipi.indexOf('IIS e omnicomprensivi (multi-indirizzo)')<0&&ord.some(function(o){return o==='licei'||o==='istituti-tecnici'||o==='istituti-professionali'})&&ord.indexOf('sec-ii-non-indicato')<0)ord.push('sec-ii-non-indicato');
+ var files=slug&&ord.length?ord.map(function(o){return DBBASE+o+'/'+slug+'.csv'}):[];
+ var s='Punto di partenza: il database delle scuole statali italiane, pubblicato su GitHub come file CSV (uno per ordine di scuola e regione, ogni file si legge per intero). ';
+ if(files.length)s+='Apri questi file: '+files.join(' ; ')+'. ';
+ else s+='Il percorso dei file è '+DBBASE+'<ordine>/<regione>.csv (ordini: infanzia, primaria, secondaria-i-grado, istituto-comprensivo, licei, istituti-tecnici, istituti-professionali, sec-ii-non-indicato, altro); l\'elenco completo è in '+DBBASE+'indice.csv. ';
+ s+='Filtra le righe per territorio (colonne PROVINCIA e DESCRIZIONECOMUNE) e, nei file con più tipologie, per tipo (colonna DESCRIZIONETIPOLOGIAGRADOISTRUZIONESCUOLA). Da lì prendi codice meccanografico (CODICESCUOLA), denominazione, indirizzo, sito (colonna "Sito usato") e social (colonna "Social") già presenti, senza cercarli di nuovo sul web. Nella colonna "Social" il testo ERRORE significa che il sito non si è aperto e una cella vuota che in home non ci sono link social: in questi casi cerca sul web. Il database contiene solo scuole statali'+(C.paritarie?': le paritarie vanno cercate sul web':'')+'. Usa il web per i progetti e le attività. Se non riesci ad aprire i file, dillo e procedi con la ricerca sul web.';
+ return s;
+}
+function buildPrompt(){
+ var y=new Date().getFullYear(),L=[];
+ var fasi=STEPS.filter(function(s){return s.k==='cand'||C.pipe[s.k]});
+ if(C.istruzioni){
+  var TXT={
+   cand:'CANDIDATI. '+(C.db?'Parti dall\'elenco delle scuole del territorio nel database (vedi sotto). Poi cerca':'Cerca')+' sul web i loro progetti su giornali locali, siti delle scuole (news, PTOF, circolari), premi e concorsi, cataloghi istituzionali, università e musei partner. Usa query brevi e diverse, una ricerca per scuola o tema, e apri gli articoli promettenti per leggerli. Controlla che la scuola sia davvero nell\'area richiesta. Non attribuire a una scuola un progetto di cui la fonte non dice la scuola.',
+   anag:'ANAGRAFICA. Per ogni scuola indica codice meccanografico, tipo di scuola e indirizzo'+(C.db?' prendendoli dal database; solo per le scuole che nel database non ci sono, cercali sul web':'')+'. Il codice meccanografico ha 10 caratteri: se lo ricavi dall\'email istituzionale scrivi "dedotto dall\'email, da verificare su Scuola in Chiaro"; se non lo trovi scrivi "non trovato", senza inventarlo. Segnala le paritarie.',
+   val:'VALUTAZIONE. Per ogni scuola indica l\'impatto visivo, che cosa può fare il passante in 2-3 minuti, il tratto distintivo (premio, partner, impatto sociale). Distingui "documentata" (la fonte lo descrive) da "proposta mia" (idea di stand dedotta). Assegna un\'intelligenza di Gardner principale e una secondaria tra le nove, precisando che è una lettura interpretativa. Aggiungi un motivo concreto per essere presenti.',
+   cons:'CONSEGNA. Elenca le scuole dal candidato più forte al più debole, con link alle fonti e anno, poi indica che cosa manca o va verificato e un prossimo passo. Cita le fonti; nessuna citazione letterale oltre 15 parole.'
+  };
+  L.push('Sei un assistente di ricerca con accesso al web. Esegui queste fasi in ordine:');
+  fasi.forEach(function(s,i){L.push((i+1)+'. '+TXT[s.k])});
+  if(fasi.length<STEPS.length)L.push('Fermati dopo l\'ultima fase indicata; le altre non servono.');
+ }else{
+  L.push('Usa la skill "ricerca-attivita-scolastiche" ed esegui le fasi in sequenza: '+fasi.map(function(s){return s.skill}).join(' → ')+'.');
+  L.push('Se una di queste skill non è disponibile, svolgi direttamente quella fase: candidati (cerca scuole e progetti su giornali locali, siti scolastici e premi, con fonte e anno), anagrafica (codice meccanografico, tipo di scuola, indirizzo, senza inventare), valutazione (impatto visivo, interattività, tratto distintivo, Gardner, motivo per essere in fiera), consegna (elenco finale con link, cosa manca e prossimo passo).');
+  if(fasi.length<STEPS.length)L.push('Fermati dopo la fase "'+fasi[fasi.length-1].n+'"; salta quelle non indicate.');
+ }
+ L.push('');
+ L.push('Obiettivo: trovare buone pratiche e attività particolari delle scuole del territorio (di ogni ordine scelto) da presentare in uno stand di fiera (accattivanti per il passante, con una piccola parte interattiva e un elemento qualitativo forte).');
+ if(C.db){
+  L.push('');
+  L.push(dbPrompt());
+ }
+ L.push('');
+ var amb=C.ambito==='comune'?'solo il comune di '+(C.comune||'[comune da indicare]')+'. Escludi le scuole dei comuni limitrofi, anche se i progetti sono migliori':(C.ambito==='provincia'?'tutta la provincia di '+(C.provincia||'[provincia da indicare]'):'tutta la regione '+(C.regione||'[regione da indicare]'));
+ L.push('Territorio: '+(C.regione||'[regione da indicare]')+(C.provincia?', provincia di '+C.provincia:'')+(C.comune?', comune di '+C.comune:'')+'. Ambito: '+amb+'.');
+ var tipi=C.tipi.length===allTipi().length?'tutti i tipi':(C.tipi.length?C.tipi.join(', '):'nessuno indicato: scegli tu');
+ L.push('Istituti IIS e omnicomprensivi: se si cercano scuole secondarie di II grado includi anche gli IIS e gli istituti omnicomprensivi; se si cercano infanzia, primaria, secondaria di I grado o comprensivi includi anche gli omnicomprensivi, perché possono comprendere questi ordini. Per ognuno verifica (sito, PTOF, Scuola in Chiaro) quali ordini e indirizzi ha davvero, tieni solo quelli che corrispondono ai tipi scelti, scrivi gli ordini verificati in tipo_scuola e scarta l\'istituto se l\'ordine richiesto non risulta.');
+ L.push('Tipi di scuola: '+tipi+'. '+(C.paritarie?'Le paritarie sono incluse (segnalale).':'Solo scuole statali.'));
+ var soc=['Instagram','Facebook','YouTube','TikTok'].filter(function(x){return C.fonti.indexOf(x)>=0});
+ L.push('Fonti da usare: '+(C.fonti.length?C.fonti.join('; '):'nessuna indicazione, scegli le più adatte')+'.');
+ if(soc.length)L.push('Social ('+soc.join(', ')+'): cerca le pagine e i profili ufficiali delle scuole e post, reel o video su progetti, laboratori e open day. Molte pagine social non sono leggibili senza accesso: usa solo ciò che trovi davvero e indica il link del post; se un contenuto non è raggiungibile, scrivilo invece di dedurlo.');
+ var tema=String(C.tema||'').trim();
+ if(tema)L.push('Tematica specifica dei progetti: '+tema+'. Cerca e dai priorità ai progetti e alle attività che riguardano questa tematica; se una scuola ha progetti forti ma su altri temi, tienili in fondo all\'elenco e segnalalo.');
+ L.push('Periodo: dal '+(y-C.anni)+' a oggi. Segnala come "da riverificare" ciò che è più vecchio.');
+ L.push('Numero massimo di scuole: '+C.max+'.');
+ var lab={link:'link alle fonti',codice:'codice meccanografico',tipo:'tipo di scuola',gardner:'intelligenza di Gardner (principale e secondaria)',motivo:'un buon motivo per essere presenti in fiera',sito:'sito e social della scuola'};
+ L.push('Dati da restituire per ogni scuola: '+(C.campi.length?C.campi.map(function(k){return lab[k]}).join(', '):'solo nome e progetto')+'.');
+ L.push('');
+ L.push('Non inventare codici o progetti: se un dato non si trova scrivi "non trovato". Distingui sempre ciò che è documentato dalle tue proposte di stand. Non pubblicare nomi di singoli studenti minorenni. Se i risultati sono pochi, dillo e proponi di allargare area o fonti invece di riempire l\'elenco con candidati deboli.');
+ L.push('');
+ L.push('Alla fine, oltre all\'elenco leggibile, aggiungi un unico blocco JSON (un array, un record per scuola) con questi campi: scuola, comune, area_ok (true/false), tipo_scuola, codice_mecc, indirizzo, progetto, interattivita, interattivita_tipo ("documentata" o "proposta mia"), cosa_fanno_gli_studenti, impatto_visivo, tratto_distintivo, sito_web, social, fonti (array di {"url","anno"}), stato, gardner_principale, gardner_secondaria, motivo_per_esserci.');
+ return L.join('\n');
+}
+
+/* ---------- render ---------- */
+function chip(label,pressed,act,v){return '<button type="button" class="chip" aria-pressed="'+(pressed?'true':'false')+'" data-act="'+act+'" data-v="'+esc(v)+'">'+esc(label)+'</button>'}
+function optList(vals,cur,ph){
+ var a=vals.slice();if(cur&&a.indexOf(cur)<0)a.unshift(cur);
+ return '<option value=""'+(cur?'':' selected')+'>'+ph+'</option>'+a.map(function(v){return '<option'+(v===cur?' selected':'')+'>'+esc(v)+'</option>'}).join('');
+}
+function renderTerr(){
+ $('#regione').innerHTML='<option value=""'+(C.regione?'':' selected')+'>Scegli la regione</option>'+REGIONI.map(function(r){return '<option'+(r===C.regione?' selected':'')+'>'+esc(r)+'</option>'}).join('');
+ var pv=PROV[C.regione]||[];
+ $('#provincia').innerHTML=optList(pv,C.provincia,C.regione?'Tutte le province':'Scegli prima la regione');
+ $('#provincia').disabled=!C.regione;
+ $('#comune').value=C.comune;$('#tema').value=C.tema||'';
+ $$('input[name=ambito]').forEach(function(r){r.checked=r.value===C.ambito});
+ $$('input[name=parit]').forEach(function(r){r.checked=(r.value==='si')===C.paritarie});
+}
+function renderTipi(){
+ var h='';
+ for(var g in TIPI)h+='<div class="grp">'+esc(g)+'</div><div class="chips">'+TIPI[g].map(function(t){return chip(t,C.tipi.indexOf(t)>=0,'tipo',t)}).join('')+'</div>';
+ $('#tipi').innerHTML=h;
+}
+function renderFonti(){
+ var h='',t=fontiTerritorio();
+ function grp(tit,arr){return '<div class="grp">'+esc(tit)+'</div><div class="chips">'+arr.map(function(x){return chip(x,C.fonti.indexOf(x)>=0,'fonte',x)}).join('')+'</div>'}
+ if(!t.gen)h+='<div class="grp">Giornali locali</div><p class="note" style="margin-bottom:12px">Scegli una regione, una provincia o un comune: qui compariranno i giornali di quel territorio.</p>';
+ else{
+  if(t.reg.length)h+=grp('Giornali della regione '+C.regione,t.reg);
+  if(t.loc.length)h+=grp('Giornali di '+[C.comune,C.provincia].filter(function(x,i,a){return x&&a.indexOf(x)===i}).join(' / '),t.loc);
+  h+=grp('Ricerca libera',[GENERICA]);
+ }
+ for(var g in FONTI)h+=grp(g,FONTI[g]);
+ if(C.extraFonti.length)h+='<div class="grp">Aggiunte da te</div><div class="chips">'+C.extraFonti.map(function(t){return chip(t,C.fonti.indexOf(t)>=0,'fonte',t)+'<button type="button" class="xbtn" aria-label="Rimuovi '+esc(t)+'" data-act="rmFonte" data-v="'+esc(t)+'">×</button>'}).join('')+'</div>';
+ $('#fonti').innerHTML=h;
+}
+function renderOpt(){
+ $('#anni').value=String(C.anni);$('#max').value=C.max;$('#istr').checked=C.istruzioni;$('#db').checked=C.db;
+ $('#campi').innerHTML=CAMPI.map(function(c){return chip(c[1],C.campi.indexOf(c[0])>=0,'campo',c[0])}).join('');
+ $('#pipe').innerHTML=STEPS.map(function(s){
+  var on=s.k==='cand'||C.pipe[s.k];
+  return '<div class="step"><div class="t">'+esc(s.n)+'</div><div class="d">'+esc(s.d)+'</div>'+
+   (s.k==='cand'?'<div class="note" style="margin-top:8px">Sempre attiva</div>':'<label><input type="checkbox" data-act="pipe" data-k="'+s.k+'"'+(on?' checked':'')+'> Esegui questa fase</label>')+'</div>';
+ }).join('');
+}
+function renderPrompt(){
+ if(C.db)ensureData();
+ var p=buildPrompt();$('#promptOut').value=p;
+ $('#count').textContent=p.split(/\s+/).length+' parole';
+ persist();
+}
+function renderAll(){renderTerr();renderTipi();renderFonti();renderOpt();renderPrompt()}
+function toggle(arr,v){var i=arr.indexOf(v);if(i<0)arr.push(v);else arr.splice(i,1)}
+
+/* ---------- eventi ---------- */
+document.addEventListener('click',function(e){
+ var b=e.target.closest('[data-act]');if(!b||b.tagName==='INPUT')return;
+ var a=b.dataset.act,v=b.dataset.v;
+ if(a==='tipo'){toggle(C.tipi,v);renderTipi()}
+ else if(a==='tipiTutti'){C.tipi=allTipi();renderTipi()}
+ else if(a==='tipiNessuno'){C.tipi=[];renderTipi()}
+ else if(a==='fonte'){toggle(C.fonti,v);renderFonti()}
+ else if(a==='fontiTutte'){var t=fontiTerritorio();C.fonti=allFonti().concat(C.extraFonti,t.reg,t.loc,t.gen?[GENERICA]:[]);renderFonti()}
+ else if(a==='fontiNessuna'){C.fonti=[];renderFonti()}
+ else if(a==='rmFonte'){C.extraFonti=C.extraFonti.filter(function(x){return x!==v});C.fonti=C.fonti.filter(function(x){return x!==v});renderFonti()}
+ else if(a==='addFonte'){var el=$('#nuovaFonte'),n=el.value.trim();if(n&&C.extraFonti.indexOf(n)<0&&allFonti().indexOf(n)<0){C.extraFonti.push(n);C.fonti.push(n)}el.value='';renderFonti()}
+ else if(a==='campo'){toggle(C.campi,v);renderOpt()}
+ else if(a==='reset'){C=defaults();renderAll();return}
+ else if(a==='copy'){
+  var ta=$('#promptOut'),m=$('#msg');ta.select();
+  function ok(){m.textContent='Copiato negli appunti.';setTimeout(function(){m.textContent=''},2500)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(ok,function(){try{document.execCommand('copy');ok()}catch(x){m.textContent='Seleziona il testo e copialo a mano.'}})}
+  else{try{document.execCommand('copy');ok()}catch(x){m.textContent='Seleziona il testo e copialo a mano.'}}
+  return;
+ }
+ renderPrompt();
+});
+document.addEventListener('change',function(e){
+ var t=e.target;
+ if(t.id==='regione'){C.regione=t.value;C.provincia='';sanFonti();renderTerr();renderFonti()}
+ else if(t.id==='provincia'){C.provincia=t.value;sanFonti();renderFonti()}
+ else if(t.name==='ambito')C.ambito=t.value;
+ else if(t.name==='parit')C.paritarie=t.value==='si';
+ else if(t.id==='anni')C.anni=parseInt(t.value,10)||3;
+ else if(t.id==='max'){var n=parseInt(t.value,10);C.max=isNaN(n)?10:Math.max(3,Math.min(40,n))}
+ else if(t.id==='istr')C.istruzioni=t.checked;
+ else if(t.id==='db')C.db=t.checked;
+ else if(t.dataset&&t.dataset.act==='pipe'){C.pipe[t.dataset.k]=t.checked;renderOpt()}
+ else return;
+ renderPrompt();
+});
+$('#comune').addEventListener('input',function(e){C.comune=e.target.value;sanFonti();renderFonti();renderPrompt()});
+$('#tema').addEventListener('input',function(e){C.tema=e.target.value;renderPrompt()});
+$('#max').addEventListener('input',function(e){var n=parseInt(e.target.value,10);if(!isNaN(n)&&n>=3&&n<=40){C.max=n;renderPrompt()}});
+$('#nuovaFonte').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.querySelector('[data-act=addFonte]').click()}});
+
+sanFonti();renderAll();
+})();
+</script>
+</body>
+</html>

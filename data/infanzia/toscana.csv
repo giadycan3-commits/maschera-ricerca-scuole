@@ -1,0 +1,942 @@
+cod,den,com,prov,ind,tip,sito,soc
+ARAA813032,DO RE MI,AREZZO,AREZZO,LOC. ANTRIA,SCUOLA INFANZIA,https://www.icvasari.edu.it/,
+FIAA82705T,"""VILLA MARTINEZ""",CALENZANO,FIRENZE,VIA DEL MOLINO 166,SCUOLA INFANZIA,https://www.iccalenzano.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100075882026994
+MSAA819026,MASSA ORTOLA,MASSA,MASSA-CARRARA,VIA FRANGOLA 13,SCUOLA INFANZIA,https://www.alfieribertagnini.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61585391068363
+MSAA80903L,"""ANDERSEN"" AVENZA PEEP CARRARA",CARRARA,MASSA-CARRARA,VIA COVETTA,SCUOLA INFANZIA,https://www.icavenzamenconi.edu.it/,
+GRAA81604V,"FONTEBLANDA ""IL SOLE""",ORBETELLO,GROSSETO,VIA TAMERICI 3,SCUOLA INFANZIA,https://www.icalbinia@gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='gov.it', port=443): Failed to resolve 'gov.it' ([Errno -5] No addre"
+LIAA82201G,IL CAVALLUCCIO MARINO,LIVORNO,LIVORNO,VIA NARDINI 8,SCUOLA INFANZIA,https://www.scuolecarduccilivorno.edu.it/,
+PIAA82004R,VILLAGGIO PIAGGIO,PONTEDERA,PISA,VILLAGGIO PIAGGIO 50,SCUOLA INFANZIA,https://www.icpacinottipontedera.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.icpacinottipontedera.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1"
+PIAA82204C,CASTELDELBOSCO,MONTOPOLI IN VAL D'ARNO,PISA,PIAZZA GINO CAPPONI 8,SCUOLA INFANZIA,https://www.comprensivogalileimontopoli.it/,
+FIAA876064,PIERO DELLA FRANCESCA,EMPOLI,FIRENZE,VIA PIERO DELLA FRANCESCA37,SCUOLA INFANZIA,https://istitutocomprensivoempoliovest.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100086636587997
+ARAA842032,"""S. AGATA"" - FRATTA",CORTONA,AREZZO,FRATTA,SCUOLA INFANZIA,https://www.http//iccortona1.gov.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.http', port=443): Max retries exceeded with url: //iccortona1.gov.it/ (Caused by NameResolutionError(""HTTPSConnection(host='www.http', port=443): Failed to resolve 'www.h"
+GRAA81705Q,MONTICELLO AMIATA INFANZIA,CINIGIANO,GROSSETO,VIA EMPOLI N. 9,SCUOLA INFANZIA,https://icpaganico.edu.it/,
+GRAA81703N,CAMPAGNATICO,CAMPAGNATICO,GROSSETO,VIA PROVINCIALE,SCUOLA INFANZIA,https://icpaganico.edu.it/,
+ARAA81901V,"""LA COCCINELLA""",CASTIGLION FIORENTINO,AREZZO,Non Disponibile,SCUOLA INFANZIA,https://iccastiglioni.edu.it/,
+GRAA821017,MONTEMERANO,MANCIANO,GROSSETO,VIA PAPA GIOVANNI XXIII,SCUOLA INFANZIA,https://comprensivomanciano.edu.it/,
+FIAA840025,GIANNI RODARI (VIA SIENA),FIRENZE,FIRENZE,VIA SIENA,SCUOLA INFANZIA,https://www.icpierodellafrancesca.edu.it/,
+MSAA81601N,FIVIZZANO CAPOLUOGO,FIVIZZANO,MASSA-CARRARA,VIA ROMA,SCUOLA INFANZIA,https://www.ic.moratti,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ic.moratti', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ic.moratti', port=443): Failed to resolve 'www.ic.morat"
+FIAA86603A,'AZZURRA',SESTO FIORENTINO,FIRENZE,VIALE ARIOSTO,SCUOLA INFANZIA,https://www.comprensivo1sesto.edu.it/,
+SIAA805048,SCUOLA DELL'INFANZIA LA BALENA,SINALUNGA,SIENA,VIA CAVOUR S.N.C.,SCUOLA INFANZIA,https://icsinalunga.edu.it/,
+FIAA82306G,TOSI,REGGELLO,FIRENZE,VIA E. MATTEI,SCUOLA INFANZIA,https://www.scuolereggello.edu.it/,YouTube: https://www.youtube.com/@istitutoreggello3084
+MSAA81001P,INFANZIA LICCIANA NARDI,LICCIANA NARDI,MASSA-CARRARA,VIA ROMA 19,SCUOLA INFANZIA,https://www.iccocchilicciananardi.it/,
+FIAA86503E,TOSCA FIESOLI,CAMPI BISENZIO,FIRENZE,VIA OMBRONE,SCUOLA INFANZIA,https://www.ritalevi.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ritalevi.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ritalevi.gov.it', port=443): Failed to resolve 'ww"
+FIAA875013,'GIANNI RODARI',BORGO SAN LORENZO,FIRENZE,VIALE DELLA RESISTENZA 20,SCUOLA INFANZIA,https://www.icborgosanlorenzo.edu.it/,
+GRAA81806L,GRILLI,GAVORRANO,GROSSETO,VIA AURELIA 1,SCUOLA INFANZIA,https://icgavorranoscarlino.edu.it/,Facebook: https://www.facebook.com/icgavorranoscarlino
+FIAA854034,DA FELTRE,FIRENZE,FIRENZE,VIA CHIANTIGIANA,SCUOLA INFANZIA,https://www.icpuccinifirenze.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icpuccinifirenze.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icpuccinifirenze.gov.it', port=443): Faile"
+LUAA835036,LAPPATO,CAPANNORI,LUCCA,VIA S.ANTONIO,SCUOLA INFANZIA,https://iccamigliano.edu.it/,
+FIAA861059,MONTEFIRIDOLFI,SAN CASCIANO IN VAL DI PESA,FIRENZE,VIA S.ANNA2,SCUOLA INFANZIA,https://www.icsancasciano.edu.it/,
+PIAA81703X,INFANZIA VIA SOLFERINO,CASTELFRANCO DI SOTTO,PISA,VIA SOLFERINO,SCUOLA INFANZIA,https://www.istitutocomprensivocastelfrancodisotto.it/,
+LIAA805052,SCUOLA MATERNA CAPOLIVERI,CAPOLIVERI,LIVORNO,VIA GIOTTO,SCUOLA INFANZIA,https://www.icportoazzurro.edu.it/,YouTube: https://www.youtube.com/channel/UCy2GuXsj_-ceTwqmrXDkZyQ
+FIAA874028,VANNINI,SESTO FIORENTINO,FIRENZE,VIA VANNINI,SCUOLA INFANZIA,https://www.icsginostrada.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100086688583296 ; YouTube: https://www.youtube.com/channel/UChsrd9IwRf7SJBK2dXS1Z-Q
+FIAA838025,DAMIANO CHIESA,FIRENZE,FIRENZE,VIA DI TOZZOLI1,SCUOLA INFANZIA,https://www.icgalluzzo.it/,
+LUAA81804D,IL CORIANDOLO,VIAREGGIO,LUCCA,VIA PALADINI,SCUOLA INFANZIA,https://icdonmilani-viareggio.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivodonmilaniviareggio
+SIAA81203A,PINOCCHIO-QUERCEGROSSA,MONTERIGGIONI,SIENA,VIA CALAMANDREI,SCUOLA INFANZIA,https://icmonteriggioni.edu.it/,
+LIAA817025,VIA PICCHI,COLLESALVETTI,LIVORNO,VIA PICCHI,SCUOLA INFANZIA,https://www.icanchisepicchi.edu.it/,
+GRAA82003D,S.QUIRICO,SORANO,GROSSETO,VIA PETRARCA N. 67,SCUOLA INFANZIA,https://comprensivopitigliano.edu.it/,
+FIAA83102A,INFANZIA LORENZINI-COLLODI,PELAGO,FIRENZE,VIA E. BETTINI 64,SCUOLA INFANZIA,https://scuolepelago.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100064373940108 ; Instagram: https://www.instagram.com/istitutocomprensivodipelago
+MSAA822011,INFANZIA GIUMELLI,CARRARA,MASSA-CARRARA,VIA IMOLA,SCUOLA INFANZIA,https://www.iccarraraepaesiamonte.it/,
+MSAA816092,"INFANZIA ""P.CASINI"" FOSDINOVO",FOSDINOVO,MASSA-CARRARA,VIA PRATO 1/A,SCUOLA INFANZIA,https://www.ic.moratti,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ic.moratti', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ic.moratti', port=443): Failed to resolve 'www.ic.morat"
+LUAA83902C,DARSENA,VIAREGGIO,LUCCA,VIA E.MENINI51,SCUOLA INFANZIA,https://istitutocomprensivodarsena.edu.it/,Facebook: https://www.facebook.com/icdarsena
+LUAA844031,NAVE,LUCCA,LUCCA,VIA LIPPI BASSI N. 45,SCUOLA INFANZIA,https://lucca7.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063885072581
+FIAA841021,SANSOVINO,FIRENZE,FIRENZE,VIA SANSOVINO 33,SCUOLA INFANZIA,https://icmontagnolagramsci.edu.it/,
+FIAA87202L,INFANZIA PONZANO,EMPOLI,FIRENZE,VIA RIGHI 50,SCUOLA INFANZIA,https://www.istitutocomprensivoempoliest.edu.it/,
+PTAA82203A,TERESA GAMBASSI,MONTECATINI-TERME,PISTOIA,VIA DELLA LIBERTA' N. 7,SCUOLA INFANZIA,https://statalemontecatiniterme.edu.it/,
+FIAA875068,LUCO,BORGO SAN LORENZO,FIRENZE,VIA G. TRAVERSI 1,SCUOLA INFANZIA,https://www.icborgosanlorenzo.edu.it/,
+SIAA81204B,DON MUZZI - SAN MARTINO,MONTERIGGIONI,SIENA,LOC. SAN MARTINO,SCUOLA INFANZIA,https://icmonteriggioni.edu.it/,
+POAA80601L,PRATO ROSELLO,CARMIGNANO,PRATO,VIA S.STEFANO 25 - POGGIO ALLA MALVA,SCUOLA INFANZIA,https://ilpontormocarmignano.edu.it/,Facebook: https://www.facebook.com/people/Istituto-Comprensivo-Il-Pontormo-di-Carmignano/61550469630884 ; Instagram: https://www.instagram.com/i.c.ilpontormocarmignano
+PTAA828039,MONTAGNANA,MARLIANA,PISTOIA,VIA PER MONTAGNANA 346,SCUOLA INFANZIA,https://www.icsfrankcarradori.edu.it/,
+SIAA80404C,SCUOLA INFANZIA TREQUANDA,TREQUANDA,SIENA,VIA TAVERNE,SCUOLA INFANZIA,https://ictorrita.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100064299243616&is_tour_dismissed=true
+MSAA819015,MASSA FORNO,MASSA,MASSA-CARRARA,VIA DEI CAMPI,SCUOLA INFANZIA,https://www.alfieribertagnini.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61585391068363
+FIAA875046,VIA ALDO MORO,BORGO SAN LORENZO,FIRENZE,VIA ALDO MORO 4,SCUOLA INFANZIA,https://www.icborgosanlorenzo.edu.it/,
+ARAA82202Q,SCUOLA INFANZIA DI SAN PIERO,ORTIGNANO RAGGIOLO,AREZZO,VIA GARIBALDI 14,SCUOLA INFANZIA,https://www.comprensivosoci.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.comprensivosoci.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.comprensivosoci.it', port=443): Failed to resol"
+SIAA82503C,PESTALOZZI,SIENA,SIENA,VIA DUCCIO DI BONINSEGNA 78,SCUOLA INFANZIA,https://www.icmattioli.edu.it/,
+MSAA80701V,BAGNONE CAPOLUOGO,BAGNONE,MASSA-CARRARA,VIA GROTTO' SNC,SCUOLA INFANZIA,https://www.icbaracchini.edu.it/,
+SIAA818017,LOC. MONTALLESE,CHIUSI,SIENA,Non Disponibile,SCUOLA INFANZIA,https://www.icgrazianodachiusi.it/,
+SIAA814021,"""F.LLI BANDIERA""-ASCIANO",ASCIANO,SIENA,VIA FIUME,SCUOLA INFANZIA,https://icpertini.edu.it/,
+FIAA86402N,RICCARDO VALERIO,CAMPI BISENZIO,FIRENZE,VIA DI VILLA,SCUOLA INFANZIA,https://www.iccampicentronord.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.iccampicentronord.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.iccampicentronord.gov.it', port=443): Fai"
+PTAA815048,VIONE,PONTE BUGGIANESE,PISTOIA,VIA BRAMALEGNO 120,SCUOLA INFANZIA,https://www.istitutodonmilani.edu.it/,
+SIAA81706L,POLICARPO BANDINI,SIENA,SIENA,VIA SAN MARCO N. 110,SCUOLA INFANZIA,https://ictozzi.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivofederig1591/videos
+ARAA83702D,"""RODARI""",AREZZO,AREZZO,VIA A. DORIA 15 -,SCUOLA INFANZIA,https://www.ic4novembre.edu.it/,Facebook: https://www.facebook.com/IC4NovembreArezzo ; YouTube: https://www.youtube.com/channel/UCWh-SfH_nC2pxapsoMDK_pQ ; Instagram: https://www.instagram.com/ic4novembrearezzo
+GRAA81805G,SCARLINO SCALO,SCARLINO,GROSSETO,VIA TURATI 5,SCUOLA INFANZIA,https://icgavorranoscarlino.edu.it/,Facebook: https://www.facebook.com/icgavorranoscarlino
+LUAA83903D,SC.INF. L.E L. PIAGENTINI,VIAREGGIO,LUCCA,VIA F.CAVALLOTTI169,SCUOLA INFANZIA,https://istitutocomprensivodarsena.edu.it/,Facebook: https://www.facebook.com/icdarsena
+FIAA838047,GALILEI,FIRENZE,FIRENZE,VIA SAN MATTEO IN ARCETRI 3,SCUOLA INFANZIA,https://www.icgalluzzo.it/,
+FIAA84301G,TORRIGIANI FERRUCCI,FIRENZE,FIRENZE,VIA DELLA CHIESA81,SCUOLA INFANZIA,https://www.ic-oltrarno.edu.it/,
+SIAA80901C,CHICCHI DI SOLE - GAIOLE,GAIOLE IN CHIANTI,SIENA,VIALE FERRUCCI,SCUOLA INFANZIA,https://www.icgpapini.it/,
+SIAA80801L,FRAZ. CASCIANO,MURLO,SIENA,VIA DELLA BANDITA1,SCUOLA INFANZIA,https://wwwicmonteronidarbia.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='wwwicmonteronidarbia.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='wwwicmonteronidarbia.edu.it', port=443): Faile"
+POAA810018,"POGGETTO-""E. DE AMICIS""",POGGIO A CAIANO,PRATO,VIA MASTRIGALLA 5,SCUOLA INFANZIA,https://www.mazzei.poggioacaiano.prato.gov.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.mazzei.poggioacaiano.prato.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.mazzei.poggioacaiano.prato.gov.i"
+FIAA839021,CAIROLI-ALAMANNI,FIRENZE,FIRENZE,VIA LUIGI CARLO FARINI 23,SCUOLA INFANZIA,https://www.centrostoricopestalozzi.it/,
+PIAA811031,FRAZ NODICA,VECCHIANO,PISA,VIA DELLE SERRE,SCUOLA INFANZIA,https://icvecchiano.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61583801968527&sk=followers ; Instagram: https://www.instagram.com/icdanielasettesoldi
+FIAA837018,"""LAURA POLI""",FIRENZE,FIRENZE,VIA DELL'ARGINGROSSO 135,SCUOLA INFANZIA,https://www.ic-pirandello.edu.it/,
+PIAA824022,LOC. COLLAZZI,POMARANCE,PISA,LOC.COLLAZZI,SCUOLA INFANZIA,https://ictabarrini.edu.it/,YouTube: https://www.youtube.com/@istitutotabarrini9114/videos
+FIAA83402T,ALICE STURIALE,SCANDICCI,FIRENZE,VIA PACINOTTI 64,SCUOLA INFANZIA,https://www.icrossellacasini.edu.it/,
+SIAA805037,BETTOLLE,SINALUNGA,SIENA,VIA E. BERLINGUER 1,SCUOLA INFANZIA,https://icsinalunga.edu.it/,
+LIAA81403P,LAMARMORA- IL TRENINO,LIVORNO,LIVORNO,VIA DELLA CAPPELLINA2,SCUOLA INFANZIA,https://icmicheli-bolognesi.edu.it/,Facebook: https://www.facebook.com/p/Istituto-comprensivo-Micheli-Bolognesi-100087710724897
+FIAA83502N,ITALO CALVINO,SCANDICCI,FIRENZE,LARGO G.L.SPONTINI,SCUOLA INFANZIA,https://icvascopratolini.edu.it/,
+ARAA842043,"""D. BERNABEI""",CORTONA,AREZZO,VIA 25 APRILE,SCUOLA INFANZIA,https://www.http//iccortona1.gov.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.http', port=443): Max retries exceeded with url: //iccortona1.gov.it/ (Caused by NameResolutionError(""HTTPSConnection(host='www.http', port=443): Failed to resolve 'www.h"
+LUAA82504L,VILLACOLLEMANDINA /CORFINO,VILLA COLLEMANDINA,LUCCA,Non Disponibile,SCUOLA INFANZIA,https://iccastiglionedigarfagnana.edu.it/,
+PTAA82603N,LUCIANO CARAMELLI,QUARRATA,PISTOIA,VIA DANTE ALIGHIERI,SCUOLA INFANZIA,https://www.bonaccorso.edu.it/,YouTube: https://www.youtube.com/channel/UCSJSJfB5cDLZa3fHmShvnfg/videos
+PIAA83401G,""" SANDRO PERTINI """,PISA,PISA,PISA-VIA S.PERTINI (TRAV.V.LIVORNESE),SCUOLA INFANZIA,https://ictoniolo.edu.it/,
+PIAA81903G,LE MELORIE,PONSACCO,PISA,VIA GABBIANO 2,SCUOLA INFANZIA,https://icniccolini.edu.it/,
+MSAA81101E,FILATTIERA CAPOLUOGO,FILATTIERA,MASSA-CARRARA,VIA PESCHIERA 1,SCUOLA INFANZIA,https://www.icferraripontremoli.edu.it,ERRORE: timeout di connessione
+GRAA81501X,MASSA MARITTIMA CAPOLUOGO,MASSA MARITTIMA,GROSSETO,VIA DELLA MANGANELLA,SCUOLA INFANZIA,https://icmassamarittima.edu.it/,
+FIAA81802X,"""DOTT. MARIOTTI ZANOBI""",BARBERINO DI MUGELLO,FIRENZE,VIA PUCCINI SNC,SCUOLA INFANZIA,https://www.barbescuola.edu.it/,
+ARAA812036,SCUOLA PER L'INFANZIA,CASTEL SAN NICCOLO',AREZZO,VIA DON BOSCO 1,SCUOLA INFANZIA,https://icaltocasentino.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61591863452984 ; YouTube: https://www.youtube.com/channel/UCmbDVNkxgpD7ai_dHQE3MuA ; Instagram: https://www.instagram.com/icaltocasentino
+POAA81501B,CHIESANUOVA,PRATO,PRATO,VIA TOTI,SCUOLA INFANZIA,https://www.lippiprato.edu.it,ERRORE: timeout di connessione
+FIAA83002E,"""L.CARROLL""",RUFINA,FIRENZE,PIAZZA FABIANI 2,SCUOLA INFANZIA,https://www.istitutocomprensivorufina.edu.it/,
+MSAA81807G,"INFANZIA ""LA SALLE""",MASSA,MASSA-CARRARA,VIA SAN GIOVANNI BATTISTA LA SALLE 1,SCUOLA INFANZIA,https://www.malaspina.edu.it/,
+PIAA82501R,CERRETTI,SANTA MARIA A MONTE,PISA,VIA CERRETTI 56/A,SCUOLA INFANZIA,https://www.comprensivocarduccismm.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.comprensivocarduccismm.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.comprensivocarduccismm.gov.it', port"
+POAA81903R,MATERNA CAFAGGIO,PRATO,PRATO,VIA ROMA 317,SCUOLA INFANZIA,https://www.primoleviprato.edu.it/,Facebook: https://www.facebook.com/groups/4495633480517099
+PIAA83301Q,A. PARMEGGIANI,PISA,PISA,VIA FIRENZE14,SCUOLA INFANZIA,https://ictongiorgi.edu.it/,Instagram: https://www.instagram.com/ic_tongiorgi
+POAA80603P,IDA BACCINI,CARMIGNANO,PRATO,PIAZZA DELLA CHIESA 9,SCUOLA INFANZIA,https://ilpontormocarmignano.edu.it/,Facebook: https://www.facebook.com/people/Istituto-Comprensivo-Il-Pontormo-di-Carmignano/61550469630884 ; Instagram: https://www.instagram.com/i.c.ilpontormocarmignano
+ARAA812014,BAMBINI VITTIME S.GIULIANO DI P,MONTEMIGNAIO,AREZZO,VIA BRUSTICHINO,SCUOLA INFANZIA,https://icaltocasentino.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61591863452984 ; YouTube: https://www.youtube.com/channel/UCmbDVNkxgpD7ai_dHQE3MuA ; Instagram: https://www.instagram.com/icaltocasentino
+PIAA82701C,VIA FORNACE VECCHIA,SAN MINIATO,PISA,VIA FORNACE VECCHIA,SCUOLA INFANZIA,https://www.istitutosacchetti.edu.it/,YouTube: https://www.youtube.com/channel/UCDg0bKKCe686GR2fgKDJ2Sg ; Instagram: https://www.instagram.com/istitutosacchettisanminiato
+SIAA821035,ANNA PICCOLOMINI,PIENZA,SIENA,VIA DELLA MADONNINA N. 7,SCUOLA INFANZIA,https://icorigo.edu.it/,
+GRAA815054,BOCCHEGGIANO,MONTIERI,GROSSETO,VIA TASSO 19/A,SCUOLA INFANZIA,https://icmassamarittima.edu.it/,
+PIAA83302R,A. MANZI,PISA,PISA,VIA DI GAGNO 65,SCUOLA INFANZIA,https://ictongiorgi.edu.it/,Instagram: https://www.instagram.com/ic_tongiorgi
+PIAA815027,INFANZIA BIENTINA,BIENTINA,PISA,VIA L. DA VINCI 39,SCUOLA INFANZIA,https://www.icbientinabuti.edu.it/,
+SIAA81502R,INFANZIA CASTIGLIONE D'ORCIA,CASTIGLIONE D'ORCIA,SIENA,VIA DELLA BUCA,SCUOLA INFANZIA,https://www.avogadro-vinci.edu.it/,Facebook: https://www.facebook.com/AvogadroVinci ; YouTube: https://www.youtube.com/user/iisavogadro/videos ; Instagram: https://www.instagram.com/omnicomprensivoavogadrovinci
+PIAA82003Q,VIA DIAZ,PONTEDERA,PISA,VIA DIAZ 3,SCUOLA INFANZIA,https://www.icpacinottipontedera.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.icpacinottipontedera.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1"
+ARAA83105N,"""GIROTONDO"" MONTERCHI",MONTERCHI,AREZZO,VIA PROTOLI N. 23/A,SCUOLA INFANZIA,https://icanghiari.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61584649017335
+FIAA868021,SOVIGLIANA - LA BARCA A VELA,VINCI,FIRENZE,VIA DELLA COSTITUENTE 14,SCUOLA INFANZIA,https://www.icvinci.edu.it/,
+GRAA81804E,BAGNO DI GAVORRANO,GAVORRANO,GROSSETO,VIA VARESE 6,SCUOLA INFANZIA,https://icgavorranoscarlino.edu.it/,Facebook: https://www.facebook.com/icgavorranoscarlino
+SIAA813036,GIANNI RODARI,SARTEANO,SIENA,VIA ALDO MORO,SCUOLA INFANZIA,https://ww16.scuolevaldichiana.org/?sub1=20261122-0105-0631-a940-994c453c9e81,
+POAA816039,SCUOLA INFANZIA MALISETI,PRATO,PRATO,VIA CEFALONIA 12,SCUOLA INFANZIA,https://www.pudduprato.edu.it/,Facebook: https://www.facebook.com/icpuddu ; Instagram: https://www.instagram.com/icspuddu
+FIAA85105P,PILATI,FIRENZE,FIRENZE,VIA MINGHETTI 4,SCUOLA INFANZIA,https://www.icdonmilani.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icdonmilani.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icdonmilani.edu.it', port=443): Failed to resol"
+PIAA829047,ACCIAIOLO,FAUGLIA,PISA,VIA MARCONI 37,SCUOLA INFANZIA,https://www.icmariti.edu.it/,Facebook: https://www.facebook.com/icmaritifauglia
+LUAA828066,RUOSINA,STAZZEMA,LUCCA,VIA PER RETIGNANO,SCUOLA INFANZIA,https://www.icseravezza.org/,
+LUAA82402P,MONTALTISSIMO,MOLAZZANA,LUCCA,VIA PER MONTALTISSIMO,SCUOLA INFANZIA,https://www.icgallicano.it/,Facebook: http://www.facebook.com/icgallicano
+FIAA81901P,MARCIALLA,BARBERINO TAVARNELLE,FIRENZE,VIA G. MATTEOTTI 72,SCUOLA INFANZIA,https://www.icbarberinotavarnelle.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063918979310 ; YouTube: https://www.youtube.com/channel/UCa2HLrAC-ogMEoEOBBW1XLw ; Instagram: https://www.instagram.com/donmilani_barberinotavarnelle
+LUAA84602G,"""G.GIUSTI""",LUCCA,LUCCA,VIA DON MINZONI 308,SCUOLA INFANZIA,https://www.lucca3.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoPiaPera
+LUAA843057,INFANZIA DI PESCAGLIA,PESCAGLIA,LUCCA,VIA PEDOGNA 1,SCUOLA INFANZIA,https://lucca5.edu.it/,
+LUAA827015,CASTELNUOVO - VIA FABRIZI 56,CASTELNUOVO DI GARFAGNANA,LUCCA,VIA FABRIZI 56,SCUOLA INFANZIA,https://iccastelnuovo.edu.it/,
+ARAA82701T,"""DON MILANI""",SAN GIOVANNI VALDARNO,AREZZO,VIA MILANO,SCUOLA INFANZIA,https://icmasaccio.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoMasaccio
+PIAA824011,VIA PASCOLI CASTELNUOVO,CASTELNUOVO DI VAL DI CECINA,PISA,VIA PASCOLI,SCUOLA INFANZIA,https://ictabarrini.edu.it/,YouTube: https://www.youtube.com/@istitutotabarrini9114/videos
+PIAA84203L,SALINE,VOLTERRA,PISA,VIA LEOPARDI 9,SCUOLA INFANZIA,https://icsvolterra.edu.it/,
+ARAA813043,VILLA SITORNI,AREZZO,AREZZO,VIA SITORNI,SCUOLA INFANZIA,https://www.icvasari.edu.it/,
+PTAA81102V,PAVANA,SAMBUCA PISTOIESE,PISTOIA,PAVANA,SCUOLA INFANZIA,https://www.istitutocinodapistoiaggalilei.edu.it/,YouTube: https://www.youtube.com/@istitutocinodapistoia317
+MSAA81809N,"INFANZIA ""CANDIA""",MASSA,MASSA-CARRARA,VIA CANDIA,SCUOLA INFANZIA,https://www.malaspina.edu.it/,
+FIAA82704R,"""GIANNI RODARI""",CALENZANO,FIRENZE,VIA DEL RISORGIMENTO13,SCUOLA INFANZIA,https://www.iccalenzano.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100075882026994
+LIAA82803L,INFANZIA XXV APRILE,PIOMBINO,LIVORNO,PIAZZA D. ALIGHIERI 5,SCUOLA INFANZIA,https://www.istitutocomprensivo1.edu.it/,
+PIAA81901D,CAMUGLIANO,PONSACCO,PISA,VIA DI CAMUGLIANO 54,SCUOLA INFANZIA,https://icniccolini.edu.it/,
+ARAA834022,IL GIGLIO,MONTEVARCHI,AREZZO,VIA MICHELANGELO,SCUOLA INFANZIA,https://www.magiotti-mv.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100091411291598
+GRAA81704P,SASSO D'OMBRONE,CINIGIANO,GROSSETO,VIA TRAVERSA 23,SCUOLA INFANZIA,https://icpaganico.edu.it/,
+SIAA80904G,IL GRILLO PARLANTE - PIANELLA,CASTELNUOVO BERARDENGA,SIENA,VIA DELLA CAPPELLINA,SCUOLA INFANZIA,https://www.icgpapini.it/,
+FIAA81301Q,"""CARLO LORENZINI""",FIRENZE,FIRENZE,VIA DE BOSIS 43,SCUOLA INFANZIA,https://www.icamerigovespucci.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61554382267766&locale=it_IT ; YouTube: https://www.youtube.com/@istitutocomprensivoamerigo5915 ; Instagram: https://www.instagram.com/ic_amerigovespucci
+ARAA82905N,COREZZO,CHIUSI DELLA VERNA,AREZZO,LOC.COREZZO,SCUOLA INFANZIA,https://icscastelfocognano.edu.it/,
+LIAA803038,FRAZ. PROCCHIO,MARCIANA,LIVORNO,VIA DI VALLE GRANDE,SCUOLA INFANZIA,https://www.comprensivogiusti.edu.it/,
+PIAA81906P,INFANZIA GIUSTI,PONSACCO,PISA,VIA GIUSTI 37,SCUOLA INFANZIA,https://icniccolini.edu.it/,
+LUAA830011,"BOZZANO ""T.B. MORGANTI""",MASSAROSA,LUCCA,VIA CROCICCHIO 24,SCUOLA INFANZIA,https://massarosa1.edu.it/,
+POAA80704G,CANTAGALLO-FRAZ. CARMIGNANELLO,CANTAGALLO,PRATO,FRAZ. CARMIGNANELLO 1 - USELLA,SCUOLA INFANZIA,https://www.comprensivovaiano.it/,
+FIAA86108C,IL TALENTE,SAN CASCIANO IN VAL DI PESA,FIRENZE,VIA EMPOLESE,SCUOLA INFANZIA,https://www.icsancasciano.edu.it/,
+LUAA81103N,SCUOLA MATERNA B.MUNARI S.LUCIA,CAMAIORE,LUCCA,VIA DELL'ASILO,SCUOLA INFANZIA,https://camaiore3.edu.it/,
+ARAA82201P,SCUOLA INFANZIA DI SOCI,BIBBIENA,AREZZO,VIA A. BOCCI 45,SCUOLA INFANZIA,https://www.comprensivosoci.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.comprensivosoci.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.comprensivosoci.it', port=443): Failed to resol"
+LUAA84401V,FAGNANO,LUCCA,LUCCA,VIA DELL'AIA N. 1009,SCUOLA INFANZIA,https://lucca7.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063885072581
+GRAA828023,I MELOGRANI,FOLLONICA,GROSSETO,VIA BALDUCCI N. 8,SCUOLA INFANZIA,https://iclorena.edu.it/,Facebook: https://www.facebook.com/p/Istituto-Comprensivo-Leopoldo-II-di-Lorena-Follonica-100054265790357
+FIAA841032,"""F. PETRARCA""",FIRENZE,FIRENZE,VIA F. CAVALLOTTI 6/8,SCUOLA INFANZIA,https://icmontagnolagramsci.edu.it/,
+MSAA822022,INFANZIA GARIBALDI,CARRARA,MASSA-CARRARA,VIA SOLFERINO 13,SCUOLA INFANZIA,https://www.iccarraraepaesiamonte.it/,
+FIAA86401L,DIEGO CIANTI,CAMPI BISENZIO,FIRENZE,VIA SAFFI1,SCUOLA INFANZIA,https://www.iccampicentronord.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.iccampicentronord.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.iccampicentronord.gov.it', port=443): Fai"
+FIAA811025,TORRE,MONTELUPO FIORENTINO,FIRENZE,VIA LABRIOLA,SCUOLA INFANZIA,https://www.istitutocomprensivomontelupo.edu.it/,
+FIAA87206R,PASCOLI,EMPOLI,FIRENZE,VIA LEOPARDI 76,SCUOLA INFANZIA,https://www.istitutocomprensivoempoliest.edu.it/,
+FIAA833011,DINO CAMPANA,SCANDICCI,FIRENZE,VIA ALLENDE,SCUOLA INFANZIA,https://www.spinelliscandicci.it/,
+PIAA82101D,CONTI,PISA,PISA,VIA CONTI,SCUOLA INFANZIA,https://icfucinipisa.edu.it/,
+SIAA82504D,SCUOLA OSPEDALIERA - INFANZIA,SIENA,SIENA,VIALE BRACCI,SCUOLA INFANZIA,https://www.icmattioli.edu.it/,
+ARAA82301E,"""ARCOBALENO""",SUBBIANO,AREZZO,VIA GARIBALDI 9-SUBBIANO,SCUOLA INFANZIA,https://www.icsgaribaldi.edu.it/,
+POAA820042,A.MEONI,PRATO,PRATO,VIA CANTAGALLO 37,SCUOLA INFANZIA,https://www.icnordprato.edu.it/,
+LUAA84002L,BADIA POZZEVERI,ALTOPASCIO,LUCCA,VIA IV NOVEMBRE 4,SCUOLA INFANZIA,https://icaltopascio.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61573053682146 ; YouTube: https://www.youtube.com/playlist
+GRAA827016,VIA MARCHE,FOLLONICA,GROSSETO,VIA MARCHE,SCUOLA INFANZIA,https://icfollonica1.edu.it/,
+LIAA82301B,"""LA ROSETTA""",LIVORNO,LIVORNO,VIA LAMBRUSCHINI,SCUOLA INFANZIA,https://www.scuolabartolena.edu.it/,
+PTAA82207E,"""GIUSEPPE GIUSTI""",MONTECATINI-TERME,PISTOIA,VIA F.LLI GUERMANI 11,SCUOLA INFANZIA,https://statalemontecatiniterme.edu.it/,
+FIAA85501T,KASSEL,FIRENZE,FIRENZE,VIA SVIZZERA 7/9,SCUOLA INFANZIA,https://www.icbotticelli.edu.it/,
+PIAA836017,AGNANO,SAN GIULIANO TERME,PISA,VIA XXV APRILE N. 53,SCUOLA INFANZIA,https://gbniccolini.edu.it/,Facebook: https://www.facebook.com/pages/Scuola-Media-GB-Niccolini/305311202916916 ; Instagram: https://www.instagram.com/explore/locations/1015016344/scuola-media-gb-niccolini
+FIAA846035,"""MANUELA MASI""",BAGNO A RIPOLI,FIRENZE,VIA PIAN DI GRASSINA N. 108,SCUOLA INFANZIA,https://www.iccaponnetto.edu.it/,Facebook: https://www.facebook.com/people/Ics-A-Caponnetto-Palermo/100064139709702 ; YouTube: https://www.youtube.com/@antoninocaponnetto1785
+PIAA832054,KEITH HARING,PISA,PISA,VIA BALDACCI,SCUOLA INFANZIA,https://icvgalilei.edu.it/,
+FIAA809025,GEMMA CECCHI,MONTAIONE,FIRENZE,VIA MATTEOTTI 1,SCUOLA INFANZIA,https://icgonnelli.edu.it/,
+PIAA810024,POGGIO FIORITO,SANTA CROCE SULL'ARNO,PISA,VIA LUNGOVALLE 9,SCUOLA INFANZIA,https://www.icsantacrocearno.edu.it/,
+GRAA827027,CAMPI ALTI,FOLLONICA,GROSSETO,QUARTIERE CAMPI ALTI,SCUOLA INFANZIA,https://icfollonica1.edu.it/,
+POAA808029,SAN PAOLO-IL PINO,PRATO,PRATO,VIA GALCIANESE 20/E,SCUOLA INFANZIA,https://www.mascagni.prato.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.mascagni.prato.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.mascagni.prato.it', port=443): Failed to resolve"
+FIAA870076,CARLO LORENZINI COLLODI,PONTASSIEVE,FIRENZE,VIA PIANA,SCUOLA INFANZIA,https://www.icpontassieve.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100078234623358 ; Instagram: https://www.instagram.com/icpontassievefi
+SIAA81603N,SCUOLA INFANZIA AMENDOLA,SIENA,SIENA,PIAZZA AMENDOLA 20,SCUOLA INFANZIA,https://ceccoangiolieri3.edu.it/,
+LUAA813039,FILECCHIO,BARGA,LUCCA,VIA COMUNALE,SCUOLA INFANZIA,https://icbarga.edu.it/,
+MSAA81603Q,FIVIZZANO SOLIERA,FIVIZZANO,MASSA-CARRARA,LOCALITA' ORTI,SCUOLA INFANZIA,https://www.ic.moratti,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ic.moratti', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ic.moratti', port=443): Failed to resolve 'www.ic.morat"
+PTAA829024,LA GIRANDOLA,PISTOIA,PISTOIA,VIA BINDI - ZONA MONTEOLIVETO,SCUOLA INFANZIA,https://www.icmarconifrosini.edu.it/,
+FIAA84302L,NADIA NENCIONI,FIRENZE,FIRENZE,VIA MONTEBELLO 68,SCUOLA INFANZIA,https://www.ic-oltrarno.edu.it/,
+GRAA82106C,BORGO CARIGE INFANZIA,CAPALBIO,GROSSETO,VIA TORINO,SCUOLA INFANZIA,https://comprensivomanciano.edu.it/,
+ARAA840018,'CENTOFIORI',SANSEPOLCRO,AREZZO,VIA A. CLARK,SCUOLA INFANZIA,https://www.icsansepolcro.edu.it/,YouTube: https://www.youtube.com/channel/UCgt7ZO9dbJQTo9V48pfSrWw
+SIAA822031,"SCUOLA INFANZIA ""L'ARCOBALENO""",POGGIBONSI,SIENA,VIA BORGACCIO,SCUOLA INFANZIA,https://www.comprensivo1poggibonsi.edu.it/,
+POAA811047,L'ORTO MAGICO,VERNIO,PRATO,VIA DI POGGIOLE 32/A,SCUOLA INFANZIA,https://www.pertinivernio.edu.it/,
+POAA81801V,MAURIZIA TRADII,PRATO,PRATO,VIALE MONTEGRAPPA 311,SCUOLA INFANZIA,https://www.istitutocironi.edu.it/,Facebook: https://www.facebook.com/ScuolaPierCironi ; YouTube: https://www.youtube.com/channel/UCxIWYsJTCSMuZeHahRPq3SQ ; Instagram: https://www.instagram.com/i.piercironi
+ARAA818013,"""L'ALVEARE""",FOIANO DELLA CHIANA,AREZZO,VIA B. BUOZZI,SCUOLA INFANZIA,https://scuolafoiano.edu.it/,Facebook: https://www.facebook.com/omnicomprensivofoiano ; YouTube: https://www.youtube.com/channel/UCVZ08JlrLKuzW61qwd5a9Qw
+MSAA80702X,VILLAFRANCA CAPOLUOGO,VILLAFRANCA IN LUNIGIANA,MASSA-CARRARA,VIA DELLE PISCINE SNC,SCUOLA INFANZIA,https://www.icbaracchini.edu.it/,
+LUAA82602A,SERMEZZANA,MINUCCIANO,LUCCA,Non Disponibile,SCUOLA INFANZIA,https://comprensivopiazza.edu.it/,Facebook: https://www.facebook.com/scuolamediapiazza
+LUAA81304A,FORNACI DI BARGA,BARGA,LUCCA,VIA GALIMBERTI 34,SCUOLA INFANZIA,https://icbarga.edu.it/,
+ARAA833048,"""L'ARCOBALENO""",MARCIANO DELLA CHIANA,AREZZO,VIA DEL MUGHETTO 1,SCUOLA INFANZIA,https://iclucignano.edu.it/,
+PIAA83402L,SAN ROSSORE,PISA,PISA,LOCALITA' CASCINE NUOVE 16,SCUOLA INFANZIA,https://ictoniolo.edu.it/,
+ARAA81002D,"""COCCINELLA"" PIEVE AL TOPPO",CIVITELLA IN VAL DI CHIANA,AREZZO,VIA DEI BOSCHI N. 152,SCUOLA INFANZIA,https://icmartiridicivitella.edu.it/,Facebook: https://www.facebook.com/istitutomartiridicivitella ; YouTube: https://www.youtube.com/channel/UCdQUvTwh6qzJnjFovnSJ_Mg
+LUAA83201L,VIA FERRARIN,CAMAIORE,LUCCA,VIA FERRARIN,SCUOLA INFANZIA,https://icgaber.edu.it/,
+FIAA82001V,VIA S.APOLLINARE,FIESOLE,FIRENZE,VIA S.APOLLINARE,SCUOLA INFANZIA,https://www.comprensivofiesole.edu.it/,
+SIAA821013,INFANZIA MONTEPULCIANO,MONTEPULCIANO,SIENA,VIALE I MAGGIO N. 9,SCUOLA INFANZIA,https://icorigo.edu.it/,
+ARAA82703X,"""RODARI""",SAN GIOVANNI VALDARNO,AREZZO,PONTE ALLE FORCHE,SCUOLA INFANZIA,https://icmasaccio.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoMasaccio
+LIAA81902R,PICCOLE TRACCE,ROSIGNANO MARITTIMO,LIVORNO,VIA. DE AMICIS,SCUOLA INFANZIA,https://www.fattorirosignano.edu.it/,
+FIAA859015,MAMELI,FIRENZE,FIRENZE,VIA SANTUCCI 5,SCUOLA INFANZIA,https://iccalamandrei.edu.it/,
+SIAA807051,FEDERICA TAGLIALATELA,CHIUSDINO,SIENA,VIA DELLE SCUOLE 24,SCUOLA INFANZIA,https://icambrogiolorenzetti.edu.it/,Facebook: https://www.facebook.com/istitutolorenzetti ; YouTube: https://www.youtube.com/channel/UCCLY4rTXSuuHlD5D-5nUWlA/featured ; Instagram: https://www.instagram.com/istitutoambrogiolorenzetti
+MSAA81703G,"""PERTICATA""",CARRARA,MASSA-CARRARA,VIA CARRIONA340,SCUOLA INFANZIA,https://www.icfossolagentili.edu.it/,
+FIAA87101Q,VIA LEONARDO DA VINCI,CASTELFIORENTINO,FIRENZE,VIA LEONARDO DA VINCI 13,SCUOLA INFANZIA,https://www.iccastelfiorentino.edu.it/,
+LIAA810019,LE NUVOLE,CAMPIGLIA MARITTIMA,LIVORNO,VIA DELL'OSPEDALE,SCUOLA INFANZIA,https://istituto-marconi.edu.it/,Facebook: https://www.facebook.com/p/Istituto-Comprensivo-G-Marconi-Campiglia-MMa-Suvereto-100057191630348
+SIAA81105L,SCUOLA INFANZIA DI BUONCONVENTO,BUONCONVENTO,SIENA,VIA FRATELLI ROSSELLI 19,SCUOLA INFANZIA,https://icinsiememontalcino.edu.it/,
+ARAA826023,TENENTE ORLANDI,LORO CIUFFENNA,AREZZO,VIA E. BERLINGUER4-S.GIUSTINO,SCUOLA INFANZIA,https://comprensivolorociuffenna.edu.it/,Facebook: https://www.facebook.com/icventurinoventuri
+PIAA84206Q,VILLAMAGNA,VOLTERRA,PISA,VIA DEI VALLONI 67,SCUOLA INFANZIA,https://icsvolterra.edu.it/,
+LIAA82001X,VIA TOSCANA,CECINA,LIVORNO,VIA TOSCANA,SCUOLA INFANZIA,https://www.icanchisepicchi.edu.it/,
+LUAA83901B,TENUTA BORBONE,VIAREGGIO,LUCCA,V.DEI LECCI 151,SCUOLA INFANZIA,https://istitutocomprensivodarsena.edu.it/,Facebook: https://www.facebook.com/icdarsena
+LUAA828011,"SCUOLA INFANZIA ""COLLODI""",SERAVEZZA,LUCCA,VIA MENCHINI,SCUOLA INFANZIA,https://www.icseravezza.org/,
+ARAA82401A,PIEVE SANTO STEFANO,PIEVE SANTO STEFANO,AREZZO,VIA POGGIOLINO DELLE VIOLE,SCUOLA INFANZIA,https://www.fanfanicamaiti.edu.it/,Facebook: https://www.facebook.com/FANFANICAMAITI.EDU.IT ; YouTube: https://www.youtube.com/@istitutoomnicomprensivofan6342 ; Instagram: https://www.instagram.com/fanfanicamaiti
+FIAA84802Q,SALVIATI,FIRENZE,FIRENZE,VIA BOLOGNESE 168,SCUOLA INFANZIA,https://www.icpieraccini.edu.it/,Facebook: https://www.facebook.com/fiic84800t
+ARAA83203B,"""PINOCCHIO""",MONTE SAN SAVINO,AREZZO,VIA G.CIAPI N.24,SCUOLA INFANZIA,https://www.montescuole.edu.it/,
+SIAA828052,PORTANOVA,COLLE DI VAL D'ELSA,SIENA,VIA DELLA RIMEMBRANZA 1F,SCUOLA INFANZIA,https://www.comprensivoduecolle.edu.it/,
+SIAA80903E,VILLA A SESTA,CASTELNUOVO BERARDENGA,SIENA,Non Disponibile,SCUOLA INFANZIA,https://www.icgpapini.it/,
+PTAA830028,MASTROMARCO,LAMPORECCHIO,PISTOIA,VIA MAREMMANA 389,SCUOLA INFANZIA,https://www.icmarconifrosini.edu.it/,
+GRAA822035,SANTA FIORA CAPOLUOGO,SANTA FIORA,GROSSETO,VIA ROMA N.3,SCUOLA INFANZIA,https://icsantafiora.edu.it/,
+FIAA87301B,"""GANDHI""",SESTO FIORENTINO,FIRENZE,VIA CIMABUE 24,SCUOLA INFANZIA,https://comprensivo3sestofiorentino.edu.it/,
+ARAA82903G,TALLA,TALLA,AREZZO,P.ZZA IV NOVEMBRE 6,SCUOLA INFANZIA,https://icscastelfocognano.edu.it/,
+LIAA80703G,SC. INFANZIA LA VOCE DEL BOSCO,SASSETTA,LIVORNO,VIA G.MARCONI,SCUOLA INFANZIA,https://scuolesanvincenzo.edu.it/,
+ARAA820035,"""GIANNI RODARI""",MONTEVARCHI,AREZZO,VIA ARETINA-LEVANELLA,SCUOLA INFANZIA,https://www.icmochi.it/,
+GRAA81104Q,SEGGIANO CAPOLUOGO,SEGGIANO,GROSSETO,VIA TRENTO TRIESTE 7,SCUOLA INFANZIA,https://icvanninilazzaretti.edu.it/,
+PIAA824033,SCUOLA INFANZIA SAN TARCISIO,POMARANCE,PISA,VIA S. TARCISIO N. 1,SCUOLA INFANZIA,https://ictabarrini.edu.it/,YouTube: https://www.youtube.com/@istitutotabarrini9114/videos
+FIAA809014,BECUCCIO BICCHIERAIO,GAMBASSI TERME,FIRENZE,VIA GRAMSCI,SCUOLA INFANZIA,https://icgonnelli.edu.it/,
+LIAA82303D,CIRIBIRICICCIOLI,LIVORNO,LIVORNO,VIA DEL VECCHIO LAZZERETTO 27,SCUOLA INFANZIA,https://www.scuolabartolena.edu.it/,
+LUAA836032,COLOGNORA DI COMPITO,CAPANNORI,LUCCA,VIA CIRCONVALLAZIONE,SCUOLA INFANZIA,https://icpiaggia.edu.it/,
+LUAA849034,SORBANO DEL VESCOVO,LUCCA,LUCCA,VIA DELLE CAVE,SCUOLA INFANZIA,https://www.icungarettilucca.edu.it/,
+LUAA849012,SAN CONCORDIO IN CONTRADA,LUCCA,LUCCA,PIAZZALE ALDO MORO,SCUOLA INFANZIA,https://www.icungarettilucca.edu.it/,
+ARAA82801N,BIBBIENA CENTRO,BIBBIENA,AREZZO,VIA DELLA FANTASIA 1,SCUOLA INFANZIA,https://icdovizibibbiena.edu.it/,Facebook: https://www.facebook.com/icbernardo.dovizi
+SIAA828041,CASOLE D'ELSA,CASOLE D'ELSA,SIENA,VIA DEL PACCHIEROTTO,SCUOLA INFANZIA,https://www.comprensivoduecolle.edu.it/,
+PIAA82603P,FRAZ. PONTE A EGOLA,SAN MINIATO,PISA,PIAZZA MARCO BIAGI1 - 2,SCUOLA INFANZIA,https://mbuonarroti.edu.it/,
+SIAA81003P,INFANZIA RADICOFANI,RADICOFANI,SIENA,VIA DELLA POSTA - PIAZZA DIAZ,SCUOLA INFANZIA,https://icpiancastagnaio.edu.it/,
+POAA808018,PIETRO MASCAGNI,PRATO,PRATO,VIA TOSCANINI 2,SCUOLA INFANZIA,https://www.mascagni.prato.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.mascagni.prato.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.mascagni.prato.it', port=443): Failed to resolve"
+PTAA815037,ARCOBALENO - ANCHIONE,CHIESINA UZZANESE,PISTOIA,VIA DEL CAPANNONE 115,SCUOLA INFANZIA,https://www.istitutodonmilani.edu.it/,
+PIAA838031,VIA DELL'OLMO,PONTEDERA,PISA,VIA DELL'OLMO 61,SCUOLA INFANZIA,https://www.iccurtatonemontanara.edu.it/,
+LIAA824039,"""PESTALOZZI""",LIVORNO,LIVORNO,VIA OLBIA,SCUOLA INFANZIA,https://www.scuolamazzinilivorno.edu.it/,
+GRAA82005G,CASTELL'AZZARA CAPOLUOGO,CASTELL'AZZARA,GROSSETO,VIA SAN MARTINO 1,SCUOLA INFANZIA,https://comprensivopitigliano.edu.it/,
+PIAA810013,ALBERO AZZURRO,SANTA CROCE SULL'ARNO,PISA,VIA CONCETTO MARCHESI 13,SCUOLA INFANZIA,https://www.icsantacrocearno.edu.it/,
+PTAA824043,SCUOLA INFANZIA PESCIAMORTA,PESCIA,PISTOIA,VIA ROMANA VECCHIA N. 2,SCUOLA INFANZIA,https://icmontalcinipescia.edu.it/,
+LIAA81901Q,POLO 06 GIOVANNI FERRETTI,ROSIGNANO MARITTIMO,LIVORNO,VIA MARGHERITA HACK,SCUOLA INFANZIA,https://www.fattorirosignano.edu.it/,
+SIAA81501Q,INFANZIA ABBADIA SAN SALVATORE,ABBADIA SAN SALVATORE,SIENA,VIA I MAGGIO,SCUOLA INFANZIA,https://www.avogadro-vinci.edu.it/,Facebook: https://www.facebook.com/AvogadroVinci ; YouTube: https://www.youtube.com/user/iisavogadro/videos ; Instagram: https://www.instagram.com/omnicomprensivoavogadrovinci
+FIAA85204D,A. DIAZ,FIRENZE,FIRENZE,VIA MADONNA DELLE GRAZIE 36,SCUOLA INFANZIA,https://www.comprensivocoverciano.it,ERRORE: timeout di connessione
+PIAA837035,VIA INDIPENDENZA,PONTEDERA,PISA,VIA INDIPENDENZA 40/B,SCUOLA INFANZIA,https://www.icgandhipontedera.edu.it/,
+FIAA840014,BRUNO CIARI,FIRENZE,FIRENZE,PIAZZA C.DOLCI 2,SCUOLA INFANZIA,https://www.icpierodellafrancesca.edu.it/,
+MSAA81003R,INFANZIA TERRAROSSA DI LICCIANA,LICCIANA NARDI,MASSA-CARRARA,VIA ANGELI DI S. GIULIANO,SCUOLA INFANZIA,https://www.iccocchilicciananardi.it/,
+GRAA81904A,"ROCCASTRADA ""L.LIONNI""",ROCCASTRADA,GROSSETO,VIA S.D'ACQUISTO,SCUOLA INFANZIA,https://istitutocomprensivoroccastrada.edu.it/,
+FIAA831019,INFANZIA ITALO CALVINO DIACCETO,PELAGO,FIRENZE,VIA CASENTINESE 21,SCUOLA INFANZIA,https://scuolepelago.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100064373940108 ; Instagram: https://www.instagram.com/istitutocomprensivodipelago
+PTAA81103X,SAN GIORGIO,PISTOIA,PISTOIA,VIA TORBECCHIA,SCUOLA INFANZIA,https://www.istitutocinodapistoiaggalilei.edu.it/,YouTube: https://www.youtube.com/@istitutocinodapistoia317
+SIAA82201V,PETER PAN,POGGIBONSI,SIENA,VIA TICCI,SCUOLA INFANZIA,https://www.comprensivo1poggibonsi.edu.it/,
+LUAA82503G,VILLACOLLEMANDINA,VILLA COLLEMANDINA,LUCCA,Non Disponibile,SCUOLA INFANZIA,https://iccastiglionedigarfagnana.edu.it/,
+POAA81901P,PAPERINO - VIA DELL'ALLORO,PRATO,PRATO,VIA PASTORE,SCUOLA INFANZIA,https://www.primoleviprato.edu.it/,Facebook: https://www.facebook.com/groups/4495633480517099
+LIAA82601V,"""M.D'AZEGLIO""",LIVORNO,LIVORNO,VIA DEI MULINI A VENTO N.2,SCUOLA INFANZIA,https://icbenci-borsi.edu.it/,Facebook: https://www.facebook.com/lascuolachecammina.scuolebenci
+FIAA82205P,DON MILANI,SIGNA,FIRENZE,VIA TIFARITI2,SCUOLA INFANZIA,https://icsigna.edu.it/,
+FIAA817024,"SC. INFANZIA ""GIANNI RODARI""",MONTESPERTOLI,FIRENZE,Non Disponibile,SCUOLA INFANZIA,https://www.scuolemontespertoli.edu.it/,
+FIAA87701P,IL PESCIOLINO ARCOBALENO,FUCECCHIO,FIRENZE,VIALE L.ARIOSTO 28,SCUOLA INFANZIA,https://iccomprensivofucecchio.edu.it/,
+ARAA813054,QUARATA,AREZZO,AREZZO,LOC. QUARATA 248,SCUOLA INFANZIA,https://www.icvasari.edu.it/,
+PTAA828017,BERTOCCI,PISTOIA,PISTOIA,VIA SALVO D'ACQUISTO 12,SCUOLA INFANZIA,https://www.icsfrankcarradori.edu.it/,
+PIAA82702D,FRAZ.S.MINIATO BASSO,SAN MINIATO,PISA,VIA CANDIANO,SCUOLA INFANZIA,https://www.istitutosacchetti.edu.it/,YouTube: https://www.youtube.com/channel/UCDg0bKKCe686GR2fgKDJ2Sg ; Instagram: https://www.instagram.com/istitutosacchettisanminiato
+ARAA81401Q,'LA PINETA' BADIA TEDALDA,BADIA TEDALDA,AREZZO,VIA ROFELLE,SCUOLA INFANZIA,https://icvoluseno.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063449904546
+ARAA813021,IL PAESE DEI BALOCCHI,AREZZO,AREZZO,LOC. TREGOZZANO,SCUOLA INFANZIA,https://www.icvasari.edu.it/,
+SIAA80803P,FRAZ. PONTE D'ARBIA,MONTERONI D'ARBIA,SIENA,VIA TRE MARTIRI,SCUOLA INFANZIA,https://wwwicmonteronidarbia.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='wwwicmonteronidarbia.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='wwwicmonteronidarbia.edu.it', port=443): Faile"
+PIAA84001V,FRAZ. MUSIGLIANO,CASCINA,PISA,VIA PIASTRONI,SCUOLA INFANZIA,https://icborsellino.edu.it/,Facebook: https://www.facebook.com/icborsellino ; Instagram: https://www.instagram.com/borsellinonavacchio
+LUAA836021,CAPANNORI CAPOLUOGO,CAPANNORI,LUCCA,VIA C.PIAGGIA,SCUOLA INFANZIA,https://icpiaggia.edu.it/,
+LUAA83101R,CORSANICO,MASSAROSA,LUCCA,VIA DELL'ASILO 99,SCUOLA INFANZIA,https://www.massarosadue.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.massarosadue.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL:"
+ARAA832019,"""FANTASIA""",MONTE SAN SAVINO,AREZZO,VIA D.ALIGHIERI N.4-ALBERORO,SCUOLA INFANZIA,https://www.montescuole.edu.it/,
+MSAA81606V,CASOLA CAPOLUOGO,CASOLA IN LUNIGIANA,MASSA-CARRARA,VIA ROMA,SCUOLA INFANZIA,https://www.ic.moratti,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ic.moratti', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ic.moratti', port=443): Failed to resolve 'www.ic.morat"
+FIAA870032,LE SIECI MARIO LODI,PONTASSIEVE,FIRENZE,VIA MASCAGNI,SCUOLA INFANZIA,https://www.icpontassieve.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100078234623358 ; Instagram: https://www.instagram.com/icpontassievefi
+FIAA82101P,GANDHI,CAMPI BISENZIO,FIRENZE,VIA DEL NESPOLO50,SCUOLA INFANZIA,https://www.icslapira.edu.it/,
+LUAA81701E,G.B. GIORGINI - FORTE DEI MARMI,FORTE DEI MARMI,LUCCA,VIA DUCA D'AOSTA,SCUOLA INFANZIA,https://icsfdm.edu.it/,
+GRAA82902V,VALLEROTANA,GROSSETO,GROSSETO,VIA DELLO SBIRRO,SCUOLA INFANZIA,https://comprensivo2gr.edu.it/,
+ARAA83104L,SCUOLA MATERNA SAN LORENZO,ANGHIARI,AREZZO,FRAZ. SAN LORENZO,SCUOLA INFANZIA,https://icanghiari.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61584649017335
+POAA82204N,GRAZIA DELEDDA,MONTEMURLO,PRATO,VIA G. DELEDDA 7,SCUOLA INFANZIA,https://www.icmontemurlo.edu.it/,Facebook: https://www.facebook.com/icmontemurlo ; YouTube: https://www.youtube.com/@VideoScuolaMontemurlo/videos
+ARAA813065,LIPPI,AREZZO,AREZZO,VIA MOCHI 1,SCUOLA INFANZIA,https://www.icvasari.edu.it/,
+PTAA82206D,"""MASSIMO D'ANGELI""",MONTECATINI-TERME,PISTOIA,VIA BOVIO 39,SCUOLA INFANZIA,https://statalemontecatiniterme.edu.it/,
+LUAA84601E,S.ANNA ''G.RODARI'',LUCCA,LUCCA,VIA VECCHI PARDINI,SCUOLA INFANZIA,https://www.lucca3.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoPiaPera
+LIAA811048,M.MELANI,PORTOFERRAIO,LIVORNO,VIA CARPANI,SCUOLA INFANZIA,https://www.comprensivoportoferraio.edu.it/,
+GRAA82502G,PORTO ERCOLE,MONTE ARGENTARIO,GROSSETO,VIA CAMPAGNATICO N. 22,SCUOLA INFANZIA,https://scuolargentariogiglio.edu.it/,
+GRAA81101L,CASTELDELPIANO CAPOLUOGO,CASTEL DEL PIANO,GROSSETO,VIA SANTUCCI 12,SCUOLA INFANZIA,https://icvanninilazzaretti.edu.it/,
+LUAA83303E,SERAFINO BECONI,VIAREGGIO,LUCCA,VIA ILLICA,SCUOLA INFANZIA,https://www.ictorredellago.edu.it/,Facebook: https://www.facebook.com/ICTdL ; YouTube: https://www.youtube.com/channel/UCuM4rA-0f05-GFb7bUuloJw
+ARAA83703E,SCUOLA DELL'INFANZIA SANTE TANI,AREZZO,AREZZO,VIA GENERALE DA BORMIDA 9,SCUOLA INFANZIA,https://www.ic4novembre.edu.it/,Facebook: https://www.facebook.com/IC4NovembreArezzo ; YouTube: https://www.youtube.com/channel/UCWh-SfH_nC2pxapsoMDK_pQ ; Instagram: https://www.instagram.com/ic4novembrearezzo
+FIAA818031,"""GIANNI RODARI""",BARBERINO DI MUGELLO,FIRENZE,VIA MONS. G. AGRESTI 14,SCUOLA INFANZIA,https://www.barbescuola.edu.it/,
+PIAA82803A,"INFANZIA ""IDANA PESCIOLI"" TER",TERRICCIOLA,PISA,VIA DELLA CROCE 48,SCUOLA INFANZIA,https://www.istitutocapannoli.it/,
+GRAA83101T,VIA JUGOSLAVIA,GROSSETO,GROSSETO,VIA JUGOSLAVIA SNC,SCUOLA INFANZIA,https://www.icgrosseto3.edu.it/,
+PTAA81703V,SCUOLA DELL'INFANZIA STAZIONE,MONTALE,PISTOIA,VIA RODARI N. 3 A,SCUOLA INFANZIA,https://www.istitutocomprensivomontale.edu.it/,
+LUAA821027,CALAVORNO,COREGLIA ANTELMINELLI,LUCCA,VIA DI MEZZO 64,SCUOLA INFANZIA,https://iccoreglia.edu.it/,
+FIAA81801V,"""DON MILANI""",BARBERINO DI MUGELLO,FIRENZE,VIA PETRARCA,SCUOLA INFANZIA,https://www.barbescuola.edu.it/,
+FIAA82701N,"""COLLODI""",CALENZANO,FIRENZE,VIA FIRENZE 28,SCUOLA INFANZIA,https://www.iccalenzano.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100075882026994
+FIAA824016,MARIA MALTONI - SAN GERSOLE',IMPRUNETA,FIRENZE,VIA SAN GERSOLE' 7,SCUOLA INFANZIA,https://www.icimprunetaprimolevi.edu.it/,
+LUAA84105G,"INFANZIA ""G. MARCONI""",MONTECARLO,LUCCA,VIA DI S. MARTINO 2,SCUOLA INFANZIA,https://www.icsp.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.icsp.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFI"
+LIAA82804N,INFANZIA SENNI,PIOMBINO,LIVORNO,Non Disponibile,SCUOLA INFANZIA,https://www.istitutocomprensivo1.edu.it/,
+FIAA82103R,NADIA E CATERINA NENCIONI,CAMPI BISENZIO,FIRENZE,VIA DI SAN GIUSTO,SCUOLA INFANZIA,https://www.icslapira.edu.it/,
+FIAA87303D,"""MARIELE VENTRE""",SESTO FIORENTINO,FIRENZE,VIA UGO FOSCOLO 42/2,SCUOLA INFANZIA,https://comprensivo3sestofiorentino.edu.it/,
+ARAA82906P,LA BUCA DEL TESORO,CHITIGNANO,AREZZO,VIA DIVISIONE GARIBALDI 26,SCUOLA INFANZIA,https://icscastelfocognano.edu.it/,
+PIAA83801V,FRAZ. LA ROTTA,PONTEDERA,PISA,VIA CAPRERA 2,SCUOLA INFANZIA,https://www.iccurtatonemontanara.edu.it/,
+FIAA87102R,VIA DON MINZONI,CASTELFIORENTINO,FIRENZE,VIA DON MINZONI 20/A,SCUOLA INFANZIA,https://www.iccastelfiorentino.edu.it/,
+POAA811058,PICCOLO SOLE,VERNIO,PRATO,VIA DELL'APPENNINO 45,SCUOLA INFANZIA,https://www.pertinivernio.edu.it/,
+LUAA81805E,AQUILONE,VIAREGGIO,LUCCA,VIA SERGIO DE SIMONE10,SCUOLA INFANZIA,https://icdonmilani-viareggio.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivodonmilaniviareggio
+PIAA82602N,FRAZ. CIGOLI,SAN MINIATO,PISA,PIAZZA MARIA ROSA VALORI1,SCUOLA INFANZIA,https://mbuonarroti.edu.it/,
+FIAA81501B,CAPOLUOGO VICCHIO,VICCHIO,FIRENZE,VIA MONTESSORI 25,SCUOLA INFANZIA,https://www.icvicchio.edu.it/,
+FIAA87704T,C'ERA UNA VOLTA,FUCECCHIO,FIRENZE,VIA SPADOLINI 62,SCUOLA INFANZIA,https://iccomprensivofucecchio.edu.it/,
+LIAA818021,GIAMBURRASCA,ROSIGNANO MARITTIMO,LIVORNO,VIA BORSELLINO,SCUOLA INFANZIA,https://www.iceral.edu.it/,Instagram: https://www.instagram.com/i.c.solvay_alighieri_li
+LUAA814024,INFANZIA CORSAGNA,BORGO A MOZZANO,LUCCA,VIA LAMA1,SCUOLA INFANZIA,https://icborgo.edu.it/,
+SIAA820028,ABBADIA,MONTEPULCIANO,SIENA,VIA DELLA RESISTENZA,SCUOLA INFANZIA,https://icvirgiliomontepulciano.edu.it/,Facebook: https://www.facebook.com/Virgilionline-104034121258278 ; YouTube: https://www.youtube.com/channel/UC9Sc4cf4EIHWJbwHr0IsGkQ
+GRAA81601Q,ALBINIA,ORBETELLO,GROSSETO,VIA MAREMMANA 70,SCUOLA INFANZIA,https://www.icalbinia@gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='gov.it', port=443): Failed to resolve 'gov.it' ([Errno -5] No addre"
+MSAA813027,MONTIGNOSO-S.EUSTACHIO,MONTIGNOSO,MASSA-CARRARA,VIA DELLA RESISTENZA,SCUOLA INFANZIA,https://www.icmontignoso.it/,
+POAA82202G,LORIS MALAGUZZI,MONTEMURLO,PRATO,VIA F. ROSSELLI 4,SCUOLA INFANZIA,https://www.icmontemurlo.edu.it/,Facebook: https://www.facebook.com/icmontemurlo ; YouTube: https://www.youtube.com/@VideoScuolaMontemurlo/videos
+SIAA826038,CEDDA,POGGIBONSI,SIENA,POGGIBONSI,SCUOLA INFANZIA,https://www.comprensivo2poggibonsi.edu.it/,
+PIAA81302G,GHIZZANO - GIANNI RODARI,PECCIOLI,PISA,VIA SANTA MARIA 1,SCUOLA INFANZIA,https://www.icpeccioli.it/,
+LUAA82606E,S.ROMANO GARFAGNANA CAPOLUOGO,SAN ROMANO IN GARFAGNANA,LUCCA,VIA DELLE VERRUCOLE 3,SCUOLA INFANZIA,https://comprensivopiazza.edu.it/,Facebook: https://www.facebook.com/scuolamediapiazza
+FIAA82702P,"""LORIS MALAGUZZI""",CALENZANO,FIRENZE,VIA A. GRANDI N. 4,SCUOLA INFANZIA,https://www.iccalenzano.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100075882026994
+PIAA81401A,INFANZIA MADDALENA,PISA,PISA,VIA DEI FRASSINI N.9,SCUOLA INFANZIA,https://icpisano.edu.it/,
+FIAA870054,"""DON LORENZO MILANI""",PONTASSIEVE,FIRENZE,VIA S.EUSTACHIO,SCUOLA INFANZIA,https://www.icpontassieve.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100078234623358 ; Instagram: https://www.instagram.com/icpontassievefi
+GRAA82903X,BURIANO,CASTIGLIONE DELLA PESCAIA,GROSSETO,VIA DEL CORSO,SCUOLA INFANZIA,https://comprensivo2gr.edu.it/,
+MSAA82303V,INFANZIA VIALE STAZIONE,MASSA,MASSA-CARRARA,VIALE STAZIONE 83,SCUOLA INFANZIA,https://www.icstaffettimassa2.edu.it/,
+FIAA838036,XIMENES,FIRENZE,FIRENZE,VIA LEONARDO XIMENES 68,SCUOLA INFANZIA,https://www.icgalluzzo.it/,
+LIAA803016,"""LIBIO GENTINI """,CAMPO NELL'ELBA,LIVORNO,VIA DEL CANTONE 71,SCUOLA INFANZIA,https://www.comprensivogiusti.edu.it/,
+LUAA843013,PONTE A MORIANO,LUCCA,LUCCA,VIA DELLA STAZIONE II TRAV.,SCUOLA INFANZIA,https://lucca5.edu.it/,
+LIAA81801X,MODI',ROSIGNANO MARITTIMO,LIVORNO,VIA V. VENETO,SCUOLA INFANZIA,https://www.iceral.edu.it/,Instagram: https://www.instagram.com/i.c.solvay_alighieri_li
+MSAA813049,MONTIGNOSO CINQUALE,MONTIGNOSO,MASSA-CARRARA,VIA CATERATTE,SCUOLA INFANZIA,https://www.icmontignoso.it/,
+FIAA81904T,VICO D'ELSA,BARBERINO TAVARNELLE,FIRENZE,VIA VILLA,SCUOLA INFANZIA,https://www.icbarberinotavarnelle.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063918979310 ; YouTube: https://www.youtube.com/channel/UCa2HLrAC-ogMEoEOBBW1XLw ; Instagram: https://www.instagram.com/donmilani_barberinotavarnelle
+GRAA81706R,CIVITELLA PAGANICO,CIVITELLA PAGANICO,GROSSETO,PIAZZA DELLA REPUBBLICA 2,SCUOLA INFANZIA,https://icpaganico.edu.it/,
+MSAA820019,MASSA CASONE,MASSA,MASSA-CARRARA,VIA CASONE 1,SCUOLA INFANZIA,https://www.istitutocomprensivomassa3.edu.it,ERRORE HTTP 509
+PIAA823026,PIAZZA MARCONI RIPARBELLA,RIPARBELLA,PISA,VIA CAMMEO 10,SCUOLA INFANZIA,https://istitutogriselli.edu.it/,
+FIAA82305E,VAGGIO,REGGELLO,FIRENZE,PIAZZA DELLA REPUBBLICA 1,SCUOLA INFANZIA,https://www.scuolereggello.edu.it/,YouTube: https://www.youtube.com/@istitutoreggello3084
+PIAA82604Q,FRAZ. S. DONATO,SAN MINIATO,PISA,VIA PRATUCCIO,SCUOLA INFANZIA,https://mbuonarroti.edu.it/,
+LUAA84104E,SCUOLA DELL'INFANZIA DI VIA BOCCAIONE,PORCARI,LUCCA,VIA BOCCAIONE,SCUOLA INFANZIA,https://www.icsp.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.icsp.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFI"
+LUAA830044,MADONNA DEL BUON CONSIGLIO,MASSAROSA,LUCCA,VIA SARZANESE,SCUOLA INFANZIA,https://massarosa1.edu.it/,
+SIAA814043,"""FABRIZIO GUERRINI""-ARBIA",ASCIANO,SIENA,VIA TOSCANA,SCUOLA INFANZIA,https://icpertini.edu.it/,
+SIAA826049,ULIGNANO,SAN GIMIGNANO,SIENA,V.LE VAL D'ELSA 16,SCUOLA INFANZIA,https://www.comprensivo2poggibonsi.edu.it/,
+LUAA84703C,S.VITO AL VILLAGGIO,LUCCA,LUCCA,VIA G.B. GIORGINI 42,SCUOLA INFANZIA,https://icarturopaoli.edu.it/,
+MSAA81501T,CARRARA GIAMPAOLI,CARRARA,MASSA-CARRARA,VIA MARCO POLO2,SCUOLA INFANZIA,https://comprensivotaliercio.edu.it/,Facebook: https://www.facebook.com/ComprensivoTaliercio
+MSAA806024,INFANZIA QUARTIERE GOBETTI,AULLA,MASSA-CARRARA,VIA BARCARA 4 LOC.TA' GROPPINO,SCUOLA INFANZIA,https://www.alighieriaulla.edu.it/,
+FIAA83901X,SERRISTORI,FIRENZE,FIRENZE,VIA S NICCOLO 89,SCUOLA INFANZIA,https://www.centrostoricopestalozzi.it/,
+PIAA83201X,A.CAPITINI,PISA,PISA,VIA BALDACCI,SCUOLA INFANZIA,https://icvgalilei.edu.it/,
+POAA82205P,LEONETTO TINTORI,MONTEMURLO,PRATO,VIA P. MICCA 21,SCUOLA INFANZIA,https://www.icmontemurlo.edu.it/,Facebook: https://www.facebook.com/icmontemurlo ; YouTube: https://www.youtube.com/@VideoScuolaMontemurlo/videos
+ARAA83001N,LA TORRICELLA PONTE A POPPI,POPPI,AREZZO,LOC. TORRICELLA,SCUOLA INFANZIA,https://www.poppiscuola.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61595134359412 ; Instagram: https://www.instagram.com/icpoppi
+LUAA82605D,MINUCCIANO GRAMOLAZZO,MINUCCIANO,LUCCA,Non Disponibile,SCUOLA INFANZIA,https://comprensivopiazza.edu.it/,Facebook: https://www.facebook.com/scuolamediapiazza
+SIAA80402A,"SCUOLA INFANZIA ""MAGO BURLETTO""",TORRITA DI SIENA,SIENA,VIA DEL PIANELLO 1,SCUOLA INFANZIA,https://ictorrita.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100064299243616&is_tour_dismissed=true
+MSAA81005V,INFANZIA TRESANA BARBARASCO,TRESANA,MASSA-CARRARA,VIA ALLENDE5,SCUOLA INFANZIA,https://www.iccocchilicciananardi.it/,
+MSAA821015,RONCHI,MASSA,MASSA-CARRARA,VIA DEI LECCI,SCUOLA INFANZIA,https://www.icdonmilanimassa.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61554598131974 ; YouTube: https://www.youtube.com/@scuolasecondariadonmilanimassa
+FIAA81903R,SAMBUCA V.P. - SAN DONATO,BARBERINO TAVARNELLE,FIRENZE,VIA G. MATTEOTTI 2,SCUOLA INFANZIA,https://www.icbarberinotavarnelle.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063918979310 ; YouTube: https://www.youtube.com/channel/UCa2HLrAC-ogMEoEOBBW1XLw ; Instagram: https://www.instagram.com/donmilani_barberinotavarnelle
+POAA81401G,GANDHI,PRATO,PRATO,VIA MANNOCCI 23,SCUOLA INFANZIA,https://www.gandhi.prato.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.gandhi.prato.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.gandhi.prato.gov.it', port=443): Failed to res"
+LUAA82501D,CASTIGLIONE,CASTIGLIONE DI GARFAGNANA,LUCCA,VIA CASE COMUNALI 41,SCUOLA INFANZIA,https://iccastiglionedigarfagnana.edu.it/,
+LIAA81301R,CAPRAIA ISOLA,CAPRAIA ISOLA,LIVORNO,VIA VITTORIO EMANUELE 121,SCUOLA INFANZIA,https://www.icmicalilivorno.edu.it/,
+PIAA84101P,INFANZIA,CASCINA,PISA,VIA GALILEI,SCUOLA INFANZIA,https://www.icfalconecascina.edu.it/,
+LIAA82101Q,VIA A.FOGAZZARO,CECINA,LIVORNO,VIA A.FOGAZZARO,SCUOLA INFANZIA,https://www.guerrazzi.edu.it/,
+ARAA81902X,GIOVAN BATTISTA SCHIATTI,CASTIGLION FIORENTINO,AREZZO,Non Disponibile,SCUOLA INFANZIA,https://iccastiglioni.edu.it/,
+LUAA83601X,CARRAIA,CAPANNORI,LUCCA,VIA DI CARRAIA229,SCUOLA INFANZIA,https://icpiaggia.edu.it/,
+ARAA82302G,"""DON MILANI""",CAPOLONA,AREZZO,LOC. PIEVE SAN GIOVANNI,SCUOLA INFANZIA,https://www.icsgaribaldi.edu.it/,
+FIAA820042,'CALDINE',FIESOLE,FIRENZE,VIA FAENTINA 287,SCUOLA INFANZIA,https://www.comprensivofiesole.edu.it/,
+LUAA83102T,PIANO DI CONCA,MASSAROSA,LUCCA,VIA MONTESSORI N. 43,SCUOLA INFANZIA,https://www.massarosadue.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.massarosadue.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL:"
+MSAA82002A,MASSA PULICHE,MASSA,MASSA-CARRARA,VIA PULICHE 32,SCUOLA INFANZIA,https://www.istitutocomprensivomassa3.edu.it,ERRORE HTTP 509
+ARAA841058,"""ARCOBALENO""",CORTONA,AREZZO,VIA V. BELOV 2 - TERONTOLA,SCUOLA INFANZIA,https://www.icginobartalicortona.edu.it/,
+PIAA832032,F. DE ANDRE',PISA,PISA,VIA DI PARIGI,SCUOLA INFANZIA,https://icvgalilei.edu.it/,
+LUAA81803C,ANTONIO D'ARLIANO,VIAREGGIO,LUCCA,QUARTIERE APUANIA,SCUOLA INFANZIA,https://icdonmilani-viareggio.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivodonmilaniviareggio
+MSAA82301R,"CERVARA ""SALVATORE D'ACQUISTO""",MASSA,MASSA-CARRARA,VIA CERVARA 4,SCUOLA INFANZIA,https://www.icstaffettimassa2.edu.it/,
+FIAA833044,JOAN MIRO',SCANDICCI,FIRENZE,VIA DEL MOLIN NUOVO,SCUOLA INFANZIA,https://www.spinelliscandicci.it/,
+PIAA83901P,FRAZ. S.FREDIANO A SETTIMO,CASCINA,PISA,VIA CARLO ALBERTO DALLA CHIESA N.25,SCUOLA INFANZIA,https://istitutodeandre.edu.it/,
+FIAA82303C,CETINA,REGGELLO,FIRENZE,VIA GIORGIO LA PIRA 4,SCUOLA INFANZIA,https://www.scuolereggello.edu.it/,YouTube: https://www.youtube.com/@istitutoreggello3084
+GRAA816072,ORBETELLO SCALO,ORBETELLO,GROSSETO,VIA A. MARRI 6,SCUOLA INFANZIA,https://www.icalbinia@gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='gov.it', port=443): Failed to resolve 'gov.it' ([Errno -5] No addre"
+LUAA83702R,CASTELVECCHIO DI COMPITO,CAPANNORI,LUCCA,VIA DI CASTELVECCHIO,SCUOLA INFANZIA,https://icdonaldomei.edu.it/,
+LIAA824028,F.LLI CERVI,LIVORNO,LIVORNO,VIA TOSCANA 40,SCUOLA INFANZIA,https://www.scuolamazzinilivorno.edu.it/,
+MSAA821026,MASSA POGGI,MASSA,MASSA-CARRARA,VIA CARLO PISACANE,SCUOLA INFANZIA,https://www.icdonmilanimassa.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61554598131974 ; YouTube: https://www.youtube.com/@scuolasecondariadonmilanimassa
+FIAA862011,VIA PIAVE,FIGLINE E INCISA VALDARNO,FIRENZE,VIA PIAVE 8,SCUOLA INFANZIA,https://www.comprensivofigline.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61568097522053&locale=it_IT ; YouTube: https://www.youtube.com/channel/UCEkvc9yFZQXwKhlzdsTH4Cg ; Instagram: https://www.instagram.com/ic_figlinevaldarno
+FIAA87304E,RODARI,SESTO FIORENTINO,FIRENZE,VIA GORI 40,SCUOLA INFANZIA,https://comprensivo3sestofiorentino.edu.it/,
+PTAA82601G,MADRE TERESA DI CALCUTTA,QUARRATA,PISTOIA,VIA RUBATTORNO,SCUOLA INFANZIA,https://www.bonaccorso.edu.it/,YouTube: https://www.youtube.com/channel/UCSJSJfB5cDLZa3fHmShvnfg/videos
+FIAA870065,FOSSATO MARGHERITA HACK,PONTASSIEVE,FIRENZE,VIA CALAMANDREI,SCUOLA INFANZIA,https://www.icpontassieve.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100078234623358 ; Instagram: https://www.instagram.com/icpontassievefi
+SIAA821024,INFANZIA SANT'ALBINO,MONTEPULCIANO,SIENA,VIA DEL CIPRESSO 15/E,SCUOLA INFANZIA,https://icorigo.edu.it/,
+FIAA87203N,INFANZIA SERRAVALLE,EMPOLI,FIRENZE,VIA ADDA 37,SCUOLA INFANZIA,https://www.istitutocomprensivoempoliest.edu.it/,
+ARAA819042,Non Disponibile,CASTIGLION FIORENTINO,AREZZO,Non Disponibile,SCUOLA INFANZIA,https://iccastiglioni.edu.it/,
+SIAA826027,IL PAESE DEI BALOCCHI-BELLAVIST,POGGIBONSI,SIENA,LOC. BELLAVISTA,SCUOLA INFANZIA,https://www.comprensivo2poggibonsi.edu.it/,
+POAA81904T,SCUOLA INFANZIA FONTANELLE,PRATO,PRATO,VIA DEL PALASACCIO 7,SCUOLA INFANZIA,https://www.primoleviprato.edu.it/,Facebook: https://www.facebook.com/groups/4495633480517099
+MSAA81105P,MULAZZO ARPIOLA,MULAZZO,MASSA-CARRARA,VIA DELLA LIBERAZIONE,SCUOLA INFANZIA,https://www.icferraripontremoli.edu.it,ERRORE: timeout di connessione
+PIAA82601L,FRAZ. BALCONEVISI,SAN MINIATO,PISA,VIA CASTELLO 68,SCUOLA INFANZIA,https://mbuonarroti.edu.it/,
+PIAA81101V,FRAZ. AVANE,VECCHIANO,PISA,VIA DI FALCATA,SCUOLA INFANZIA,https://icvecchiano.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61583801968527&sk=followers ; Instagram: https://www.instagram.com/icdanielasettesoldi
+PIAA81303L,MONTEFOSCOLI - PINOCCHIO,PALAIA,PISA,VIA PIANA 20,SCUOLA INFANZIA,https://www.icpeccioli.it/,
+FIAA82601T,"PANZANO - ""RODARI""",GREVE IN CHIANTI,FIRENZE,VIA DEI MACELLI5,SCUOLA INFANZIA,https://www.comprensivogreve.it/,Instagram: https://www.instagram.com/i.c.greveinchianti
+ARAA83601L,"SCUOLA INFANZIA ""L'AQUILONE""",AREZZO,AREZZO,VIA CARLO PISACANE N. 9,SCUOLA INFANZIA,https://icpierodellafrancescaarezzo.edu.it/,
+GRAA821039,MANCIANO INFANZIA,MANCIANO,GROSSETO,VIA F. TURATI,SCUOLA INFANZIA,https://comprensivomanciano.edu.it/,
+POAA810029,"""S.PERTINI""RIONE CASTELLACCIO",POGGIO A CAIANO,PRATO,VIALE GALILEI,SCUOLA INFANZIA,https://www.mazzei.poggioacaiano.prato.gov.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.mazzei.poggioacaiano.prato.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.mazzei.poggioacaiano.prato.gov.i"
+FIAA86903T,GINESTRA,LASTRA A SIGNA,FIRENZE,VIA DEL LASTRICO,SCUOLA INFANZIA,https://www.iclastraasigna.edu.it/,
+FIAA85004T,PASCOLI,FIRENZE,FIRENZE,VIA LUCA GIORDANO 5,SCUOLA INFANZIA,https://www.iclecure.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61559376921223 ; Instagram: https://www.instagram.com/istitutocomprensivolecure
+POAA82201E,GIORGETTI,MONTEMURLO,PRATO,VIA VENEZIA 26,SCUOLA INFANZIA,https://www.icmontemurlo.edu.it/,Facebook: https://www.facebook.com/icmontemurlo ; YouTube: https://www.youtube.com/@VideoScuolaMontemurlo/videos
+SIAA81503T,INFANZIA VIVO D'ORCIA - C.BARDI,CASTIGLIONE D'ORCIA,SIENA,VIA IV NOVEMBRE 9,SCUOLA INFANZIA,https://www.avogadro-vinci.edu.it/,Facebook: https://www.facebook.com/AvogadroVinci ; YouTube: https://www.youtube.com/user/iisavogadro/videos ; Instagram: https://www.instagram.com/omnicomprensivoavogadrovinci
+SIAA814032,SERRE,RAPOLANO TERME,SIENA,VIA FONTELUCO,SCUOLA INFANZIA,https://icpertini.edu.it/,
+POAA82001V,CILIANUZZO,PRATO,PRATO,VIA DI CILIANUZZO 10,SCUOLA INFANZIA,https://www.icnordprato.edu.it/,
+ARAA839025,LA GIOSTRA,AREZZO,AREZZO,VIA RIGUTINO NORD,SCUOLA INFANZIA,https://www.icseveriarezzo.edu.it/,Instagram: https://www.instagram.com/i.c.severi_arezzo ; Facebook: https://www.facebook.com/SeveriArezzo
+FIAA838014,ACCIAIUOLI,FIRENZE,FIRENZE,VIA SENESE 109,SCUOLA INFANZIA,https://www.icgalluzzo.it/,
+FIAA876042,"""CARLO COLLODI""",EMPOLI,FIRENZE,VIA SALAIOLA293,SCUOLA INFANZIA,https://istitutocomprensivoempoliovest.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100086636587997
+ARAA81001C,"""LO SCOIATTOLO""",CIVITELLA IN VAL DI CHIANA,AREZZO,VIA DEL CHIESINO - OLIVETO,SCUOLA INFANZIA,https://icmartiridicivitella.edu.it/,Facebook: https://www.facebook.com/istitutomartiridicivitella ; YouTube: https://www.youtube.com/channel/UCdQUvTwh6qzJnjFovnSJ_Mg
+LUAA827026,CASTELNUOVO - PIANO PIEVE,CASTELNUOVO DI GARFAGNANA,LUCCA,VIA GIOVANNI XXIII 21,SCUOLA INFANZIA,https://iccastelnuovo.edu.it/,
+GRAA81701G,CIVITELLA MARITTIMA,CIVITELLA PAGANICO,GROSSETO,VIA FONTEBLANDA 6,SCUOLA INFANZIA,https://icpaganico.edu.it/,
+LIAA81404Q,LA TARTARUGA,LIVORNO,LIVORNO,VIA E.ZOLA 73,SCUOLA INFANZIA,https://icmicheli-bolognesi.edu.it/,Facebook: https://www.facebook.com/p/Istituto-comprensivo-Micheli-Bolognesi-100087710724897
+LUAA836043,LUNATA,CAPANNORI,LUCCA,VIA GUIDO ROSSA SNC,SCUOLA INFANZIA,https://icpiaggia.edu.it/,
+FIAA87706X,LA CASETTA NEL BOSCO,FUCECCHIO,FIRENZE,VIA PESCIATINA 1,SCUOLA INFANZIA,https://iccomprensivofucecchio.edu.it/,
+PIAA83507N,"""IL GIARDINO DEI SEMPLICI""",SAN GIULIANO TERME,PISA,VIA SANT'ANTONIO 7,SCUOLA INFANZIA,https://comprensivogereschi.edu.it/,
+POAA81302R,B. MUNARI,PRATO,PRATO,VIA PONTALTO 2,SCUOLA INFANZIA,https://www.donmilaniprato.edu.it/,
+ARAA833059,"""IL NIDO VERDE""",MARCIANO DELLA CHIANA,AREZZO,PIAZZA SANDRO PERTINI 1/B,SCUOLA INFANZIA,https://iclucignano.edu.it/,
+PIAA81701T,INFANZIA VILLA CAMPANILE,CASTELFRANCO DI SOTTO,PISA,VIA ULIVI 148,SCUOLA INFANZIA,https://www.istitutocomprensivocastelfrancodisotto.it/,
+LUAA828033,"SCUOLA INFANZIA ""DELATRE""",SERAVEZZA,LUCCA,VIA DELATRE,SCUOLA INFANZIA,https://www.icseravezza.org/,
+PIAA83501B,FRAZ. S.ANDREA PESCAIOLA,SAN GIULIANO TERME,PISA,VIA ALDOVRANDI,SCUOLA INFANZIA,https://comprensivogereschi.edu.it/,
+MSAA81108T,ZERI COLORETTA,ZERI,MASSA-CARRARA,VIA STRADA PROVINCIALE 37,SCUOLA INFANZIA,https://www.icferraripontremoli.edu.it,ERRORE: timeout di connessione
+PTAA816033,NORMA COSSETTO,ABETONE CUTIGLIANO,PISTOIA,VIA BRENNERO 241/A,SCUOLA INFANZIA,https://www.iocsanmarcello.edu.it/,
+ARAA81601B,ITALO CALVINO,TERRANUOVA BRACCIOLINI,AREZZO,VIA ADIGE N. 3/5,SCUOLA INFANZIA,https://www.icterranuova.edu.it/,
+MSAA81704L,SAN LUCA,CARRARA,MASSA-CARRARA,VIA VILLAGGIO S.LUCA,SCUOLA INFANZIA,https://www.icfossolagentili.edu.it/,
+LUAA82502E,PIEVE FOSCIANA,PIEVE FOSCIANA,LUCCA,VIA S.GIOVANNI,SCUOLA INFANZIA,https://iccastiglionedigarfagnana.edu.it/,
+PTAA824054,"SC INFANZIA ""LEONARDO DA VINCI",UZZANO,PISTOIA,VIA ALDO MORO N. 16,SCUOLA INFANZIA,https://icmontalcinipescia.edu.it/,
+LUAA84106L,"INFANZIA ""P. PERNA""",VILLA BASILICA,LUCCA,VIA DI CASTELLO 13,SCUOLA INFANZIA,https://www.icsp.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.icsp.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFI"
+LUAA82706A,FILICAIA,CAMPORGIANO,LUCCA,VIA CAVALIERI VITTORIO VENETO,SCUOLA INFANZIA,https://iccastelnuovo.edu.it/,
+FIAA83401R,ELEONORA BENVENUTI TURZIANI,SCANDICCI,FIRENZE,VIA FANFANI 23,SCUOLA INFANZIA,https://www.icrossellacasini.edu.it/,
+LUAA813028,CASTELVECCHIO PASCOLI,BARGA,LUCCA,VIA PROVINCIALE,SCUOLA INFANZIA,https://icbarga.edu.it/,
+PTAA81902D,"""LA GIOSTRA""",BUGGIANO,PISTOIA,VIA PITTINI,SCUOLA INFANZIA,https://www.istitutosalutaticavalcanti.edu.it/,Facebook: https://www.facebook.com/salutati.cavalcanti.18294
+LUAA84502Q,MONTE SAN QUIRICO,LUCCA,LUCCA,VIA DELLA CHIESA,SCUOLA INFANZIA,https://iclucca4.edu.it/,
+LIAA82901A,LOC. PONTE DI FERRO,PIOMBINO,LIVORNO,LOC.TA'PONTE DI FERRO N. 1,SCUOLA INFANZIA,https://www.istitutocomprensivo2.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61552512317535&locale=it_IT
+FIAA861015,BARGINO,SAN CASCIANO IN VAL DI PESA,FIRENZE,VIA CASSIA PER SIENA 119,SCUOLA INFANZIA,https://www.icsancasciano.edu.it/,
+FIAA86904V,GIOVANNI XXIII,LASTRA A SIGNA,FIRENZE,VIA TOGLIATTI,SCUOLA INFANZIA,https://www.iclastraasigna.edu.it/,
+SIAA812029,COLLODI-CASTELLINA SCALO,MONTERIGGIONI,SIENA,VIA CASA GIUBILEO,SCUOLA INFANZIA,https://icmonteriggioni.edu.it/,
+ARAA825027,"""CARAMELLA"" AMBRA",BUCINE,AREZZO,VIA L. DA VINCI,SCUOLA INFANZIA,https://www.icbucine.it/,Facebook: https://www.facebook.com/profile.php?id=100075531296763 ; YouTube: http://www.youtube.com/@IC-Bucine ; Instagram: https://www.instagram.com/icbucine
+ARAA818024,ALBERO DEL RICCIO,FOIANO DELLA CHIANA,AREZZO,VIA CASTELLARE,SCUOLA INFANZIA,https://scuolafoiano.edu.it/,Facebook: https://www.facebook.com/omnicomprensivofoiano ; YouTube: https://www.youtube.com/channel/UCVZ08JlrLKuzW61qwd5a9Qw
+FIAA853016,"""CARDUCCI""",FIRENZE,FIRENZE,VIALE UGO BASSI 24,SCUOLA INFANZIA,https://www.istitutocomprensivocompagnicarducci.edu.it/,
+MSAA819048,MASSA POMERIO DUCALE,MASSA,MASSA-CARRARA,VIA BASSA TAMBURA 21,SCUOLA INFANZIA,https://www.alfieribertagnini.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61585391068363
+PIAA84202G,CAPPUCCINI,VOLTERRA,PISA,VIA A. GIACHI,SCUOLA INFANZIA,https://icsvolterra.edu.it/,
+PTAA816011,ROLANDO PAPINI,SAN MARCELLO PITEGLIO,PISTOIA,VIALE VILLA VITTORIA,SCUOLA INFANZIA,https://www.iocsanmarcello.edu.it/,
+FIAA859026,FANCIULLI,FIRENZE,FIRENZE,VIA POLICARPO PETROCCHI 17,SCUOLA INFANZIA,https://iccalamandrei.edu.it/,
+ARAA819031,"""A. BROGI""",CASTIGLION FIORENTINO,AREZZO,VIA GHIZZI39,SCUOLA INFANZIA,https://iccastiglioni.edu.it/,
+PTAA828028,PONTELUNGO,PISTOIA,PISTOIA,VIA POLI VALORIS,SCUOLA INFANZIA,https://www.icsfrankcarradori.edu.it/,
+FIAA82204N,G.RODARI,SIGNA,FIRENZE,VIA DE GASPERI3,SCUOLA INFANZIA,https://icsigna.edu.it/,
+PIAA83505G,FRAZ. S.MARTINO A ULMIANO,SAN GIULIANO TERME,PISA,VIA P. CURIE N. 15,SCUOLA INFANZIA,https://comprensivogereschi.edu.it/,
+POAA80703E,CANTAGALLO - MIGLIANA,CANTAGALLO,PRATO,FRAZ. MIGLIANA 13 -USELLA,SCUOLA INFANZIA,https://www.comprensivovaiano.it/,
+LIAA81501C,PIAN DI ROTA,LIVORNO,LIVORNO,VIA COLTELLINI SN,SCUOLA INFANZIA,https://icdonangelilivorno.edu.it/,Facebook: https://www.facebook.com/groups/279375610953788
+LIAA80701D,"""GIANBURRASCA""",SAN VINCENZO,LIVORNO,VIA F.LLI BANDIERA 14,SCUOLA INFANZIA,https://scuolesanvincenzo.edu.it/,
+FIAA854045,FORTINI,FIRENZE,FIRENZE,VIA FORTINI 16/B,SCUOLA INFANZIA,https://www.icpuccinifirenze.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icpuccinifirenze.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icpuccinifirenze.gov.it', port=443): Faile"
+LIAA80501T,ALDO MORO,PORTO AZZURRO,LIVORNO,LOC. BARACONE,SCUOLA INFANZIA,https://www.icportoazzurro.edu.it/,YouTube: https://www.youtube.com/channel/UCy2GuXsj_-ceTwqmrXDkZyQ
+FIAA812032,LUIGI CAPUANA,FIRENZE,FIRENZE,VIA CAMPANIA 20,SCUOLA INFANZIA,https://www.icgandhi.edu.it/,
+FIAA86502D,LORENZINI,CAMPI BISENZIO,FIRENZE,VIA BUOZZI 65A,SCUOLA INFANZIA,https://www.ritalevi.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ritalevi.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ritalevi.gov.it', port=443): Failed to resolve 'ww"
+LUAA814046,INFANZIA DIECIMO,BORGO A MOZZANO,LUCCA,VIA DELLA STAZIONE 3,SCUOLA INFANZIA,https://icborgo.edu.it/,
+ARAA83502T,"""BASTIONE""",AREZZO,AREZZO,VIA L. DA PALESTRINA,SCUOLA INFANZIA,https://www.iccesalpino.edu.it/,Facebook: https://www.facebook.com/iccesalpino ; YouTube: https://www.youtube.com/channel/UCJGp7bPfLqmnhPS0lAg6XUQ ; Instagram: https://www.instagram.com/icscesalpinoar
+FIAA85101E,B.DA ROVEZZANO,FIRENZE,FIRENZE,VIA DEL GUARLONE 54,SCUOLA INFANZIA,https://www.icdonmilani.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icdonmilani.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icdonmilani.edu.it', port=443): Failed to resol"
+LIAA82801E,GIOTTO CIARDI RIOTORTO,PIOMBINO,LIVORNO,VIA DELLA BOTTACCINA N. 25,SCUOLA INFANZIA,https://www.istitutocomprensivo1.edu.it/,
+PTAA82704E,VALENZATICO,QUARRATA,PISTOIA,VIA DELLE CORBELLICCE 60,SCUOLA INFANZIA,https://www.icnanniniquarrata.edu.it/,
+LIAA811026,''S.GIUSEPPE'',PORTOFERRAIO,LIVORNO,VIA SGHINGETTA 34,SCUOLA INFANZIA,https://www.comprensivoportoferraio.edu.it/,
+ARAA84201X,"""SERNINI CUCCIATTI""",CORTONA,AREZZO,VIA MONETI 6,SCUOLA INFANZIA,https://www.http//iccortona1.gov.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.http', port=443): Max retries exceeded with url: //iccortona1.gov.it/ (Caused by NameResolutionError(""HTTPSConnection(host='www.http', port=443): Failed to resolve 'www.h"
+ARAA83002P,G. SENNI,POPPI,AREZZO,VIA NAZIONALE 14/A,SCUOLA INFANZIA,https://www.poppiscuola.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61595134359412 ; Instagram: https://www.instagram.com/icpoppi
+LUAA84501P,SAN MARCO -VIA SALICCHI,LUCCA,LUCCA,VIA ISA BELLI BARSALI,SCUOLA INFANZIA,https://iclucca4.edu.it/,
+FIAA86106A,CAP.VIALE S.FRANCESCO D'ASSISI,SAN CASCIANO IN VAL DI PESA,FIRENZE,VIALE S.FRANCESCO D'ASSISI26,SCUOLA INFANZIA,https://www.icsancasciano.edu.it/,
+LIAA825013,BARRIERA MARGHERITA,LIVORNO,LIVORNO,VIA MONTEBELLO 90,SCUOLA INFANZIA,https://icbrinlivorno.edu.it/,
+LUAA84004P,CASE CHIMENTI,ALTOPASCIO,LUCCA,VIA ROMANA 85,SCUOLA INFANZIA,https://icaltopascio.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61573053682146 ; YouTube: https://www.youtube.com/playlist
+FIAA85106Q,FAUSTO DIONISI,FIRENZE,FIRENZE,VIA CAMBRAY-DIGNY 9,SCUOLA INFANZIA,https://www.icdonmilani.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icdonmilani.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icdonmilani.edu.it', port=443): Failed to resol"
+LIAA80802A,VIA UMBERTO I,CASTAGNETO CARDUCCI,LIVORNO,VIA UMBERTO I,SCUOLA INFANZIA,https://www.icborsi.edu.it/,
+PTAA80902V,BADIA,PISTOIA,PISTOIA,VIA DI BADIA,SCUOLA INFANZIA,https://www.istitutomartinlutherking.it/,
+SIAA81702C,ACQUACALDA,SIENA,SIENA,VIA VIOLANTE DI BAVIERA 5,SCUOLA INFANZIA,https://ictozzi.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivofederig1591/videos
+MSAA813016,MONTIGNOSO CAPANNE,MONTIGNOSO,MASSA-CARRARA,VIA CARLO SFORZA,SCUOLA INFANZIA,https://www.icmontignoso.it/,
+FIAA86301R,INFANZIA RIGNANO,RIGNANO SULL'ARNO,FIRENZE,PIAZZA ALDO MORO,SCUOLA INFANZIA,https://www.scuolerignanoincisa.edu.it/,
+MSAA82302T,SCUOLA OSPEDALIERA - INFANZIA,MASSA,MASSA-CARRARA,VIA AURELIA SUD,SCUOLA INFANZIA,https://www.icstaffettimassa2.edu.it/,
+ARAA82904L,CHIUSI DELLA VERNA,CHIUSI DELLA VERNA,AREZZO,VIALE MICHELANGELO,SCUOLA INFANZIA,https://icscastelfocognano.edu.it/,
+ARAA83602N,"SCUOLA INFANZIA ""PRIMAVERA""",AREZZO,AREZZO,LOC.INDICATORE ZONA F 60,SCUOLA INFANZIA,https://icpierodellafrancescaarezzo.edu.it/,
+FIAA867047,STABBIA,CERRETO GUIDI,FIRENZE,VIA DELLE LAZZERETTE 6,SCUOLA INFANZIA,https://www.iccerretoguidi.edu.it/,
+PTAA81701R,MONTALE CAPOLUOGO,MONTALE,PISTOIA,VIA VIGNOLINI22,SCUOLA INFANZIA,https://www.istitutocomprensivomontale.edu.it/,
+LIAA80503X,LOC.TA' CAVO,RIO,LIVORNO,CIRCONV.NE FALERIA,SCUOLA INFANZIA,https://www.icportoazzurro.edu.it/,YouTube: https://www.youtube.com/channel/UCy2GuXsj_-ceTwqmrXDkZyQ
+SIAA818039,VIA ARUNTE-CHIUSI,CHIUSI,SIENA,VIA ARUNTE 39,SCUOLA INFANZIA,https://www.icgrazianodachiusi.it/,
+LUAA850049,F.LLI GRIMM,PIETRASANTA,LUCCA,VIA MONTEVERDI,SCUOLA INFANZIA,https://pietrasanta2.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivopietrasanta2
+PIAA815038,FRAZ. CASCINE,BUTI,PISA,VIA EROI DELLO SPAZIO 23,SCUOLA INFANZIA,https://www.icbientinabuti.edu.it/,
+FIAA86303V,"""INFANZIA DON MILANI""",RIGNANO SULL'ARNO,FIRENZE,VIA ROMA 62 - TROGHI,SCUOLA INFANZIA,https://www.scuolerignanoincisa.edu.it/,
+LUAA84003N,MARGINONE,ALTOPASCIO,LUCCA,VIA GEN.LA MARMORA,SCUOLA INFANZIA,https://icaltopascio.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61573053682146 ; YouTube: https://www.youtube.com/playlist
+LUAA83802L,"LAMMARI ""GIANNI RODARI""",CAPANNORI,LUCCA,VIA MONTALE,SCUOLA INFANZIA,https://icmicheloni.edu.it/,
+POAA82102Q,C.A DALLA CHIESA,PRATO,PRATO,VIA VIOTTOLO DI MEZZANA LOTTO A SNC,SCUOLA INFANZIA,https://www.pacettiprato.edu.it/,Instagram: https://www.instagram.com/istitutocomprensivo_ivapacetti
+FIAA875035,FRAZ. PANICAGLIA,BORGO SAN LORENZO,FIRENZE,VIA DEL CANTONE 3,SCUOLA INFANZIA,https://www.icborgosanlorenzo.edu.it/,
+POAA80702D,SOFIGNANO,VAIANO,PRATO,VIA DI SOFIGNANO 101,SCUOLA INFANZIA,https://www.comprensivovaiano.it/,
+FIAA816017,CAPOLUOGO,FIRENZUOLA,FIRENZE,VIALE SANDRO PERTINI 22,SCUOLA INFANZIA,https://www.comprensivofirenzuola.it/,
+LIAA82802G,"""G.RODARI""",PIOMBINO,LIVORNO,VIALE PERTINI N. 14,SCUOLA INFANZIA,https://www.istitutocomprensivo1.edu.it/,
+LUAA82603B,SILLANO,SILLANO GIUNCUGNANO,LUCCA,Non Disponibile,SCUOLA INFANZIA,https://comprensivopiazza.edu.it/,Facebook: https://www.facebook.com/scuolamediapiazza
+FIAA867036,SAN ZIO,CERRETO GUIDI,FIRENZE,VIA PROV.LE DI SAN ZIO 2,SCUOLA INFANZIA,https://www.iccerretoguidi.edu.it/,
+FIAA811014,"""GIANNI RODARI""",MONTELUPO FIORENTINO,FIRENZE,VIA B.CELLINI N. 5,SCUOLA INFANZIA,https://www.istitutocomprensivomontelupo.edu.it/,
+PTAA816077,CAMPO TIZZORO,SAN MARCELLO PITEGLIO,PISTOIA,VIA L. ORLANDO,SCUOLA INFANZIA,https://www.iocsanmarcello.edu.it/,
+FIAA83403V,MARCIOLA,SCANDICCI,FIRENZE,VIA DELL'ORATORIO40,SCUOLA INFANZIA,https://www.icrossellacasini.edu.it/,
+PIAA81905N,MACHIAVELLI,PONSACCO,PISA,VIA MACHIAVELLI 2,SCUOLA INFANZIA,https://icniccolini.edu.it/,
+MSAA81810Q,"INFANZIA ""CASTAGNOLA DI SOPRA""",MASSA,MASSA-CARRARA,VIA PETRONIANO,SCUOLA INFANZIA,https://www.malaspina.edu.it/,
+FIAA846046,"""DON LORENZO MILANI""",BAGNO A RIPOLI,FIRENZE,VIA TEGOLAIA N.98,SCUOLA INFANZIA,https://www.iccaponnetto.edu.it/,Facebook: https://www.facebook.com/people/Ics-A-Caponnetto-Palermo/100064139709702 ; YouTube: https://www.youtube.com/@antoninocaponnetto1785
+FIAA87001X,BRUNO MUNARI,PONTASSIEVE,FIRENZE,PIAZZA MALTONI,SCUOLA INFANZIA,https://www.icpontassieve.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100078234623358 ; Instagram: https://www.instagram.com/icpontassievefi
+PTAA814019,CIGNANO,PISTOIA,PISTOIA,VIA DI LUPICCIANO,SCUOLA INFANZIA,https://www.istitutoleonardodavincipt.edu.it/leonardo-in-piazza-tante-storie-per-il-domani/,
+GRAA81102N,MONTENERO D'ORCIA,CASTEL DEL PIANO,GROSSETO,VIA DELL'AIA 9,SCUOLA INFANZIA,https://icvanninilazzaretti.edu.it/,
+PIAA83506L,PETER PAN ARENA METATO,SAN GIULIANO TERME,PISA,VIA SAN GIOVANNI N.14,SCUOLA INFANZIA,https://comprensivogereschi.edu.it/,
+PTAA822029,ELEONORA CININI,MONTECATINI-TERME,PISTOIA,VIA SANO,SCUOLA INFANZIA,https://statalemontecatiniterme.edu.it/,
+MSAA81502V,CARRARA VIA LUNENSE,CARRARA,MASSA-CARRARA,VIA LUNENSE,SCUOLA INFANZIA,https://comprensivotaliercio.edu.it/,Facebook: https://www.facebook.com/ComprensivoTaliercio
+POAA80602N,VITTORIA CONTINI BONACOSSI,CARMIGNANO,PRATO,VIA VITTORIA 2 - SEANO,SCUOLA INFANZIA,https://ilpontormocarmignano.edu.it/,Facebook: https://www.facebook.com/people/Istituto-Comprensivo-Il-Pontormo-di-Carmignano/61550469630884 ; Instagram: https://www.instagram.com/i.c.ilpontormocarmignano
+LUAA84103D,SCUOLA DELL'INFANZIA DI VIA GIANNINI,PORCARI,LUCCA,VIA GIANNINI,SCUOLA INFANZIA,https://www.icsp.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.icsp.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFI"
+ARAA820013,"""ARCOBALENO""",LATERINA PERGINE VALDARNO,AREZZO,VIA MOLINO-LATERINA,SCUOLA INFANZIA,https://www.icmochi.it/,
+PTAA816066,GIORGIO BRACCESI,ABETONE CUTIGLIANO,PISTOIA,VIA SOLFORINO 3,SCUOLA INFANZIA,https://www.iocsanmarcello.edu.it/,
+PIAA816023,ELEONORA LENZI,CALCINAIA,PISA,VIA DEI MARTIRI 11,SCUOLA INFANZIA,https://www.comprensivocalcinaia.edu.it/,
+PIAA82703E,VIA TRENTO,SAN MINIATO,PISA,VIA TRENTO,SCUOLA INFANZIA,https://www.istitutosacchetti.edu.it/,YouTube: https://www.youtube.com/channel/UCDg0bKKCe686GR2fgKDJ2Sg ; Instagram: https://www.instagram.com/istitutosacchettisanminiato
+ARAA826012,"""PRINCIPESSA MAFALDA""",LORO CIUFFENNA,AREZZO,VIA PERUGIA,SCUOLA INFANZIA,https://comprensivolorociuffenna.edu.it/,Facebook: https://www.facebook.com/icventurinoventuri
+SIAA81107P,SCUOLA INFANZIA DI MONTISI,MONTALCINO,SIENA,VIA UMBERTO I 1,SCUOLA INFANZIA,https://icinsiememontalcino.edu.it/,
+PIAA816012,ISOLA DEI COLORI,CALCINAIA,PISA,VIA MORANDI,SCUOLA INFANZIA,https://www.comprensivocalcinaia.edu.it/,
+FIAA875024,ARCOBALENO,BORGO SAN LORENZO,FIRENZE,VIA CADUTI MONTELUNGO 9,SCUOLA INFANZIA,https://www.icborgosanlorenzo.edu.it/,
+LUAA834018,"""CARLO LORENZINI""",PIETRASANTA,LUCCA,VIA PROVINCIALE,SCUOLA INFANZIA,https://pietrasanta1.edu.it/,Facebook: https://www.facebook.com/ScuolePietrasanta
+MSAA80902G,"""COLLODI"" AVENZA CENTRO CARRARA",CARRARA,MASSA-CARRARA,VIA XXIV MAGGIO,SCUOLA INFANZIA,https://www.icavenzamenconi.edu.it/,
+PTAA82401X,SCUOLA INFANZIA DI SANT'ILARIO,PESCIA,PISTOIA,VIA VAL DI FORFORA 59,SCUOLA INFANZIA,https://icmontalcinipescia.edu.it/,
+PIAA837013,FRAZ. IL ROMITO,PONTEDERA,PISA,VIA CADORNA 25,SCUOLA INFANZIA,https://www.icgandhipontedera.edu.it/,
+SIAA82401E,BUCCIANO-ISOLA D'ARBIA,SIENA,SIENA,ST.DA CASSIA SUD N. 364,SCUOLA INFANZIA,https://comprensivojacopodellaquercia.edu.it/,
+PTAA816022,MARESCA,SAN MARCELLO PITEGLIO,PISTOIA,VIA DELLA VITTORIA 121/A,SCUOLA INFANZIA,https://www.iocsanmarcello.edu.it/,
+LUAA828055,LE MULINA,STAZZEMA,LUCCA,VIA PROVINCIALE,SCUOLA INFANZIA,https://www.icseravezza.org/,
+PIAA84102Q,IL GIROTONDO,CASCINA,PISA,VIA U. SABA N. 1,SCUOLA INFANZIA,https://www.icfalconecascina.edu.it/,
+ARAA820024,GIROTONDO,LATERINA PERGINE VALDARNO,AREZZO,VIA SACCO E VANZETTI,SCUOLA INFANZIA,https://www.icmochi.it/,
+LIAA82702Q,"""CREMONI""",LIVORNO,LIVORNO,VIA C.LORENZINI 58,SCUOLA INFANZIA,https://www.deamicislivorno.edu.it/,
+MSAA813038,MONTIGNOSO CERVAIOLO,MONTIGNOSO,MASSA-CARRARA,VIA MARINA,SCUOLA INFANZIA,https://www.icmontignoso.it/,
+PTAA82806C,BRUNO CIARI,PISTOIA,PISTOIA,VIA DEI CIPRESSI 1,SCUOLA INFANZIA,https://www.icsfrankcarradori.edu.it/,
+MSAA81701D,CARRARA FOSSOLA,CARRARA,MASSA-CARRARA,PIAZZA SAN.GIOVANNI 1,SCUOLA INFANZIA,https://www.icfossolagentili.edu.it/,
+PIAA836039,CAMPO,SAN GIULIANO TERME,PISA,VIA TONIOLO N. 186,SCUOLA INFANZIA,https://gbniccolini.edu.it/,Facebook: https://www.facebook.com/pages/Scuola-Media-GB-Niccolini/305311202916916 ; Instagram: https://www.instagram.com/explore/locations/1015016344/scuola-media-gb-niccolini
+FIAA868032,STACCIA BURATTA,VINCI,FIRENZE,VIA XXV APRILE,SCUOLA INFANZIA,https://www.icvinci.edu.it/,
+PIAA81203R,MONTEMAGNO,CALCI,PISA,VIA DEL CHIASSO 11,SCUOLA INFANZIA,https://icvicopisanoalpi.edu.it/,
+PIAA829069,ORCIANO PISANO,ORCIANO PISANO,PISA,VIA ROMA 33,SCUOLA INFANZIA,https://www.icmariti.edu.it/,Facebook: https://www.facebook.com/icmaritifauglia
+GRAA82901T,VIA MAZZINI,GROSSETO,GROSSETO,VIA MAZZINI 63,SCUOLA INFANZIA,https://comprensivo2gr.edu.it/,
+GRAA828012,IL FONTINO,FOLLONICA,GROSSETO,VIA MONTE GRAPPA,SCUOLA INFANZIA,https://iclorena.edu.it/,Facebook: https://www.facebook.com/p/Istituto-Comprensivo-Leopoldo-II-di-Lorena-Follonica-100054265790357
+PIAA81301E,LEGOLI - LA CASA SULL'ALBERO,PECCIOLI,PISA,VIA DI MEZZO 1,SCUOLA INFANZIA,https://www.icpeccioli.it/,
+FIAA81502C,"""BEATO ANGELICO""-PIAZZANO",VICCHIO,FIRENZE,FRAZIONE DI PIAZZANO 34,SCUOLA INFANZIA,https://www.icvicchio.edu.it/,
+PTAA82003P,MARIA MALUCCHI,MONSUMMANO TERME,PISTOIA,VIA FRANCESCA SUD,SCUOLA INFANZIA,https://www.icscaponnettoiozzelli.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61595218254208 ; Instagram: https://www.instagram.com/icscaponnettoiozzelli
+LIAA811037,LOC. S. GIOVANNI,PORTOFERRAIO,LIVORNO,VIA LEONE DAMIANI 9,SCUOLA INFANZIA,https://www.comprensivoportoferraio.edu.it/,
+ARAA81503N,SCUOLA INFANZIA SANTA BARBARA,CAVRIGLIA,AREZZO,VIA DELLA VIGNA 1,SCUOLA INFANZIA,https://alighiericastelnuovo.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61553570002503 ; YouTube: https://www.youtube.com/channel/UCQdWgtzxm158jFkfWphGkVg/videos ; Instagram: http://www.instagram.com/icdantealighieri
+PTAA830017,"""BICCIMURRI""",LARCIANO,PISTOIA,VIA MATTEOTTI 1241 BICCIMURRI,SCUOLA INFANZIA,https://www.icmarconifrosini.edu.it/,
+SIAA827023,INFANZIA VIA MAREMMANA VECCHIA,COLLE DI VAL D'ELSA,SIENA,VIA MAREMMNA VECCHIA,SCUOLA INFANZIA,https://www.primocolle.edu.it/,
+ARAA817028,DON MILANI,CASTELFRANCO PIANDISCO',AREZZO,VIA ROMA 193,SCUOLA INFANZIA,https://scuoledonmilani.edu.it/,
+MSAA81107R,PONTREMOLI VIA ROMA,PONTREMOLI,MASSA-CARRARA,VIA ROMA,SCUOLA INFANZIA,https://www.icferraripontremoli.edu.it,ERRORE: timeout di connessione
+FIAA81401G,"""CARLO COLLODI""",DICOMANO,FIRENZE,VIALE DON BOSCO 21,SCUOLA INFANZIA,https://www.icsdesideriodasettignano.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivodesideriodasettignano ; Instagram: https://www.instagram.com/ics_desideriodasettignano
+PIAA82105N,SCUOLA INFANZIA CALANDRINI,PISA,PISA,VIA DEL CARMINE 10,SCUOLA INFANZIA,https://icfucinipisa.edu.it/,
+PTAA807027,"""FALCONE - BORSELLINO""",PIEVE A NIEVOLE,PISTOIA,VIA CARDUCCI N 26,SCUOLA INFANZIA,https://www.comprensivopieveanievole.edu.it/,
+FIAA867025,BASSA,CERRETO GUIDI,FIRENZE,VIA ROSSINI 11,SCUOLA INFANZIA,https://www.iccerretoguidi.edu.it/,
+MSAA82405R,INFANZIA MONTEDIVALLI,PODENZANA,MASSA-CARRARA,LOCALITA' CASASOMMO FRAZIONE MONTEDIVALLI,SCUOLA INFANZIA,https://www.gandhilunigiana.edu.it/,
+MSAA81004T,INFANZIA COMANO,COMANO,MASSA-CARRARA,VIA ROMA 25,SCUOLA INFANZIA,https://www.iccocchilicciananardi.it/,
+POAA820075,SCUOLA INFANZIA DI PACCIANA,PRATO,PRATO,VIA DI CANTAGALLO 39,SCUOLA INFANZIA,https://www.icnordprato.edu.it/,
+FIAA86905X,I CACI,LASTRA A SIGNA,FIRENZE,VIA BELLOSGUARDO 4,SCUOLA INFANZIA,https://www.iclastraasigna.edu.it/,
+PIAA824055,QUATTRO NOVEMBRE,MONTEVERDI MARITTIMO,PISA,VIA SAN MARTINO,SCUOLA INFANZIA,https://ictabarrini.edu.it/,YouTube: https://www.youtube.com/@istitutotabarrini9114/videos
+PIAA829025,FRAZ. VALTRIANO,FAUGLIA,PISA,VIA VALTRIANO 36,SCUOLA INFANZIA,https://www.icmariti.edu.it/,Facebook: https://www.facebook.com/icmaritifauglia
+FIAA869072,SANTA CATERINA,LASTRA A SIGNA,FIRENZE,PIAZZA GARIBALDI 17,SCUOLA INFANZIA,https://www.iclastraasigna.edu.it/,
+GRAA81803D,GAVORRANO CAPOLUOGO,GAVORRANO,GROSSETO,VIA P. NENNI,SCUOLA INFANZIA,https://icgavorranoscarlino.edu.it/,Facebook: https://www.facebook.com/icgavorranoscarlino
+LIAA82202L,CAVE BONDI,LIVORNO,LIVORNO,P.ZZA JACOPO SGARALLINO 5,SCUOLA INFANZIA,https://www.scuolecarduccilivorno.edu.it/,
+PTAA82701B,BARBA,QUARRATA,PISTOIA,VIA STATALE,SCUOLA INFANZIA,https://www.icnanniniquarrata.edu.it/,
+ARAA82702V,"""G. LA PIRA""",SAN GIOVANNI VALDARNO,AREZZO,VIA MILANO 100,SCUOLA INFANZIA,https://icmasaccio.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoMasaccio
+POAA81303T,SCUOLA INFANZIA TOBBIANA,PRATO,PRATO,VIA TRAVERSA PISTOIESE 2,SCUOLA INFANZIA,https://www.donmilaniprato.edu.it/,
+FIAA83503P,RITA LEVI MONTALCINI,SCANDICCI,FIRENZE,VIA BARONTINI,SCUOLA INFANZIA,https://icvascopratolini.edu.it/,
+LUAA827048,MIGLIANO/FOSCIANDORA,FOSCIANDORA,LUCCA,Non Disponibile,SCUOLA INFANZIA,https://iccastelnuovo.edu.it/,
+ARAA81502L,INFANZIA-CASTELNUOVO,CAVRIGLIA,AREZZO,VIA DELLA RESISTENZA,SCUOLA INFANZIA,https://alighiericastelnuovo.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61553570002503 ; YouTube: https://www.youtube.com/channel/UCQdWgtzxm158jFkfWphGkVg/videos ; Instagram: http://www.instagram.com/icdantealighieri
+FIAA83001D,RODARI-CONTEA,RUFINA,FIRENZE,LOCALITA' CONTEA 16,SCUOLA INFANZIA,https://www.istitutocomprensivorufina.edu.it/,
+ARAA825038,"""LE QUERCI"" MONTALTO",LATERINA PERGINE VALDARNO,AREZZO,VIA CAVOUR,SCUOLA INFANZIA,https://www.icbucine.it/,Facebook: https://www.facebook.com/profile.php?id=100075531296763 ; YouTube: http://www.youtube.com/@IC-Bucine ; Instagram: https://www.instagram.com/icbucine
+PTAA80604D,"""MATTEO VITELLI"" - MARLIANA",MARLIANA,PISTOIA,P.ZZA DEL POPOLO 1,SCUOLA INFANZIA,https://www.istitutopasquini.edu.it/,
+PIAA81902E,VAL DI CAVA,PONSACCO,PISA,VIA 2 GIUGNO 28,SCUOLA INFANZIA,https://icniccolini.edu.it/,
+MSAA80802Q,INFANZIA PARADISO,CARRARA,MASSA-CARRARA,VIA BASSAGRANDE,SCUOLA INFANZIA,https://www.icbuonarrotims.it/,
+PTAA807016,"""VIVALDI""",PIEVE A NIEVOLE,PISTOIA,VIA VERGAIOLO N 2,SCUOLA INFANZIA,https://www.comprensivopieveanievole.edu.it/,
+SIAA80905L,GIULIA PIANIGIANI,RADDA IN CHIANTI,SIENA,VIALE XI FEBBRAIO,SCUOLA INFANZIA,https://www.icgpapini.it/,
+POAA804011,'COLLODI',PRATO,PRATO,VIA DEL PURGATORIO 26/28,SCUOLA INFANZIA,https://www.malaparteprato.edu.it/,Instagram: https://www.instagram.com/ic_curziomalaparte
+FIAA824027,BUONDELMONTE DE' BUONDELMONTI,IMPRUNETA,FIRENZE,VIA BUOZZI,SCUOLA INFANZIA,https://www.icimprunetaprimolevi.edu.it/,
+FIAA817013,"SCUOLA INFANZIA ""DON L. MILANI""",MONTESPERTOLI,FIRENZE,VIA MANZANO 1,SCUOLA INFANZIA,https://www.scuolemontespertoli.edu.it/,
+FIAA81902Q,BARBERINO,BARBERINO TAVARNELLE,FIRENZE,LOC. BUSTECCA,SCUOLA INFANZIA,https://www.icbarberinotavarnelle.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063918979310 ; YouTube: https://www.youtube.com/channel/UCa2HLrAC-ogMEoEOBBW1XLw ; Instagram: https://www.instagram.com/donmilani_barberinotavarnelle
+ARAA842021,"""C. COLLODI""",CORTONA,AREZZO,SAN PIETRO A CEGLIOLO,SCUOLA INFANZIA,https://www.http//iccortona1.gov.it/,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.http', port=443): Max retries exceeded with url: //iccortona1.gov.it/ (Caused by NameResolutionError(""HTTPSConnection(host='www.http', port=443): Failed to resolve 'www.h"
+FIAA82301A,CANCELLI,REGGELLO,FIRENZE,VIA ANDREA DEL SARTO 22,SCUOLA INFANZIA,https://www.scuolereggello.edu.it/,YouTube: https://www.youtube.com/@istitutoreggello3084
+ARAA81403T,'L'ARCOBALENO' SESTINO,SESTINO,AREZZO,VIA DEI TIGLI 7,SCUOLA INFANZIA,https://icvoluseno.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063449904546
+FIAA82002X,COMPIOBBI,FIESOLE,FIRENZE,VIA SAMBRE 2,SCUOLA INFANZIA,https://www.comprensivofiesole.edu.it/,
+PTAA82205C,"""CARLO LORENZINI""",MONTECATINI-TERME,PISTOIA,VIA TEVERE 4,SCUOLA INFANZIA,https://statalemontecatiniterme.edu.it/,
+ARAA841014,"""BRUNO CIARI""",CORTONA,AREZZO,MONSIGLIOLO,SCUOLA INFANZIA,https://www.icginobartalicortona.edu.it/,
+FIAA846024,"""CATIA FRANCI""",BAGNO A RIPOLI,FIRENZE,VIA DI TIZZANO N. 203,SCUOLA INFANZIA,https://www.iccaponnetto.edu.it/,Facebook: https://www.facebook.com/people/Ics-A-Caponnetto-Palermo/100064139709702 ; YouTube: https://www.youtube.com/@antoninocaponnetto1785
+ARAA838029,L'ERICA,AREZZO,AREZZO,LOC. PALAZZO DEL PERO,SCUOLA INFANZIA,https://www.istitutocomprensivomargaritone.arezzo.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivomargaritone.arezzo.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivomargar"
+FIAA82302B,CASCIA,REGGELLO,FIRENZE,VIA E. DE NICOLA 92,SCUOLA INFANZIA,https://www.scuolereggello.edu.it/,YouTube: https://www.youtube.com/@istitutoreggello3084
+FIAA808029,PALAZZUOLO INFANZIA,PALAZZUOLO SUL SENIO,FIRENZE,VIA QUADALTO 32,SCUOLA INFANZIA,https://www.istitutodinocampana.edu.it/,Instagram: https://www.instagram.com/i.c.dinocampanamarradi
+PIAA81202Q,CUCIGLIANA,VICOPISANO,PISA,Non Disponibile,SCUOLA INFANZIA,https://icvicopisanoalpi.edu.it/,
+LIAA82904D,INFANZIA PERTICALE,PIOMBINO,LIVORNO,Non Disponibile,SCUOLA INFANZIA,https://www.istitutocomprensivo2.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61552512317535&locale=it_IT
+POAA816017,PUDDU,PRATO,PRATO,VIA MONTALESE 239 B,SCUOLA INFANZIA,https://www.pudduprato.edu.it/,Facebook: https://www.facebook.com/icpuddu ; Instagram: https://www.instagram.com/icspuddu
+FIAA86003B,LEONCAVALLO,FIRENZE,FIRENZE,VIA LEONCAVALLO 12,SCUOLA INFANZIA,https://www.comprensivobeatoangelico.edu.it/,
+FIAA876097,RODARI,EMPOLI,FIRENZE,VIA MEUCCI105,SCUOLA INFANZIA,https://istitutocomprensivoempoliovest.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100086636587997
+PIAA83006D,SC INFANZIA PERIGNANO,CASCIANA TERME LARI,PISA,VIA MATTEOTTI 4,SCUOLA INFANZIA,https://comprensivocascianalari.edu.it/,
+FIAA869061,MALMANTILE,LASTRA A SIGNA,FIRENZE,VIA LIPPI,SCUOLA INFANZIA,https://www.iclastraasigna.edu.it/,
+POAA81902Q,CASTELNUOVO,PRATO,PRATO,VIA DI CASTELNUOVO 40,SCUOLA INFANZIA,https://www.primoleviprato.edu.it/,Facebook: https://www.facebook.com/groups/4495633480517099
+POAA81502C,SCUOLA INFANZIA CORRIDONI,PRATO,PRATO,VIA CORRIDONI 11-13-15-17,SCUOLA INFANZIA,https://www.lippiprato.edu.it,ERRORE: timeout di connessione
+PIAA82502T,MONTECALVOLI,SANTA MARIA A MONTE,PISA,VIA PRIMO MAGGIO156,SCUOLA INFANZIA,https://www.comprensivocarduccismm.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.comprensivocarduccismm.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.comprensivocarduccismm.gov.it', port"
+FIAA861037,CHIESANUOVA,SAN CASCIANO IN VAL DI PESA,FIRENZE,VIA FALTIGNANO,SCUOLA INFANZIA,https://www.icsancasciano.edu.it/,
+ARAA825049,"""TITO CINI"" BADIA AGNANO",BUCINE,AREZZO,PIAZZA TITO CINI,SCUOLA INFANZIA,https://www.icbucine.it/,Facebook: https://www.facebook.com/profile.php?id=100075531296763 ; YouTube: http://www.youtube.com/@IC-Bucine ; Instagram: https://www.instagram.com/icbucine
+PIAA81403C,FONDAZIONE STELLA MARIS,PISA,PISA,VIALE DEL TIRRENO 347/B,SCUOLA INFANZIA,https://icpisano.edu.it/,
+LUAA814079,INFANZIA SCESTA,BAGNI DI LUCCA,LUCCA,VIA LASTRACACCIO 64,SCUOLA INFANZIA,https://icborgo.edu.it/,
+PTAA82702C,MARGHERITA HACK,QUARRATA,PISTOIA,VIA STATALE 517,SCUOLA INFANZIA,https://www.icnanniniquarrata.edu.it/,
+ARAA83603P,"SCUOLA INFANZIA ""CIELO APERTO""",AREZZO,AREZZO,LOC. SAN GIULIANO 107,SCUOLA INFANZIA,https://icpierodellafrancescaarezzo.edu.it/,
+GRAA82606G,VIA LAGO MAGGIORE,GROSSETO,GROSSETO,VIA LAGO MAGGIORE N.1,SCUOLA INFANZIA,https://icgrosseto6.edu.it/,
+LIAA81402N,PIPPI CALZELUNGHE,LIVORNO,LIVORNO,VIA STENONE N. 8/10,SCUOLA INFANZIA,https://icmicheli-bolognesi.edu.it/,Facebook: https://www.facebook.com/p/Istituto-comprensivo-Micheli-Bolognesi-100087710724897
+ARAA834011,"""STACCIA BURATTA""",MONTEVARCHI,AREZZO,VIALE MATTEOTTI,SCUOLA INFANZIA,https://www.magiotti-mv.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100091411291598
+SIAA82803X,RADICONDOLI,RADICONDOLI,SIENA,PIAZZA MATTEOTTI,SCUOLA INFANZIA,https://www.comprensivoduecolle.edu.it/,
+FIAA84804T,LAVAGNINI,FIRENZE,FIRENZE,VIALE S. LAVAGNINI 35,SCUOLA INFANZIA,https://www.icpieraccini.edu.it/,Facebook: https://www.facebook.com/fiic84800t
+SIAA827012,INFANZIA GRACCIANO,COLLE DI VAL D'ELSA,SIENA,VIA BUONRIPOSO,SCUOLA INFANZIA,https://www.primocolle.edu.it/,
+MSAA82304X,MASSA TURANO,MASSA,MASSA-CARRARA,VIA MONTEPEPE 1,SCUOLA INFANZIA,https://www.icstaffettimassa2.edu.it/,
+MSAA816081,INFANZIA FOSDINOVO CANIPAROLA,FOSDINOVO,MASSA-CARRARA,VIA MALASPINA SNC,SCUOLA INFANZIA,https://www.ic.moratti,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ic.moratti', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ic.moratti', port=443): Failed to resolve 'www.ic.morat"
+PIAA823015,LE BADIE,CASTELLINA MARITTIMA,PISA,VIA ROMA,SCUOLA INFANZIA,https://istitutogriselli.edu.it/,
+ARAA819053,"""ARCOBALENO""",CASTIGLION FIORENTINO,AREZZO,LOC. LA NAVE 68/A,SCUOLA INFANZIA,https://iccastiglioni.edu.it/,
+PTAA823014,SCUOLA MATERNA PESCIA CAPOLUOGO,PESCIA,PISTOIA,VIALE UNITA'D'ITALIA,SCUOLA INFANZIA,https://icandreottipescia.edu.it/,Facebook: https://www.facebook.com/ICAndreotti ; YouTube: https://www.youtube.com/c/ICAndreottiWebSocial ; Instagram: https://www.instagram.com/andreotti_pescia
+LIAA825024,"""GOBETTI""",LIVORNO,LIVORNO,VIA DEGLI ASILI,SCUOLA INFANZIA,https://icbrinlivorno.edu.it/,
+FIAA85201A,S.M.COVERCIANO,FIRENZE,FIRENZE,VIA FERDINANDO MARTINI 36,SCUOLA INFANZIA,https://www.comprensivocoverciano.it,ERRORE: timeout di connessione
+SIAA81103E,SCUOLA INFANZIA DI MONTALCINO,MONTALCINO,SIENA,VIA LAPINI 2,SCUOLA INFANZIA,https://icinsiememontalcino.edu.it/,
+FIAA824038,LUCA DELLA ROBBIA-IMPRUNETA,IMPRUNETA,FIRENZE,VIA ROMA 36,SCUOLA INFANZIA,https://www.icimprunetaprimolevi.edu.it/,
+LUAA84504T,S.MARCO - VIA S.MARCO,LUCCA,LUCCA,VIA S.MARCO,SCUOLA INFANZIA,https://iclucca4.edu.it/,
+GRAA82605E,VIA LAGO DI VARANO,GROSSETO,GROSSETO,VIA LAGO DI VARANO,SCUOLA INFANZIA,https://icgrosseto6.edu.it/,
+PTAA82001L,C. LORENZINI,MONSUMMANO TERME,PISTOIA,VIA PASCOLI 43,SCUOLA INFANZIA,https://www.icscaponnettoiozzelli.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61595218254208 ; Instagram: https://www.instagram.com/icscaponnettoiozzelli
+ARAA83103G,SCUOLA MATERNA SAN LEO,ANGHIARI,AREZZO,VIA LEONARDO DA VINCI88,SCUOLA INFANZIA,https://icanghiari.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61584649017335
+SIAA812018,V. IV NOVEMBRE-CASTELLINA IN CH,CASTELLINA IN CHIANTI,SIENA,VIA IV NOVEMBRE,SCUOLA INFANZIA,https://icmonteriggioni.edu.it/,
+SIAA818028,CHIUSI SCALO,CHIUSI,SIENA,Non Disponibile,SCUOLA INFANZIA,https://www.icgrazianodachiusi.it/,
+SIAA80703V,"""LA GIRANDOLA""",SOVICILLE,SIENA,VIA DELLE SCUOLE,SCUOLA INFANZIA,https://icambrogiolorenzetti.edu.it/,Facebook: https://www.facebook.com/istitutolorenzetti ; YouTube: https://www.youtube.com/channel/UCCLY4rTXSuuHlD5D-5nUWlA/featured ; Instagram: https://www.instagram.com/istitutoambrogiolorenzetti
+ARAA817039,SCUOLA PER L'INFANZIA,CASTELFRANCO PIANDISCO',AREZZO,PIAZZA DE L'HORME-FAELLA,SCUOLA INFANZIA,https://scuoledonmilani.edu.it/,
+LIAA82701P,OSMANA BENETTI,LIVORNO,LIVORNO,VIA BONOMO 12/B,SCUOLA INFANZIA,https://www.deamicislivorno.edu.it/,
+PTAA81101T,CAMPIGLIO,PISTOIA,PISTOIA,VIA VECCHIA DI CAMPIGLIO,SCUOLA INFANZIA,https://www.istitutocinodapistoiaggalilei.edu.it/,YouTube: https://www.youtube.com/@istitutocinodapistoia317
+LUAA81101G,SCUOLA MATERNA PATRIZIA MORELLI,CAMAIORE,LUCCA,VIA NUOVA,SCUOLA INFANZIA,https://camaiore3.edu.it/,
+PIAA83802X,LOC. SANTA LUCIA,PONTEDERA,PISA,VIA PODERE DEGLI OLMI N. 4/A,SCUOLA INFANZIA,https://www.iccurtatonemontanara.edu.it/,
+ARAA83503V,ACROPOLI,AREZZO,AREZZO,VIA BEATO ANGELICO N. 1,SCUOLA INFANZIA,https://www.iccesalpino.edu.it/,Facebook: https://www.facebook.com/iccesalpino ; YouTube: https://www.youtube.com/channel/UCJGp7bPfLqmnhPS0lAg6XUQ ; Instagram: https://www.instagram.com/icscesalpinoar
+LUAA83801G,"MARLIA ""CARLO COLLODI""",CAPANNORI,LUCCA,VIA CORTINELLA,SCUOLA INFANZIA,https://icmicheloni.edu.it/,
+ARAA839047,CURINA,AREZZO,AREZZO,VIA ALFIERI 22,SCUOLA INFANZIA,https://www.icseveriarezzo.edu.it/,Instagram: https://www.instagram.com/i.c.severi_arezzo ; Facebook: https://www.facebook.com/SeveriArezzo
+LUAA835047,BORGONUOVO,CAPANNORI,LUCCA,VIA DELLA CHIESA DI GRAGNANO,SCUOLA INFANZIA,https://iccamigliano.edu.it/,
+LIAA82602X,"""BENCI""",LIVORNO,LIVORNO,VIA DEI MULINI,SCUOLA INFANZIA,https://icbenci-borsi.edu.it/,Facebook: https://www.facebook.com/lascuolachecammina.scuolebenci
+PIAA815049,VIA S.GIUSEPPE,BUTI,PISA,VIA CARDUCCI 15,SCUOLA INFANZIA,https://www.icbientinabuti.edu.it/,
+LUAA84701A,ARANCIO,LUCCA,LUCCA,VIA DI RICCO,SCUOLA INFANZIA,https://icarturopaoli.edu.it/,
+GRAA83201N,VIA PAPA GIOVANNI XXIII,GROSSETO,GROSSETO,VIA PAPA GIOVANNI XXIII,SCUOLA INFANZIA,https://comprensivogrossetoquattro.edu.it/,
+PTAA816055,PITEGLIO,SAN MARCELLO PITEGLIO,PISTOIA,VIA VAL DI FORFORA 9,SCUOLA INFANZIA,https://www.iocsanmarcello.edu.it/,
+PTAA816044,BEATRICE DI PIAN DEGLI ONTANI,ABETONE CUTIGLIANO,PISTOIA,VIA FORESTALE 18/A,SCUOLA INFANZIA,https://www.iocsanmarcello.edu.it/,
+POAA80604Q,GROTTA DELLE FATE,CARMIGNANO,PRATO,VIA FONTEMORANA 142 - BACCHERETO,SCUOLA INFANZIA,https://ilpontormocarmignano.edu.it/,Facebook: https://www.facebook.com/people/Istituto-Comprensivo-Il-Pontormo-di-Carmignano/61550469630884 ; Instagram: https://www.instagram.com/i.c.ilpontormocarmignano
+PTAA824065,SCUOLA INFANZIA DI CARDINO,PESCIA,PISTOIA,VIA DEL PARADISO N. 3,SCUOLA INFANZIA,https://icmontalcinipescia.edu.it/,
+SIAA820039,LOC. STAZIONE,MONTEPULCIANO,SIENA,VIA COMO,SCUOLA INFANZIA,https://icvirgiliomontepulciano.edu.it/,Facebook: https://www.facebook.com/Virgilionline-104034121258278 ; YouTube: https://www.youtube.com/channel/UC9Sc4cf4EIHWJbwHr0IsGkQ
+PIAA83503D,FRAZ. COLOGNOLE,SAN GIULIANO TERME,PISA,VIA DON STURZO N. 1,SCUOLA INFANZIA,https://comprensivogereschi.edu.it/,
+ARAA82901D,INFANZIA RASSINA,CASTEL FOCOGNANO,AREZZO,LARGO CHAMPCEVINEL,SCUOLA INFANZIA,https://icscastelfocognano.edu.it/,
+PIAA81904L,L. BORGHI,PONSACCO,PISA,VIA CARDUCCI 1,SCUOLA INFANZIA,https://icniccolini.edu.it/,
+FIAA85602P,GUGLIELMO MARCONI,FIRENZE,FIRENZE,VIA ZOBI 25,SCUOLA INFANZIA,https://www.comprensivorosai.edu.it/,
+FIAA846013,"""BRUNO COCCHI""",BAGNO A RIPOLI,FIRENZE,VIA DI BALATRO N.1,SCUOLA INFANZIA,https://www.iccaponnetto.edu.it/,Facebook: https://www.facebook.com/people/Ics-A-Caponnetto-Palermo/100064139709702 ; YouTube: https://www.youtube.com/@antoninocaponnetto1785
+LUAA84503R,MUTIGLIANO,LUCCA,LUCCA,VIA O.N.A.C.R.O.G.,SCUOLA INFANZIA,https://iclucca4.edu.it/,
+FIAA83601C,ARGINGROSSO,FIRENZE,FIRENZE,VIA S.USSI5,SCUOLA INFANZIA,https://www.icbarsantifirenze.edu.it/,Instagram: https://www.instagram.com/i.c.barsanti
+PIAA82503V,PONTICELLI,SANTA MARIA A MONTE,PISA,VIA USCIANA56/A,SCUOLA INFANZIA,https://www.comprensivocarduccismm.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.comprensivocarduccismm.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.comprensivocarduccismm.gov.it', port"
+POAA80803A,SCUOLA INFANZIA BORGOSANPAOLO,PRATO,PRATO,VIA SAN PAOLO 149,SCUOLA INFANZIA,https://www.mascagni.prato.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.mascagni.prato.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.mascagni.prato.it', port=443): Failed to resolve"
+LUAA83704V,S.LEONARDO IN TREPONZIO,CAPANNORI,LUCCA,V.SOTTOMONTE,SCUOLA INFANZIA,https://icdonaldomei.edu.it/,
+LUAA83302D,BORGO SECONDO,VIAREGGIO,LUCCA,VIA VERDI 29,SCUOLA INFANZIA,https://www.ictorredellago.edu.it/,Facebook: https://www.facebook.com/ICTdL ; YouTube: https://www.youtube.com/channel/UCuM4rA-0f05-GFb7bUuloJw
+SIAA819024,SCUOLA INFANZIA VIA CONDOTTO,CHIANCIANO TERME,SIENA,VIA DEL CONDOTTO N. 1,SCUOLA INFANZIA,https://comprensivochiancianoterme.edu.it/,Facebook: https://www.facebook.com/tozzichianciano ; YouTube: https://www.youtube.com/channel/UCYPZITi1wmg69ZBlALEnORw
+MSAA81002Q,INFANZIA MONTI DI LICCIANA,LICCIANA NARDI,MASSA-CARRARA,VIA PIGONI16,SCUOLA INFANZIA,https://www.iccocchilicciananardi.it/,
+PIAA824044,FRAZ. SERRAZZANO,POMARANCE,PISA,VIA CASTELLO 320,SCUOLA INFANZIA,https://ictabarrini.edu.it/,YouTube: https://www.youtube.com/@istitutotabarrini9114/videos
+SIAA81401X,"""J. BENEDETTI""-RAPOLANO T.",RAPOLANO TERME,SIENA,VIA BOLOGNA N. 2,SCUOLA INFANZIA,https://icpertini.edu.it/,
+PIAA822019,MONTOPOLI IN V.A.,MONTOPOLI IN VAL D'ARNO,PISA,VIA ULIVETA,SCUOLA INFANZIA,https://www.comprensivogalileimontopoli.it/,
+LUAA83403A,"""SIRIO GIANNINI""",PIETRASANTA,LUCCA,VIA CROCE VERDE,SCUOLA INFANZIA,https://pietrasanta1.edu.it/,Facebook: https://www.facebook.com/ScuolePietrasanta
+LIAA816029,VIA PONTE SANTORO,COLLESALVETTI,LIVORNO,VIA DELLA COLMATA,SCUOLA INFANZIA,https://www.ic2stagno.edu.it/,
+FIAA837029,LOCCHI,FIRENZE,FIRENZE,VIA DEL SALETTO 18,SCUOLA INFANZIA,https://www.ic-pirandello.edu.it/,
+MSAA81808L,"INFANZIA ""CAMPONELLI""",MASSA,MASSA-CARRARA,VIA FRATELLI ROSSELLI 1,SCUOLA INFANZIA,https://www.malaspina.edu.it/,
+POAA809014,VILLA CHARITAS,PRATO,PRATO,VIA DEL CEPPO VECCHIO 2,SCUOLA INFANZIA,https://www.marcopoloprato.edu.it/,
+POAA811014,IL BOSCHETTO,VERNIO,PRATO,VIA DELLA PIEVE 39,SCUOLA INFANZIA,https://www.pertinivernio.edu.it/,
+LUAA84001G,ALTOPASCIO,ALTOPASCIO,LUCCA,VIA VALICO,SCUOLA INFANZIA,https://icaltopascio.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61573053682146 ; YouTube: https://www.youtube.com/playlist
+MSAA81702E,NAZZANO,CARRARA,MASSA-CARRARA,VIA GIAMMATTEO 17,SCUOLA INFANZIA,https://www.icfossolagentili.edu.it/,
+FIAA83404X,RINALDI,SCANDICCI,FIRENZE,VIA DI RINALDI,SCUOLA INFANZIA,https://www.icrossellacasini.edu.it/,
+FIAA82903B,INFANZIA SCARPERIA,SCARPERIA E SAN PIERO,FIRENZE,VIA GRAMSCI28,SCUOLA INFANZIA,https://www.scuolascarperiasanpiero.edu.it/,
+LUAA835025,CAMIGLIANO,CAPANNORI,LUCCA,VIA DELLE RALLE,SCUOLA INFANZIA,https://iccamigliano.edu.it/,
+FIAA86501C,ANDERSEN,CAMPI BISENZIO,FIRENZE,VIA PRUNAIA 12,SCUOLA INFANZIA,https://www.ritalevi.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ritalevi.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ritalevi.gov.it', port=443): Failed to resolve 'ww"
+PTAA82005R,MARIA MONTESSORI,MONSUMMANO TERME,PISTOIA,VIA BRACONA,SCUOLA INFANZIA,https://www.icscaponnettoiozzelli.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61595218254208 ; Instagram: https://www.instagram.com/icscaponnettoiozzelli
+LUAA849045,PICCOLO PRINCIPE,LUCCA,LUCCA,VIA FRANCESCONI,SCUOLA INFANZIA,https://www.icungarettilucca.edu.it/,
+FIAA86901Q,IMMACOLATA,LASTRA A SIGNA,FIRENZE,VIA TOGLIATTI 41,SCUOLA INFANZIA,https://www.iclastraasigna.edu.it/,
+ARAA818035,SANTA TERESA DI LISIEUX,FOIANO DELLA CHIANA,AREZZO,VIALE SANTA VITTORIA N. 52,SCUOLA INFANZIA,https://scuolafoiano.edu.it/,Facebook: https://www.facebook.com/omnicomprensivofoiano ; YouTube: https://www.youtube.com/channel/UCVZ08JlrLKuzW61qwd5a9Qw
+FIAA86902R,CASTAGNOLO,LASTRA A SIGNA,FIRENZE,VIA BRUNETTO PAGLIAI,SCUOLA INFANZIA,https://www.iclastraasigna.edu.it/,
+LUAA81102L,SCUOLA INFANZIA IL GIRASOLE,CAMAIORE,LUCCA,PIAZZA ILARIA ALPI 1,SCUOLA INFANZIA,https://camaiore3.edu.it/,
+FIAA87702Q,IL PAESE DEI BALOCCHI,FUCECCHIO,FIRENZE,VIA PESCIATINA 59,SCUOLA INFANZIA,https://iccomprensivofucecchio.edu.it/,
+MSAA81605T,FIVIZZANO MONZONE,FIVIZZANO,MASSA-CARRARA,VIA C BATTISTI,SCUOLA INFANZIA,https://www.ic.moratti,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ic.moratti', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ic.moratti', port=443): Failed to resolve 'www.ic.morat"
+PIAA81702V,INFANZIA PIAZZA GARIBALDI,CASTELFRANCO DI SOTTO,PISA,PIAZZA GARIBALDI 5,SCUOLA INFANZIA,https://www.istitutocomprensivocastelfrancodisotto.it/,
+PTAA811063,VALDIBRANA,PISTOIA,PISTOIA,VIA MOLINUCCIO 2,SCUOLA INFANZIA,https://www.istitutocinodapistoiaggalilei.edu.it/,YouTube: https://www.youtube.com/@istitutocinodapistoia317
+POAA816028,GIANNI RODARI,PRATO,PRATO,VIA VIACCIA A NARNALI 62,SCUOLA INFANZIA,https://www.pudduprato.edu.it/,Facebook: https://www.facebook.com/icpuddu ; Instagram: https://www.instagram.com/icspuddu
+POAA82101P,VIA FERRUCCI,PRATO,PRATO,VIA FERRUCCI 416,SCUOLA INFANZIA,https://www.pacettiprato.edu.it/,Instagram: https://www.instagram.com/istitutocomprensivo_ivapacetti
+FIAA81402L,SAN GODENZO CAPOLUOGO,SAN GODENZO,FIRENZE,PIAZZA DEL MUNICIPIO 2,SCUOLA INFANZIA,https://www.icsdesideriodasettignano.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivodesideriodasettignano ; Instagram: https://www.instagram.com/ics_desideriodasettignano
+FIAA85701D,"""MATTEOTTI""",FIRENZE,FIRENZE,VIALE MORGAGNI 22,SCUOLA INFANZIA,https://www.icpoliziano.edu.it/,
+FIAA87207T,PETER PAN,EMPOLI,FIRENZE,VIA ANTICHE MURA 9,SCUOLA INFANZIA,https://www.istitutocomprensivoempoliest.edu.it/,
+PIAA82102E,GIANFALDONI,PISA,PISA,VIA CORRIDONI 40 B,SCUOLA INFANZIA,https://icfucinipisa.edu.it/,
+FIAA868054,INFANZIA CAPRAIA,CAPRAIA E LIMITE,FIRENZE,VIA BACHELET 5,SCUOLA INFANZIA,https://www.icvinci.edu.it/,
+PIAA831014,M. BETTI,PISA,PISA,VIA QUASIMODO 2,SCUOLA INFANZIA,https://icfibonacci.edu.it/,
+LUAA826019,PIAZZA AL SERCHIO,PIAZZA AL SERCHIO,LUCCA,VIA DUCALE S/N,SCUOLA INFANZIA,https://comprensivopiazza.edu.it/,Facebook: https://www.facebook.com/scuolamediapiazza
+PTAA81202P,CASTELLO ARCOBALENO,SERRAVALLE PISTOIESE,PISTOIA,VIA DE SALICI 33,SCUOLA INFANZIA,https://www.icfermipt.edu.it/,
+ARAA83202A,IL LABORATORIO,MONTE SAN SAVINO,AREZZO,VIA GUIDO ROSSA 42,SCUOLA INFANZIA,https://www.montescuole.edu.it/,
+GRAA816061,ORBETELLO NEGHELLI,ORBETELLO,GROSSETO,VIA TRENTO 11,SCUOLA INFANZIA,https://www.icalbinia@gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='gov.it', port=443): Failed to resolve 'gov.it' ([Errno -5] No addre"
+ARAA820046,"""FRATELLI GRIMM""",MONTEVARCHI,AREZZO,PIAZZA DELLA FIERA,SCUOLA INFANZIA,https://www.icmochi.it/,
+PIAA837046,NELSON MANDELA,PONTEDERA,PISA,VIA MORANDI,SCUOLA INFANZIA,https://www.icgandhipontedera.edu.it/,
+PIAA829036,LORENZANA INFANZIA,CRESPINA LORENZANA,PISA,VIA CHIUDENDINI 3,SCUOLA INFANZIA,https://www.icmariti.edu.it/,Facebook: https://www.facebook.com/icmaritifauglia
+LUAA81802B,DON BEPPE SOCCI,VIAREGGIO,LUCCA,V.AURELIA SUD 335,SCUOLA INFANZIA,https://icdonmilani-viareggio.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivodonmilaniviareggio
+PTAA82204B,"""GINO MERLINI""",MONTECATINI-TERME,PISTOIA,VIA TEVERE 4,SCUOLA INFANZIA,https://statalemontecatiniterme.edu.it/,
+LIAA81003B,ARCOBALENO,CAMPIGLIA MARITTIMA,LIVORNO,VIA L. DA VINCI,SCUOLA INFANZIA,https://istituto-marconi.edu.it/,Facebook: https://www.facebook.com/p/Istituto-Comprensivo-G-Marconi-Campiglia-MMa-Suvereto-100057191630348
+PIAA829014,FRAZ. CEPPAIANO,CRESPINA LORENZANA,PISA,VIA PIAVE 56,SCUOLA INFANZIA,https://www.icmariti.edu.it/,Facebook: https://www.facebook.com/icmaritifauglia
+PTAA82804A,A.FRANK,PISTOIA,PISTOIA,VIA DONATI 17,SCUOLA INFANZIA,https://www.icsfrankcarradori.edu.it/,
+FIAA816028,PIETRAMALA,FIRENZUOLA,FIRENZE,VIA FOIDANE N.43,SCUOLA INFANZIA,https://www.comprensivofirenzuola.it/,
+PIAA83903R,SCUOLA DELLINFANZIA VIA FUCINI,CASCINA,PISA,VIA FUCINI 46/M,SCUOLA INFANZIA,https://istitutodeandre.edu.it/,
+GRAA81702L,CINIGIANO CAPOLUOGO,CINIGIANO,GROSSETO,PIAZZALE BRUCHI N.7,SCUOLA INFANZIA,https://icpaganico.edu.it/,
+POAA81201X,QUARATA,PRATO,PRATO,VIA DA QUARATA 24,SCUOLA INFANZIA,https://www.castellaniprato.edu.it/,
+GRAA81605X,MAGLIANO CAPOLUOGO,MAGLIANO IN TOSCANA,GROSSETO,VIA GRAMSCI SNC,SCUOLA INFANZIA,https://www.icalbinia@gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='gov.it', port=443): Failed to resolve 'gov.it' ([Errno -5] No addre"
+LIAA805063,LORENZO CLARIS APPIANI,RIO,LIVORNO,VIA PRINCIPE AMEDEO 38,SCUOLA INFANZIA,https://www.icportoazzurro.edu.it/,YouTube: https://www.youtube.com/channel/UCy2GuXsj_-ceTwqmrXDkZyQ
+FIAA81302R,BARGELLINI,FIRENZE,FIRENZE,VIA DI NOVOLI 72,SCUOLA INFANZIA,https://www.icamerigovespucci.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61554382267766&locale=it_IT ; YouTube: https://www.youtube.com/@istitutocomprensivoamerigo5915 ; Instagram: https://www.instagram.com/ic_amerigovespucci
+FIAA81403N,LONDA CAPOLUOGO,LONDA,FIRENZE,VIA DELLA RIMEMBRANZA 3,SCUOLA INFANZIA,https://www.icsdesideriodasettignano.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivodesideriodasettignano ; Instagram: https://www.instagram.com/ics_desideriodasettignano
+LIAA803049,MARCIANA,MARCIANA,LIVORNO,VIA GIUSEPPA GENTILI,SCUOLA INFANZIA,https://www.comprensivogiusti.edu.it/,
+ARAA82802P,'M.MENCARELLI',BIBBIENA,AREZZO,PIAZZA PALAGI 1,SCUOLA INFANZIA,https://icdovizibibbiena.edu.it/,Facebook: https://www.facebook.com/icbernardo.dovizi
+ARAA83501R,FONTEROSA,AREZZO,AREZZO,VIA TOMMASO SGRICCI 34,SCUOLA INFANZIA,https://www.iccesalpino.edu.it/,Facebook: https://www.facebook.com/iccesalpino ; YouTube: https://www.youtube.com/channel/UCJGp7bPfLqmnhPS0lAg6XUQ ; Instagram: https://www.instagram.com/icscesalpinoar
+PIAA82104L,SAURO,PISA,PISA,VIA SANT'AGOSTINO N. 117/A,SCUOLA INFANZIA,https://icfucinipisa.edu.it/,
+FIAA84801P,BATTISTI,FIRENZE,FIRENZE,VIA NOVE FEBBRAIO 18,SCUOLA INFANZIA,https://www.icpieraccini.edu.it/,Facebook: https://www.facebook.com/fiic84800t
+SIAA813014,ANGELI DI S.GIULIANO DI PUGLIA,CETONA,SIENA,VIA DELLA MONTAGNA,SCUOLA INFANZIA,https://ww16.scuolevaldichiana.org/?sub1=20261122-0105-0631-a940-994c453c9e81,
+PIAA828018,"INFANZIA ""R. L. MONTALCINI"" CAP",CAPANNOLI,PISA,VIA LARGO MARIA MONTESSORI,SCUOLA INFANZIA,https://www.istitutocapannoli.it/,
+PTAA80603C,"""L'ARCOBALENO"" - BISCOLLA",MASSA E COZZILE,PISTOIA,VIA BISCOLLA 41,SCUOLA INFANZIA,https://www.istitutopasquini.edu.it/,
+FIAA826041,NINO TIRINNANZI,GREVE IN CHIANTI,FIRENZE,VIA GRAMSCI 12,SCUOLA INFANZIA,https://www.comprensivogreve.it/,Instagram: https://www.instagram.com/i.c.greveinchianti
+LUAA83104X,STIAVA,MASSAROSA,LUCCA,VIA XXV APRILE N. 28,SCUOLA INFANZIA,https://www.massarosadue.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.massarosadue.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL:"
+MSAA822033,INFANZIA MARCONI,CARRARA,MASSA-CARRARA,VIALE POTRIGNANO,SCUOLA INFANZIA,https://www.iccarraraepaesiamonte.it/,
+LUAA82901R,ORBICCIANO,CAMAIORE,LUCCA,VIA ORBICCIANO,SCUOLA INFANZIA,https://camaiore1.edu.it/,Facebook: https://www.facebook.com/ICCamaiore1 ; YouTube: https://www.youtube.com/channel/UC-v7pCGE90TFszyvk-uapiQ ; Instagram: https://www.instagram.com/ic_camaiore1
+PIAA829058,SANTA LUCE INFANZIA,SANTA LUCE,PISA,PIAZZA DELLA GIOVENTU N. 1,SCUOLA INFANZIA,https://www.icmariti.edu.it/,Facebook: https://www.facebook.com/icmaritifauglia
+FIAA860019,COLOMBO,FIRENZE,FIRENZE,VIA CORELLI 11,SCUOLA INFANZIA,https://www.comprensivobeatoangelico.edu.it/,
+FIAA82203L,S.MAURO,SIGNA,FIRENZE,VIA DEGLI ANGIOLINI6,SCUOLA INFANZIA,https://icsigna.edu.it/,
+FIAA876075,PIANEZZOLI,EMPOLI,FIRENZE,VIA DI PIANEZZOLI8/A,SCUOLA INFANZIA,https://istitutocomprensivoempoliovest.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100086636587997
+ARAA841036,"""CERCHIO MAGICO""",CORTONA,AREZZO,VIA PIETRO DA CORTONA N. 64,SCUOLA INFANZIA,https://www.icginobartalicortona.edu.it/,
+FIAA82202G,SANT'ANGELO A LECORE,SIGNA,FIRENZE,PIAZZA DI SANT'ANGELO,SCUOLA INFANZIA,https://icsigna.edu.it/,
+LUAA843046,INFANZIA POLO MARGHERITA HACK,PESCAGLIA,LUCCA,LOC. MARRACCI,SCUOLA INFANZIA,https://lucca5.edu.it/,
+ARAA83803A,L'AQUILONE,AREZZO,AREZZO,VIA ANCONETANA-MATRIGNANO,SCUOLA INFANZIA,https://www.istitutocomprensivomargaritone.arezzo.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivomargaritone.arezzo.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivomargar"
+LUAA819016,MARCO POLO,VIAREGGIO,LUCCA,VIA PISTOIA N 66,SCUOLA INFANZIA,https://marcopoloviani.edu.it/,Facebook: https://www.facebook.com/icmarcopoloviani
+LUAA82001A,FLORINDA,VIAREGGIO,LUCCA,VIA MONS. BARTOLETTI TRAVERSA I,SCUOLA INFANZIA,https://iccentromigliarinamotto.edu.it/,
+FIAA86002A,VAMBA,FIRENZE,FIRENZE,VIA GIARDINO DELLA BIZZARRIA 1,SCUOLA INFANZIA,https://www.comprensivobeatoangelico.edu.it/,
+FIAA833022,ILARIA ALPI,SCANDICCI,FIRENZE,VIA PABLO NERUDA,SCUOLA INFANZIA,https://www.spinelliscandicci.it/,
+GRAA82601A,STIACCIOLE,GROSSETO,GROSSETO,LOC.STIACCIOLE,SCUOLA INFANZIA,https://icgrosseto6.edu.it/,
+PTAA822018,"""DON GIULIO FACIBENI""",MONTECATINI-TERME,PISTOIA,VIA LUCCHESE,SCUOLA INFANZIA,https://statalemontecatiniterme.edu.it/,
+FIAA840036,BECHI,FIRENZE,FIRENZE,VIA PISANA 820,SCUOLA INFANZIA,https://www.icpierodellafrancesca.edu.it/,
+FIAA867014,"LAZZERETTO ""GIANNI RODARI""",CERRETO GUIDI,FIRENZE,VIA TOZZINI 153,SCUOLA INFANZIA,https://www.iccerretoguidi.edu.it/,
+LUAA844075,SCUOLA INFANZIA SALESSIO,LUCCA,LUCCA,VIA DI S. ALESSIO 2143,SCUOLA INFANZIA,https://lucca7.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063885072581
+PTAA80903X,SCUOLA DELL'INFANZIA GIANNI ROD,PISTOIA,PISTOIA,VIA SAN SEBASTIANO,SCUOLA INFANZIA,https://www.istitutomartinlutherking.it/,
+LUAA84101B,PORCARI '' CHERUBINA GIOMETTI'',PORCARI,LUCCA,VIA SBARRA 74,SCUOLA INFANZIA,https://www.icsp.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.icsp.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTIFI"
+PIAA84201E,"""GIANNI RODARI""",MONTECATINI VAL DI CECINA,PISA,VIA ROMA,SCUOLA INFANZIA,https://icsvolterra.edu.it/,
+FIAA86107B,S.PANCRAZIO,SAN CASCIANO IN VAL DI PESA,FIRENZE,VIA MALAFRASCA 28,SCUOLA INFANZIA,https://www.icsancasciano.edu.it/,
+LIAA81603A,"""IL SOLE""",COLLESALVETTI,LIVORNO,VIA LOPEZ 37/B,SCUOLA INFANZIA,https://www.ic2stagno.edu.it/,
+ARAA83701C,MODESTA ROSSI,AREZZO,AREZZO,VIA A.DAL BORRO 3,SCUOLA INFANZIA,https://www.ic4novembre.edu.it/,Facebook: https://www.facebook.com/IC4NovembreArezzo ; YouTube: https://www.youtube.com/channel/UCWh-SfH_nC2pxapsoMDK_pQ ; Instagram: https://www.instagram.com/ic4novembrearezzo
+FIAA866018,'CIARI',SESTO FIORENTINO,FIRENZE,VIA BOITO,SCUOLA INFANZIA,https://www.comprensivo1sesto.edu.it/,
+LIAA82903C,LOC. CALAMORESCA,PIOMBINO,LIVORNO,VIA CAVALLEGGERI 15,SCUOLA INFANZIA,https://www.istitutocomprensivo2.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61552512317535&locale=it_IT
+PIAA83303T,B. CIARI,PISA,PISA,VIA L. DA VINCI18/20,SCUOLA INFANZIA,https://ictongiorgi.edu.it/,Instagram: https://www.instagram.com/ic_tongiorgi
+GRAA819039,ROCCATEDERIGHI,ROCCASTRADA,GROSSETO,VIA GORIZIA9,SCUOLA INFANZIA,https://istitutocomprensivoroccastrada.edu.it/,
+ARAA81402R,'LA GINESTRA' S.SOFIA,BADIA TEDALDA,AREZZO,LOC. S.SOFIA,SCUOLA INFANZIA,https://icvoluseno.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063449904546
+FIAA820075,VAGLIA-CASELLINE,VAGLIA,FIRENZE,VIA DI CASELLINE 736,SCUOLA INFANZIA,https://www.comprensivofiesole.edu.it/,
+ARAA811018,ISIDORO DEL LUNGO,MONTEVARCHI,AREZZO,PIAZZA CESARE BATTISTI,SCUOLA INFANZIA,https://comprensivopetrarca.edu.it/,
+PIAA81402B,SC. INFANZIA CECCHERINI,PISA,PISA,VIA LITORANEA N.1,SCUOLA INFANZIA,https://icpisano.edu.it/,
+PIAA81201P,CALCI VIA PROPOSITURA 1,CALCI,PISA,VIA PROPOSITURA 1,SCUOLA INFANZIA,https://icvicopisanoalpi.edu.it/,
+GRAA83102V,V. PORTOGALLO,GROSSETO,GROSSETO,VIA PORTOGALLO 5,SCUOLA INFANZIA,https://www.icgrosseto3.edu.it/,
+FIAA862022,PONTE AGLI STOLLI,FIGLINE E INCISA VALDARNO,FIRENZE,VIA GREVIGIANA,SCUOLA INFANZIA,https://www.comprensivofigline.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61568097522053&locale=it_IT ; YouTube: https://www.youtube.com/channel/UCEkvc9yFZQXwKhlzdsTH4Cg ; Instagram: https://www.instagram.com/ic_figlinevaldarno
+LUAA83301C,BORGO PRIMO,VIAREGGIO,LUCCA,VIA VERDI 25,SCUOLA INFANZIA,https://www.ictorredellago.edu.it/,Facebook: https://www.facebook.com/ICTdL ; YouTube: https://www.youtube.com/channel/UCuM4rA-0f05-GFb7bUuloJw
+LIAA824017,"""MUNARI""",LIVORNO,LIVORNO,VIA DERNA 5,SCUOLA INFANZIA,https://www.scuolamazzinilivorno.edu.it/,
+FIAA85203C,D.DA SETTIGNANO,FIRENZE,FIRENZE,VIA D.DA SETTIGNANO 28E,SCUOLA INFANZIA,https://www.comprensivocoverciano.it,ERRORE: timeout di connessione
+LUAA830033,"PIEVE A ELICI ""M. MONTESSORI""",MASSAROSA,LUCCA,VIA DI LUCIANO,SCUOLA INFANZIA,https://massarosa1.edu.it/,
+ARAA82102X,"""BANI""",SAN GIOVANNI VALDARNO,AREZZO,VIA LAVAGNINI N.83,SCUOLA INFANZIA,https://www.icmarconisgv.edu.it/,
+FIAA829019,CARLO LORENZINI,SCARPERIA E SAN PIERO,FIRENZE,VIA SAN FRANCESCO SNC,SCUOLA INFANZIA,https://www.scuolascarperiasanpiero.edu.it/,
+GRAA81905B,RIBOLLA,ROCCASTRADA,GROSSETO,PIAZZETTA DELLA LIBERTA',SCUOLA INFANZIA,https://istitutocomprensivoroccastrada.edu.it/,
+GRAA83301D,BARBANELLA Q.RE BARBANELLA,GROSSETO,GROSSETO,VIA DE AMICIS 27,SCUOLA INFANZIA,https://www.icgrosseto5.edu.it/,
+LUAA830022,"QUIESA ""F. SPINOLA""",MASSAROSA,LUCCA,VIA SARZANESE,SCUOLA INFANZIA,https://massarosa1.edu.it/,
+PTAA82208G,"""GIANNI RODARI""",MONTECATINI-TERME,PISTOIA,VIA BARSANTI 3,SCUOLA INFANZIA,https://statalemontecatiniterme.edu.it/,
+POAA81301Q,S.GIUSTO - DON MILANI,PRATO,PRATO,VIA DELLE GARDENIE 73,SCUOLA INFANZIA,https://www.donmilaniprato.edu.it/,
+LIAA82102R,"LOC.TA'""PALAZZACCIO""-MATITE-",CECINA,LIVORNO,VIA MARTIRI LIBERTA' 6,SCUOLA INFANZIA,https://www.guerrazzi.edu.it/,
+FIAA81303T,PADRE BALDUCCI,FIRENZE,FIRENZE,VIUZZO DELLA CAVALLA 1,SCUOLA INFANZIA,https://www.icamerigovespucci.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61554382267766&locale=it_IT ; YouTube: https://www.youtube.com/@istitutocomprensivoamerigo5915 ; Instagram: https://www.instagram.com/ic_amerigovespucci
+LUAA849023,PONTETETTO,LUCCA,LUCCA,VIA VECCHIA PER VORNO,SCUOLA INFANZIA,https://www.icungarettilucca.edu.it/,
+GRAA82501E,SUSANNA AGNELLI,MONTE ARGENTARIO,GROSSETO,VIA LIVIDONIA 111-PORTO S.STEFANO,SCUOLA INFANZIA,https://scuolargentariogiglio.edu.it/,
+LUAA821016,COREGLIA ANTELMINELLI,COREGLIA ANTELMINELLI,LUCCA,VIA PER GROMIGNANA 10,SCUOLA INFANZIA,https://iccoreglia.edu.it/,
+ARAA812025,LUCIANO GHELLI,PRATOVECCHIO STIA,AREZZO,VIA PANCALDI 1-PRATOVECCHIO,SCUOLA INFANZIA,https://icaltocasentino.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61591863452984 ; YouTube: https://www.youtube.com/channel/UCmbDVNkxgpD7ai_dHQE3MuA ; Instagram: https://www.instagram.com/icaltocasentino
+SIAA80804Q,FRAZ. RADI,MONTERONI D'ARBIA,SIENA,STRADA MONTERONI-RADI 4005,SCUOLA INFANZIA,https://wwwicmonteronidarbia.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='wwwicmonteronidarbia.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='wwwicmonteronidarbia.edu.it', port=443): Faile"
+PTAA80601A,"""GIANO GIANI"" - MASSA CAPOLUOGO",MASSA E COZZILE,PISTOIA,VIA G.MARCONI 5,SCUOLA INFANZIA,https://www.istitutopasquini.edu.it/,
+PIAA836028,ASCIANO PISANO,SAN GIULIANO TERME,PISA,VIA TRIESTE 72,SCUOLA INFANZIA,https://gbniccolini.edu.it/,Facebook: https://www.facebook.com/pages/Scuola-Media-GB-Niccolini/305311202916916 ; Instagram: https://www.instagram.com/explore/locations/1015016344/scuola-media-gb-niccolini
+ARAA821031,DOCCIO,SAN GIOVANNI VALDARNO,AREZZO,VIALE GIOTTO N. 7,SCUOLA INFANZIA,https://www.icmarconisgv.edu.it/,
+FIAA875057,FRAZ. SAGGINALE,BORGO SAN LORENZO,FIRENZE,VIA DEL GALLINACCIO,SCUOLA INFANZIA,https://www.icborgosanlorenzo.edu.it/,
+PTAA82703D,CATENA,QUARRATA,PISTOIA,VIA DI SEANO 34/A,SCUOLA INFANZIA,https://www.icnanniniquarrata.edu.it/,
+GRAA815043,MONTIERI CAPOLUOGO,MONTIERI,GROSSETO,VIA ROMA 43/A,SCUOLA INFANZIA,https://icmassamarittima.edu.it/,
+GRAA822024,SEMPRONIANO CAPOLUOGO,SEMPRONIANO,GROSSETO,VIA D. ALIGHIERI N.1,SCUOLA INFANZIA,https://icsantafiora.edu.it/,
+LUAA814057,INFANZIA VALDOTTAVO,BORGO A MOZZANO,LUCCA,P.ZA VITTORIO VENETO 1,SCUOLA INFANZIA,https://icborgo.edu.it/,
+PIAA82504X,S.DONATO,SANTA MARIA A MONTE,PISA,LARGO DON MILANI1/A,SCUOLA INFANZIA,https://www.comprensivocarduccismm.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.comprensivocarduccismm.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.comprensivocarduccismm.gov.it', port"
+GRAA82104A,POGGIO MURELLA,MANCIANO,GROSSETO,LOC.POGGIO MURELLA,SCUOLA INFANZIA,https://comprensivomanciano.edu.it/,
+GRAA81707T,SCANSANO CAPOLUOGO,SCANSANO,GROSSETO,VIA ORBETELLANA,SCUOLA INFANZIA,https://icpaganico.edu.it/,
+PTAA810056,"SC. INFANZIA ST. ""IL CASTELLO""",PISTOIA,PISTOIA,VIA SANDRO PERTINI 716,SCUOLA INFANZIA,https://www.icraffaellopt.edu.it/,YouTube: https://www.youtube.com/channel/UCcPLvA8a_IVG8RO7LChF9jA
+SIAA826016,IL GIROTONDO,POGGIBONSI,SIENA,VIA RISORGIMENTO9,SCUOLA INFANZIA,https://www.comprensivo2poggibonsi.edu.it/,
+GRAA822013,VALLERONA,ROCCALBEGNA,GROSSETO,VIA MARGHERITA N. 35,SCUOLA INFANZIA,https://icsantafiora.edu.it/,
+PIAA83605B,SAN GIULIANO TERME,SAN GIULIANO TERME,PISA,VIA ULISSE DINI 76,SCUOLA INFANZIA,https://gbniccolini.edu.it/,Facebook: https://www.facebook.com/pages/Scuola-Media-GB-Niccolini/305311202916916 ; Instagram: https://www.instagram.com/explore/locations/1015016344/scuola-media-gb-niccolini
+LUAA83103V,SCUOLA DELL'INFANZIA MANU',MASSAROSA,LUCCA,VIA DELLA FRANCESCA 843,SCUOLA INFANZIA,https://www.massarosadue.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.massarosadue.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL:"
+ARAA81501G,INFANZIA-CAVRIGLIA,CAVRIGLIA,AREZZO,VIA BURZAGLI,SCUOLA INFANZIA,https://alighiericastelnuovo.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61553570002503 ; YouTube: https://www.youtube.com/channel/UCQdWgtzxm158jFkfWphGkVg/videos ; Instagram: http://www.instagram.com/icdantealighieri
+ARAA825016,"""L'ALVEARE"" BUCINE",BUCINE,AREZZO,VIA PERELLI 3,SCUOLA INFANZIA,https://www.icbucine.it/,Facebook: https://www.facebook.com/profile.php?id=100075531296763 ; YouTube: http://www.youtube.com/@IC-Bucine ; Instagram: https://www.instagram.com/icbucine
+PTAA81901C,BORGO A BUGGIANO,BUGGIANO,PISTOIA,VIA INDIPENDENZA 111,SCUOLA INFANZIA,https://www.istitutosalutaticavalcanti.edu.it/,Facebook: https://www.facebook.com/salutati.cavalcanti.18294
+GRAA81103P,ARCIDOSSO CAPOLUOGO,ARCIDOSSO,GROSSETO,VIA OVIDIO GRAGNOLI 15,SCUOLA INFANZIA,https://icvanninilazzaretti.edu.it/,
+FIAA870021,LEO LIONNI,PONTASSIEVE,FIRENZE,VIA G.RENI 4,SCUOLA INFANZIA,https://www.icpontassieve.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100078234623358 ; Instagram: https://www.instagram.com/icpontassievefi
+GRAA82602B,VIA BRIGATE PARTIGIANE,GROSSETO,GROSSETO,VIA BRIGATE PARTIGIANE,SCUOLA INFANZIA,https://icgrosseto6.edu.it/,
+PTAA82004Q,GIOVANNI FALCONE,MONSUMMANO TERME,PISTOIA,VIA DELLA RESISTENZA,SCUOLA INFANZIA,https://www.icscaponnettoiozzelli.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61595218254208 ; Instagram: https://www.instagram.com/icscaponnettoiozzelli
+PIAA828029,"INFANZIA ""A. BOCELLI"" LAJ",LAJATICO,PISA,VIA DELLA MUSICA 3,SCUOLA INFANZIA,https://www.istitutocapannoli.it/,
+FIAA820053,'PIAN DEL MUGNONE',FIESOLE,FIRENZE,VIA PIAN DEL MUGNONE,SCUOLA INFANZIA,https://www.comprensivofiesole.edu.it/,
+PTAA80901T,MASIANO,PISTOIA,PISTOIA,PIAZZA MASIANO,SCUOLA INFANZIA,https://www.istitutomartinlutherking.it/,
+LIAA81502D,LE SORGENTI,LIVORNO,LIVORNO,VIA DONNINI 139,SCUOLA INFANZIA,https://icdonangelilivorno.edu.it/,Facebook: https://www.facebook.com/groups/279375610953788
+FIAA87601V,PAGNANA,EMPOLI,FIRENZE,PIAZZA ARNO,SCUOLA INFANZIA,https://istitutocomprensivoempoliovest.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100086636587997
+LIAA82302C,"""SALVIANO""",LIVORNO,LIVORNO,VIA DEI PELAGHI,SCUOLA INFANZIA,https://www.scuolabartolena.edu.it/,
+LUAA81702G,CARANNA-VAIANA FORTE DEI MARMI,FORTE DEI MARMI,LUCCA,VIA NENNI,SCUOLA INFANZIA,https://icsfdm.edu.it/,
+SIAA820017,ACQUAVIVA,MONTEPULCIANO,SIENA,VIA COCCONI,SCUOLA INFANZIA,https://icvirgiliomontepulciano.edu.it/,Facebook: https://www.facebook.com/Virgilionline-104034121258278 ; YouTube: https://www.youtube.com/channel/UC9Sc4cf4EIHWJbwHr0IsGkQ
+MSAA80801P,INFANZIA ROCCATAGLIATA CECCARDI,CARRARA,MASSA-CARRARA,VIA FELICE CAVALLOTTI 40,SCUOLA INFANZIA,https://www.icbuonarrotims.it/,
+PIAA83005C,SC INFANZIA PARLASCIO,CASCIANA TERME LARI,PISA,VIA DI CEPPATO 55,SCUOLA INFANZIA,https://comprensivocascianalari.edu.it/,
+MSAA806035,INFANZIA AULLA CENTRO,AULLA,MASSA-CARRARA,VIA BARCARA 4 LOC.TA' GROPPINO,SCUOLA INFANZIA,https://www.alighieriaulla.edu.it/,
+LUAA83701Q,BADIA DI CANTIGNANO,CAPANNORI,LUCCA,VIA DI COSELLI,SCUOLA INFANZIA,https://icdonaldomei.edu.it/,
+ARAA82303L,"""CIPI""",CAPOLONA,AREZZO,PIAZZA VITTORIA,SCUOLA INFANZIA,https://www.icsgaribaldi.edu.it/,
+PIAA815016,FRAZ. QUATTRO STRADE,BIENTINA,PISA,VIA DEL MONTE EST 92,SCUOLA INFANZIA,https://www.icbientinabuti.edu.it/,
+GRAA815021,VALPIANA,MASSA MARITTIMA,GROSSETO,VIA DELLA CAVA N.33/A,SCUOLA INFANZIA,https://icmassamarittima.edu.it/,
+FIAA874017,JEAN PIAGET,SESTO FIORENTINO,FIRENZE,VIA CADUTI SUL LAVORO 1,SCUOLA INFANZIA,https://www.icsginostrada.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100086688583296 ; YouTube: https://www.youtube.com/channel/UChsrd9IwRf7SJBK2dXS1Z-Q
+PIAA830029,SC INFANZIA CEVOLI,CASCIANA TERME LARI,PISA,VIA CAVALLINI 39,SCUOLA INFANZIA,https://comprensivocascianalari.edu.it/,
+FIAA845028,RIMAGGIO,BAGNO A RIPOLI,FIRENZE,VIA DI RIMAGGIO 15,SCUOLA INFANZIA,https://icmattei.edu.it/,
+GRAA83304L,BRACCAGNI,GROSSETO,GROSSETO,VIA DEI GARIBALDINI 1,SCUOLA INFANZIA,https://www.icgrosseto5.edu.it/,
+FIAA876086,VALGARDENA,EMPOLI,FIRENZE,VIA VAL GARDENA2,SCUOLA INFANZIA,https://istitutocomprensivoempoliovest.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100086636587997
+PIAA83502C,FRAZ. PUGNANO,SAN GIULIANO TERME,PISA,VIA STATALE ABETONE N. 297,SCUOLA INFANZIA,https://comprensivogereschi.edu.it/,
+LIAA808019,""" IL PARCO """,CASTAGNETO CARDUCCI,LIVORNO,VIA UGO FOSCOLO,SCUOLA INFANZIA,https://www.icborsi.edu.it/,
+FIAA87302C,CARLO LORENZINI,SESTO FIORENTINO,FIRENZE,VIALE TOGLIATTI 227,SCUOLA INFANZIA,https://comprensivo3sestofiorentino.edu.it/,
+LUAA843024,S.MICHELE DI MORIANO,LUCCA,LUCCA,VIA DI MAMMOLI,SCUOLA INFANZIA,https://lucca5.edu.it/,
+LUAA828077,LEVIGLIANI,STAZZEMA,LUCCA,VIA LAMBORA,SCUOLA INFANZIA,https://www.icseravezza.org/,
+SIAA82501A,CASTAGNO,SIENA,SIENA,STRADA DELLE TOLFE 43,SCUOLA INFANZIA,https://www.icmattioli.edu.it/,
+PIAA830018,SC INFANZIA CHIANNI,CHIANNI,PISA,VIA ROSSI 8,SCUOLA INFANZIA,https://comprensivocascianalari.edu.it/,
+LUAA814035,Non Disponibile,BORGO A MOZZANO,LUCCA,Non Disponibile,SCUOLA INFANZIA,https://icborgo.edu.it/,
+FIAA820064,'PIAN DI S.BARTOLO',FIESOLE,FIRENZE,VIA DEI CIPRESSINI,SCUOLA INFANZIA,https://www.comprensivofiesole.edu.it/,
+SIAA80805R,"""S.CATERINA DA SIENA""",MONTERONI D'ARBIA,SIENA,VIALE LIBERTA' 12,SCUOLA INFANZIA,https://wwwicmonteronidarbia.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='wwwicmonteronidarbia.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='wwwicmonteronidarbia.edu.it', port=443): Faile"
+LUAA850027,G. RODARI,PIETRASANTA,LUCCA,VIA FICALUCCI 62,SCUOLA INFANZIA,https://pietrasanta2.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivopietrasanta2
+LUAA828044,SCUOLA INFANZIA BASATI,SERAVEZZA,LUCCA,VIA BELVEDERE 10,SCUOLA INFANZIA,https://www.icseravezza.org/,
+PIAA83902Q,FRAZ. S.CASCIANO,CASCINA,PISA,VIA AMENDOLA,SCUOLA INFANZIA,https://istitutodeandre.edu.it/,
+PTAA82604P,BRUNO MUNARI,QUARRATA,PISTOIA,VIA CINO DA PISTOIA,SCUOLA INFANZIA,https://www.bonaccorso.edu.it/,YouTube: https://www.youtube.com/channel/UCSJSJfB5cDLZa3fHmShvnfg/videos
+LUAA83404B,"""ANNA PILI""",PIETRASANTA,LUCCA,VIA DELLA CHIESA 13,SCUOLA INFANZIA,https://pietrasanta1.edu.it/,Facebook: https://www.facebook.com/ScuolePietrasanta
+FIAA862033,CAVICCHI,FIGLINE E INCISA VALDARNO,FIRENZE,VIA MARTIRI CAVICCHI,SCUOLA INFANZIA,https://www.comprensivofigline.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61568097522053&locale=it_IT ; YouTube: https://www.youtube.com/channel/UCEkvc9yFZQXwKhlzdsTH4Cg ; Instagram: https://www.instagram.com/ic_figlinevaldarno
+SIAA80704X,"""ALDO MORO""",MONTICIANO,SIENA,VIA MARTIRI DI SCALVAIA,SCUOLA INFANZIA,https://icambrogiolorenzetti.edu.it/,Facebook: https://www.facebook.com/istitutolorenzetti ; YouTube: https://www.youtube.com/channel/UCCLY4rTXSuuHlD5D-5nUWlA/featured ; Instagram: https://www.instagram.com/istitutoambrogiolorenzetti
+GRAA830056,VIA MARCHE,GROSSETO,GROSSETO,VIA MARCHE,SCUOLA INFANZIA,https://icgrosseto1.edu.it/,
+FIAA86604B,LUCIO LOMBARDO RADICE,SESTO FIORENTINO,FIRENZE,VIA ALEARDI,SCUOLA INFANZIA,https://www.comprensivo1sesto.edu.it/,
+LIAA81002A,"""LE BIRBE""",SUVERETO,LIVORNO,VIALE CARDUCCI,SCUOLA INFANZIA,https://istituto-marconi.edu.it/,Facebook: https://www.facebook.com/p/Istituto-Comprensivo-G-Marconi-Campiglia-MMa-Suvereto-100057191630348
+POAA81403N,SCUOLA INFANZIA VERGAIO,PRATO,PRATO,VIA DI VERGAIO 51,SCUOLA INFANZIA,https://www.gandhi.prato.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.gandhi.prato.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.gandhi.prato.gov.it', port=443): Failed to res"
+PIAA831025,G. RODARI,PISA,PISA,VIA SAN FRANCESCO N 25 A,SCUOLA INFANZIA,https://icfibonacci.edu.it/,
+PTAA807038,""" ANDERSEN""",PIEVE A NIEVOLE,PISTOIA,VIA EMILIA 8,SCUOLA INFANZIA,https://www.comprensivopieveanievole.edu.it/,
+GRAA819017,MONTELATTAIA,ROCCASTRADA,GROSSETO,VIA DEI MILLE,SCUOLA INFANZIA,https://istitutocomprensivoroccastrada.edu.it/,
+PIAA83604A,GHEZZANO,SAN GIULIANO TERME,PISA,VIA GIUSTI N. 21,SCUOLA INFANZIA,https://gbniccolini.edu.it/,Facebook: https://www.facebook.com/pages/Scuola-Media-GB-Niccolini/305311202916916 ; Instagram: https://www.instagram.com/explore/locations/1015016344/scuola-media-gb-niccolini
+MSAA82401L,INFANZIA ALBIANO MAGRA,AULLA,MASSA-CARRARA,LOC.TA' SOTTORIVAZZO FRAZ ALBIANO M.,SCUOLA INFANZIA,https://www.gandhilunigiana.edu.it/,
+LIAA816018,VIA DELLA COSTITUZIONE,COLLESALVETTI,LIVORNO,VIA DELLA COSTITUZIONE,SCUOLA INFANZIA,https://www.ic2stagno.edu.it/,
+LIAA820021,ARCOBALENO,CECINA,LIVORNO,VIA CANTINI 6,SCUOLA INFANZIA,https://www.icanchisepicchi.edu.it/,
+LUAA844042,SCUOLAINFANZIA EMILIANA PETRINI,LUCCA,LUCCA,VIA DELLA CHIESA,SCUOLA INFANZIA,https://lucca7.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063885072581
+FIAA870043,"""GIANNI RODARI""",PONTASSIEVE,FIRENZE,VIA MAZZINI 1/A,SCUOLA INFANZIA,https://www.icpontassieve.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100078234623358 ; Instagram: https://www.instagram.com/icpontassievefi
+FIAA84701V,ROSSINI,FIRENZE,FIRENZE,VIA GALLIANO 18/20,SCUOLA INFANZIA,https://www.icverdifirenze.edu.it/,
+PTAA808034,SCUOLA INFANZIA SAN NICCOLO',AGLIANA,PISTOIA,VIA DANTE ALIGHIERI 4,SCUOLA INFANZIA,https://icsagliana.edu.it/,
+GRAA815032,MONTEROTONDO M/MO CAPOLUOGO,MONTEROTONDO MARITTIMO,GROSSETO,VIA MAGENTA 2,SCUOLA INFANZIA,https://icmassamarittima.edu.it/,
+PTAA830039,SCUOLA INFANZIA SAN BARONTO,LAMPORECCHIO,PISTOIA,VIA DELLA CHIESA33,SCUOLA INFANZIA,https://www.icmarconifrosini.edu.it/,
+LUAA84704D,PICCIORANA,LUCCA,LUCCA,VIA PESCIATINA 1194,SCUOLA INFANZIA,https://icarturopaoli.edu.it/,
+PIAA832043,VIA DE RUGGIERO,PISA,PISA,VIA DE RUGGIERO 19,SCUOLA INFANZIA,https://icvgalilei.edu.it/,
+LIAA820032,"""SORELLE AGAZZI""",BIBBONA,LIVORNO,VIA DELLA CAMMINATA65,SCUOLA INFANZIA,https://www.icanchisepicchi.edu.it/,
+FIAA84101X,MONTAGNOLA-ISOLOTTO,FIRENZE,FIRENZE,VIA G.DA MONTORSOLI 1B,SCUOLA INFANZIA,https://icmontagnolagramsci.edu.it/,
+PIAA823048,PASCOLI CASALE M.MO,CASALE MARITTIMO,PISA,VIA VENETO,SCUOLA INFANZIA,https://istitutogriselli.edu.it/,
+PIAA823059,IL FIORINO,MONTESCUDAIO,PISA,VIA CONTESSA CARLI,SCUOLA INFANZIA,https://istitutogriselli.edu.it/,
+FIAA825023,BRUNO CIARI,CERTALDO,FIRENZE,VIA BRUNO CIARI,SCUOLA INFANZIA,https://www.iccertaldo.edu.it/,Facebook: https://www.facebook.com/iccertaldo ; YouTube: https://www.youtube.com/channel/UCgH3hdyhSoDYTNLfv0GxZ8Q
+ARAA841025,"""IL GABBIANO""",CORTONA,AREZZO,C.A. CENTOIA N. 30/A,SCUOLA INFANZIA,https://www.icginobartalicortona.edu.it/,
+PTAA810034,"SC. INF. STAT. ""LA COCCINELLA""",PISTOIA,PISTOIA,VIA DEL FIUME 19,SCUOLA INFANZIA,https://www.icraffaellopt.edu.it/,YouTube: https://www.youtube.com/channel/UCcPLvA8a_IVG8RO7LChF9jA
+PTAA82002N,G. MANNOZZI,MONSUMMANO TERME,PISTOIA,VIA E. FERMI33,SCUOLA INFANZIA,https://www.icscaponnettoiozzelli.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61595218254208 ; Instagram: https://www.instagram.com/icscaponnettoiozzelli
+POAA80701C,LA TIGNAMICA,VAIANO,PRATO,VIA MASSO DELL'ANGUILLA - LA BRIGLIA,SCUOLA INFANZIA,https://www.comprensivovaiano.it/,
+LUAA843035,SAN CASSIANO A VICO,LUCCA,LUCCA,VIA CHIASSO BERNARDESCO,SCUOLA INFANZIA,https://lucca5.edu.it/,
+LUAA814068,FORNOLI,BAGNI DI LUCCA,LUCCA,VIA A. DE GASPERI,SCUOLA INFANZIA,https://icborgo.edu.it/,
+GRAA82001B,PITIGLIANO CAPOLUOGO,PITIGLIANO,GROSSETO,VIA MADONNA DEL FIORE 440,SCUOLA INFANZIA,https://comprensivopitigliano.edu.it/,
+PIAA82203B,CAPANNE,MONTOPOLI IN VAL D'ARNO,PISA,VIA PALERMO,SCUOLA INFANZIA,https://www.comprensivogalileimontopoli.it/,
+GRAA82002C,SORANO CAPOLUOGO,SORANO,GROSSETO,VIA S. MARCO6,SCUOLA INFANZIA,https://comprensivopitigliano.edu.it/,
+POAA812021,PAPA GIOVANNI XXIII,PRATO,PRATO,VIA SAFFI 25,SCUOLA INFANZIA,https://www.castellaniprato.edu.it/,
+ARAA817017,"SCUOLA INFANZIA ""GIANNI RODARI""",CASTELFRANCO PIANDISCO',AREZZO,VIA RODARI 1,SCUOLA INFANZIA,https://scuoledonmilani.edu.it/,
+FIAA854023,VILLANI,FIRENZE,FIRENZE,VIALE GIANNOTTI 41,SCUOLA INFANZIA,https://www.icpuccinifirenze.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icpuccinifirenze.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icpuccinifirenze.gov.it', port=443): Faile"
+SIAA81104G,SCUOLA INFANZ-S.QUIRICO D'ORCIA,SAN QUIRICO D'ORCIA,SIENA,VIA DANTE ALIGHIERI 125,SCUOLA INFANZIA,https://icinsiememontalcino.edu.it/,
+GRAA830023,RISPESCIA,GROSSETO,GROSSETO,VIA DEL PLEBISCITO N.1,SCUOLA INFANZIA,https://icgrosseto1.edu.it/,
+PIAA810035,VIA DEI MILLE,SANTA CROCE SULL'ARNO,PISA,VIA DEI MILLE,SCUOLA INFANZIA,https://www.icsantacrocearno.edu.it/,
+FIAA845039,PADULE,BAGNO A RIPOLI,FIRENZE,VIA DELLE ARTI 1,SCUOLA INFANZIA,https://icmattei.edu.it/,
+ARAA81103A,"""VITTORIO EMANUELE II""",MONTEVARCHI,AREZZO,VIA MINCIO,SCUOLA INFANZIA,https://comprensivopetrarca.edu.it/,
+LIAA82103T,'P.NERUDA',CECINA,LIVORNO,VIA G.B.VICO,SCUOLA INFANZIA,https://www.guerrazzi.edu.it/,
+PIAA84204N,DON LORENZO MILANI,MONTECATINI VAL DI CECINA,PISA,VIA MARCONI,SCUOLA INFANZIA,https://icsvolterra.edu.it/,
+PIAA83305X,R. AGAZZI,PISA,PISA,VIA FERDINANDO GALIANI,SCUOLA INFANZIA,https://ictongiorgi.edu.it/,Instagram: https://www.instagram.com/ic_tongiorgi
+PIAA81304N,FORCOLI - L'AQUILONE,PALAIA,PISA,VIA VERDI 5,SCUOLA INFANZIA,https://www.icpeccioli.it/,
+LIAA82203N,PICCOLE ONDE,LIVORNO,LIVORNO,VIA PROVENZAL 27,SCUOLA INFANZIA,https://www.scuolecarduccilivorno.edu.it/,
+GRAA83303G,IL POLLINO,GROSSETO,GROSSETO,VIALE DE AMICIS 27,SCUOLA INFANZIA,https://www.icgrosseto5.edu.it/,
+MSAA80901E,"""MARESC. TAIBI"" CARRARA FOSSONE",CARRARA,MASSA-CARRARA,VIA MONTEVERDE 29/BIS,SCUOLA INFANZIA,https://www.icavenzamenconi.edu.it/,
+LIAA81503E,A.M. AGNOLETTI,LIVORNO,LIVORNO,VIA VALENTI 1,SCUOLA INFANZIA,https://icdonangelilivorno.edu.it/,Facebook: https://www.facebook.com/groups/279375610953788
+FIAA820031,GIRONE,FIESOLE,FIRENZE,VIA DELL'ARNO2,SCUOLA INFANZIA,https://www.comprensivofiesole.edu.it/,
+SIAA81703D,MARCIANO,SIENA,SIENA,LOC.MARCIANO,SCUOLA INFANZIA,https://ictozzi.edu.it/,YouTube: https://www.youtube.com/@istitutocomprensivofederig1591/videos
+LUAA82903V,NOCCHI/MARIGNANA,CAMAIORE,LUCCA,VIA PER MARIGNANA,SCUOLA INFANZIA,https://camaiore1.edu.it/,Facebook: https://www.facebook.com/ICCamaiore1 ; YouTube: https://www.youtube.com/channel/UC-v7pCGE90TFszyvk-uapiQ ; Instagram: https://www.instagram.com/ic_camaiore1
+PTAA815015,TROVAMICI - PONTE BUGGIANESE,PONTE BUGGIANESE,PISTOIA,VIA COLLODI6,SCUOLA INFANZIA,https://www.istitutodonmilani.edu.it/,
+FIAA858019,DON MINZONI,FIRENZE,FIRENZE,VIA REGINALDO GIULIANI 180,SCUOLA INFANZIA,https://www.ic-guicciardini.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100076492124565
+LUAA848027,IL GIRASOLE,LUCCA,LUCCA,PIAZZALE SAN DONATO,SCUOLA INFANZIA,https://www.icluccacentrostorico.edu.it/,
+LUAA83202N,EMANUELA CUPISTI,CAMAIORE,LUCCA,VIA CARDUCCI,SCUOLA INFANZIA,https://icgaber.edu.it/,
+ARAA839014,'L'ALBERO' OLMO,AREZZO,AREZZO,LOC. OLMO 158,SCUOLA INFANZIA,https://www.icseveriarezzo.edu.it/,Instagram: https://www.instagram.com/i.c.severi_arezzo ; Facebook: https://www.facebook.com/SeveriArezzo
+GRAA821028,MARSILIANA INFANZIA,MANCIANO,GROSSETO,VIA DELLE SCUOLE N. 295,SCUOLA INFANZIA,https://comprensivomanciano.edu.it/,
+MSAA82003B,MASSA VILLETTE,MASSA,MASSA-CARRARA,LARGO SILVIO PELLICO,SCUOLA INFANZIA,https://www.istitutocomprensivomassa3.edu.it,ERRORE HTTP 509
+ARAA840029,'IL MELOGRANO',SANSEPOLCRO,AREZZO,VIA MORDACI 1,SCUOLA INFANZIA,https://www.icsansepolcro.edu.it/,YouTube: https://www.youtube.com/channel/UCgt7ZO9dbJQTo9V48pfSrWw
+LUAA84702B,TEMPAGNANO,LUCCA,LUCCA,VIA DI TEMPAGNANO,SCUOLA INFANZIA,https://icarturopaoli.edu.it/,
+POAA811036,IL CASTAGNO,CANTAGALLO,PRATO,VIA VERDI S.N.C.,SCUOLA INFANZIA,https://www.pertinivernio.edu.it/,
+SIAA804019,"SCUOLA INFANZIA ""ARCOBALENO""",TORRITA DI SIENA,SIENA,VIA ITALIA 2,SCUOLA INFANZIA,https://ictorrita.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100064299243616&is_tour_dismissed=true
+PTAA81201N,DIRE FARE... GIOCARE,SERRAVALLE PISTOIESE,PISTOIA,VIA ALDO MORO 2,SCUOLA INFANZIA,https://www.icfermipt.edu.it/,
+LUAA850016,"""PETER PAN""",PIETRASANTA,LUCCA,VIA COMUNALE 183,SCUOLA INFANZIA,https://pietrasanta2.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivopietrasanta2
+LUAA827059,CAMPORGIANO,CAMPORGIANO,LUCCA,VIA LOMBARDO RADICE,SCUOLA INFANZIA,https://iccastelnuovo.edu.it/,
+LUAA82604C,GIUNCUGNANO,SILLANO GIUNCUGNANO,LUCCA,Non Disponibile,SCUOLA INFANZIA,https://comprensivopiazza.edu.it/,Facebook: https://www.facebook.com/scuolamediapiazza
+LUAA848016,IL GIARDINO,LUCCA,LUCCA,VIA DEL GIARDINO BOTANICO,SCUOLA INFANZIA,https://www.icluccacentrostorico.edu.it/,
+SIAA813025,CETONA CENTRO,CETONA,SIENA,VIA DELLE SCUOLE,SCUOLA INFANZIA,https://ww16.scuolevaldichiana.org/?sub1=20261122-0105-0631-a940-994c453c9e81,
+PIAA81801N,VIA MONTE BIANCO,PISA,PISA,VIA MONTE BIANCO,SCUOLA INFANZIA,https://icgamerra.edu.it/,
+SIAA82202X,IL PICCHIO VERDE,POGGIBONSI,SIENA,VIA BORGACCIO 174,SCUOLA INFANZIA,https://www.comprensivo1poggibonsi.edu.it/,
+PTAA80602B,"""PRIMAVERA"" - MARGINE COPERTA",MASSA E COZZILE,PISTOIA,VIA PRIMO MAGGIO 154,SCUOLA INFANZIA,https://www.istitutopasquini.edu.it/,
+FIAA85102G,G. E. NUCCIO,FIRENZE,FIRENZE,VIA RIPA 14,SCUOLA INFANZIA,https://www.icdonmilani.edu.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.icdonmilani.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.icdonmilani.edu.it', port=443): Failed to resol"
+LIAA80502V,LOC.TA' RIO ELBA,RIO,LIVORNO,VIA GARIBALDI,SCUOLA INFANZIA,https://www.icportoazzurro.edu.it/,YouTube: https://www.youtube.com/channel/UCy2GuXsj_-ceTwqmrXDkZyQ
+FIAA87705V,IL GRILLO PARLANTE,FUCECCHIO,FIRENZE,VIA U.FOSCOLO 1,SCUOLA INFANZIA,https://iccomprensivofucecchio.edu.it/,
+FIAA808018,MARRADI CAPOLUOGO,MARRADI,FIRENZE,VIA PESCETTI 20,SCUOLA INFANZIA,https://www.istitutodinocampana.edu.it/,Instagram: https://www.instagram.com/i.c.dinocampanamarradi
+FIAA83703A,AMBROSOLI,FIRENZE,FIRENZE,Non Disponibile,SCUOLA INFANZIA,https://www.ic-pirandello.edu.it/,
+LUAA82401N,INFANZIA GINO STRADA,GALLICANO,LUCCA,VIA DEL SERCHIO,SCUOLA INFANZIA,https://www.icgallicano.it/,Facebook: http://www.facebook.com/icgallicano
+SIAA81102D,SCUOLA INFANZIA DI TORRENIERI,MONTALCINO,SIENA,VIA PALMIRO TOGLIATTI 2,SCUOLA INFANZIA,https://icinsiememontalcino.edu.it/,
+PTAA808023,SCUOLA INFANZIA SAN PIERO,AGLIANA,PISTOIA,VIA BELLINI 42,SCUOLA INFANZIA,https://icsagliana.edu.it/,
+FIAA868043,INFANZIA LIMITE,CAPRAIA E LIMITE,FIRENZE,VIA DEL PRATICCIO,SCUOLA INFANZIA,https://www.icvinci.edu.it/,
+LIAA803027,LOC. LA FORNACE,MARCIANA MARINA,LIVORNO,VIA OLIVIERO MURZI 4,SCUOLA INFANZIA,https://www.comprensivogiusti.edu.it/,
+PIAA825051,SANTA MARIA A MONTE,SANTA MARIA A MONTE,PISA,VIA QUERCE 15,SCUOLA INFANZIA,https://www.comprensivocarduccismm.gov.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.comprensivocarduccismm.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.comprensivocarduccismm.gov.it', port"
+POAA82103R,C. A. DALLA CHIESA LOTTO B,PRATO,PRATO,VIA VIOTTOLO DI MEZZANA SNC,SCUOLA INFANZIA,https://www.pacettiprato.edu.it/,Instagram: https://www.instagram.com/istitutocomprensivo_ivapacetti
+ARAA811029,IL PRATO,MONTEVARCHI,AREZZO,LOC. RENDOLA,SCUOLA INFANZIA,https://comprensivopetrarca.edu.it/,
+FIAA85703G,OSPEDALE PEDIATRICO MEYER,FIRENZE,FIRENZE,VIA PIERACCINI N. 24,SCUOLA INFANZIA,https://www.icpoliziano.edu.it/,
+SIAA81001L,INFANZIA PIANCASTAGNAIO,PIANCASTAGNAIO,SIENA,VIALE GRAMSCI N. 104,SCUOLA INFANZIA,https://icpiancastagnaio.edu.it/,
+LUAA814013,INFANZIA BORGO A MOZZANO,BORGO A MOZZANO,LUCCA,VIA S.FRANCESCO 9,SCUOLA INFANZIA,https://icborgo.edu.it/,
+FIAA85003R,'GIORGIO LA PIRA',FIRENZE,FIRENZE,VIA DEI BRUNI 21,SCUOLA INFANZIA,https://www.iclecure.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61559376921223 ; Instagram: https://www.instagram.com/istitutocomprensivolecure
+ARAA83101D,ANGHIARI,ANGHIARI,AREZZO,VIA DELLA FERROVIA 5,SCUOLA INFANZIA,https://icanghiari.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61584649017335
+LIAA82902B,LOC. GHIACCIONI,PIOMBINO,LIVORNO,LOC. GHIACCIONI 30/11,SCUOLA INFANZIA,https://www.istitutocomprensivo2.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61552512317535&locale=it_IT
+SIAA80702T,"""WALT DISNEY""",SOVICILLE,SIENA,VIA EUROPA,SCUOLA INFANZIA,https://icambrogiolorenzetti.edu.it/,Facebook: https://www.facebook.com/istitutolorenzetti ; YouTube: https://www.youtube.com/channel/UCCLY4rTXSuuHlD5D-5nUWlA/featured ; Instagram: https://www.instagram.com/istitutoambrogiolorenzetti
+MSAA81607X,FIVIZZANO S.TERENZO MONTI,FIVIZZANO,MASSA-CARRARA,VIA VALLA N?10,SCUOLA INFANZIA,https://www.ic.moratti,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.ic.moratti', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.ic.moratti', port=443): Failed to resolve 'www.ic.morat"
+LUAA828022,"SCUOLA INFANZIA ""BRUNO MUNARI""",SERAVEZZA,LUCCA,P.ZZA PRIMO LEVI,SCUOLA INFANZIA,https://www.icseravezza.org/,
+ARAA82101V,"""ROSAI CAIANI POLVERINI""",SAN GIOVANNI VALDARNO,AREZZO,VIA COSTITUZIONE N.74,SCUOLA INFANZIA,https://www.icmarconisgv.edu.it/,
+MSAA82404Q,INFANZIA PALLERONE,AULLA,MASSA-CARRARA,VIA V.VENETO FRAZ PALLERONE,SCUOLA INFANZIA,https://www.gandhilunigiana.edu.it/,
+FIAA861048,MERCATALE V.P.,SAN CASCIANO IN VAL DI PESA,FIRENZE,VIA DEI COFFERI 6/B,SCUOLA INFANZIA,https://www.icsancasciano.edu.it/,
+PTAA808012,SCUOLA INFANZIA DON MILANI,AGLIANA,PISTOIA,VIA DON MILANI 48,SCUOLA INFANZIA,https://icsagliana.edu.it/,
+LUAA844064,BALBANO,LUCCA,LUCCA,VIA DELLA CHIESA II N.67,SCUOLA INFANZIA,https://lucca7.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100063885072581
+ARAA838018,PIANETA AZZURRO,AREZZO,AREZZO,VIA TRICCA 19,SCUOLA INFANZIA,https://www.istitutocomprensivomargaritone.arezzo.it,"ERRORE CONNESSIONE: HTTPSConnectionPool(host='www.istitutocomprensivomargaritone.arezzo.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='www.istitutocomprensivomargar"
+GRAA830012,VIA ADIGE,GROSSETO,GROSSETO,VIA ADIGE,SCUOLA INFANZIA,https://icgrosseto1.edu.it/,
+PIAA832021,GIACOMO PUCCINI,PISA,PISA,VIA PUGLIA,SCUOLA INFANZIA,https://icvgalilei.edu.it/,
+MSAA82402N,INFANZIA RAGNAIA,AULLA,MASSA-CARRARA,VIA E. CASCIARI LOC.TA' RAGNAIA,SCUOLA INFANZIA,https://www.gandhilunigiana.edu.it/,
+ARAA813076,UGO NOFRI,CASTIGLION FIBOCCHI,AREZZO,VIA G. GIANGERI 1,SCUOLA INFANZIA,https://www.icvasari.edu.it/,
+FIAA825012,ALICE STURIALE,CERTALDO,FIRENZE,VIA AMENDOLA 1,SCUOLA INFANZIA,https://www.iccertaldo.edu.it/,Facebook: https://www.facebook.com/iccertaldo ; YouTube: https://www.youtube.com/channel/UCgH3hdyhSoDYTNLfv0GxZ8Q
+FIAA866029,'ADA MARCHESINI GOBETTI',SESTO FIORENTINO,FIRENZE,VIA DONIZETTI,SCUOLA INFANZIA,https://www.comprensivo1sesto.edu.it/,
+LUAA834029,"""GENNY BIBOLOTTI MARSILI""",PIETRASANTA,LUCCA,VIA DELLA SVOLTA,SCUOLA INFANZIA,https://pietrasanta1.edu.it/,Facebook: https://www.facebook.com/ScuolePietrasanta
+LUAA813017,BARGA,BARGA,LUCCA,PIAZZA PASCOLI,SCUOLA INFANZIA,https://icbarga.edu.it/,
+PTAA815026,MADRE TERESA DI CALCUTTA,CHIESINA UZZANESE,PISTOIA,PIAZZA A. MORO,SCUOLA INFANZIA,https://www.istitutodonmilani.edu.it/,
+POAA817013,IL CAMPINO,PRATO,PRATO,VIA GIOVANNI AMENDOLA 46,SCUOLA INFANZIA,https://www.mazzoni.prato.it,ERRORE: timeout di connessione
+LIAA817014,FEDERICO PACHETTI,COLLESALVETTI,LIVORNO,VIA DA VINCI,SCUOLA INFANZIA,https://www.icanchisepicchi.edu.it/,
+PTAA824032,SCUOLA INFANZIA DI COLLODI,PESCIA,PISTOIA,VIA DI CONFINE CON CAPANNORI,SCUOLA INFANZIA,https://icmontalcinipescia.edu.it/,
+PIAA84002X,FRAZ. TITIGNANO,CASCINA,PISA,VIA TOSCO ROMAGNOLA 2537/A,SCUOLA INFANZIA,https://icborsellino.edu.it/,Facebook: https://www.facebook.com/icborsellino ; Instagram: https://www.instagram.com/borsellinonavacchio
+FIAA861026,CERBAIA,SAN CASCIANO IN VAL DI PESA,FIRENZE,VIA NAPOLI 31,SCUOLA INFANZIA,https://www.icsancasciano.edu.it/,
+PTAA81402A,FUCINI,PISTOIA,PISTOIA,VIA FORLANINI N^8,SCUOLA INFANZIA,https://www.istitutoleonardodavincipt.edu.it/leonardo-in-piazza-tante-storie-per-il-domani/,
+GRAA829041,C.PESCAIA CAPOLUOGO,CASTIGLIONE DELLA PESCAIA,GROSSETO,STRADA PROVINCIALE DEL PADULE,SCUOLA INFANZIA,https://comprensivo2gr.edu.it/,
+POAA82203L,ILARIA ALPI,MONTEMURLO,PRATO,PIAZZA AMENDOLA 9,SCUOLA INFANZIA,https://www.icmontemurlo.edu.it/,Facebook: https://www.facebook.com/icmontemurlo ; YouTube: https://www.youtube.com/@VideoScuolaMontemurlo/videos
+PIAA83405Q,SCUOLA INFANZIA MONTESSORI,PISA,PISA,VIA BELLINI,SCUOLA INFANZIA,https://ictoniolo.edu.it/,
+PIAA82205D,S.ROMANO,MONTOPOLI IN VAL D'ARNO,PISA,VIA XXV APRILE 8,SCUOLA INFANZIA,https://www.comprensivogalileimontopoli.it/,
+FIAA83602D,VIA DE BASSI,FIRENZE,FIRENZE,VIA DEI BASSI,SCUOLA INFANZIA,https://www.icbarsantifirenze.edu.it/,Instagram: https://www.instagram.com/i.c.barsanti
+FIAA86302T,SAN VITO,FIGLINE E INCISA VALDARNO,FIRENZE,VIA PRATELLI,SCUOLA INFANZIA,https://www.scuolerignanoincisa.edu.it/,
+PTAA811052,SAN FELICE,PISTOIA,PISTOIA,VIA SAN FELICE E PITECCIO,SCUOLA INFANZIA,https://www.istitutocinodapistoiaggalilei.edu.it/,YouTube: https://www.youtube.com/@istitutocinodapistoia317
+FIAA82304D,LECCIO,REGGELLO,FIRENZE,VIA F.LLI BANDIERA5,SCUOLA INFANZIA,https://www.scuolereggello.edu.it/,YouTube: https://www.youtube.com/@istitutoreggello3084
+ARAA841047,"""GIANNI RODARI""",CORTONA,AREZZO,C.S. CORTONA N. 706,SCUOLA INFANZIA,https://www.icginobartalicortona.edu.it/,
+FIAA84201Q,"""B. DADDI""",FIRENZE,FIRENZE,VIA B.DADDI,SCUOLA INFANZIA,https://www.icghibertifirenze.edu.it/,Facebook: https://www.facebook.com/icghibertifirenze
+LUAA84603L,S.ANNA VIA MATTEOTTI,LUCCA,LUCCA,VIA MATTEOTTI,SCUOLA INFANZIA,https://www.lucca3.edu.it/,Facebook: https://www.facebook.com/IstitutoComprensivoPiaPera
+FIAA85002Q,GARIBALDI,FIRENZE,FIRENZE,VIA GOITO20,SCUOLA INFANZIA,https://www.iclecure.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61559376921223 ; Instagram: https://www.instagram.com/istitutocomprensivolecure
+PIAA82001N,VIA DE GASPERI,PONTEDERA,PISA,VIA DE GASPERI 2,SCUOLA INFANZIA,https://www.icpacinottipontedera.edu.it,"ERRORE SSL: HTTPSConnectionPool(host='www.icpacinottipontedera.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1"
+LUAA850038,E. SALGARI,PIETRASANTA,LUCCA,VIA COMUNALE 207,SCUOLA INFANZIA,https://pietrasanta2.edu.it/,Facebook: https://www.facebook.com/istitutocomprensivopietrasanta2
+LUAA830055,GIOVANNI PASCOLI,MASSAROSA,LUCCA,VIA BERTACCHINO,SCUOLA INFANZIA,https://massarosa1.edu.it/,
+GRAA83202P,MARINA DI GROSSETO,GROSSETO,GROSSETO,VIA F.BARACCA,SCUOLA INFANZIA,https://comprensivogrossetoquattro.edu.it/,
+MSAA82403P,INFANZIA PODENZANA,PODENZANA,MASSA-CARRARA,PIAZZA DELLA CHIESA,SCUOLA INFANZIA,https://www.gandhilunigiana.edu.it/,
+ARAA82402B,CAPRESE MICHELANGELO,CAPRESE MICHELANGELO,AREZZO,VIA CAPOLUOGO,SCUOLA INFANZIA,https://www.fanfanicamaiti.edu.it/,Facebook: https://www.facebook.com/FANFANICAMAITI.EDU.IT ; YouTube: https://www.youtube.com/@istitutoomnicomprensivofan6342 ; Instagram: https://www.instagram.com/fanfanicamaiti
+FIAA82102Q,COLLODI,CAMPI BISENZIO,FIRENZE,VIA FONDI,SCUOLA INFANZIA,https://www.icslapira.edu.it/,
+POAA80501R,LE BADIE,PRATO,PRATO,VIA RIGHI 75,SCUOLA INFANZIA,https://www.convenevoleprato.edu.it/,
+LIAA81302T,LA PALAZZINA,LIVORNO,LIVORNO,VIA BARTOLENA N.11,SCUOLA INFANZIA,https://www.icmicalilivorno.edu.it/,
+PTAA810023,SC. INFANZIA STATALE LA BALENA,PISTOIA,PISTOIA,VIA BASSA DELLA VERGINE 71,SCUOLA INFANZIA,https://www.icraffaellopt.edu.it/,YouTube: https://www.youtube.com/channel/UCcPLvA8a_IVG8RO7LChF9jA
+ARAA82902E,CORSALONE,CHIUSI DELLA VERNA,AREZZO,VIA A. FANFANI 12,SCUOLA INFANZIA,https://icscastelfocognano.edu.it/,
+FIAA87201G,INFANZIA CORTENUOVA,EMPOLI,FIRENZE,VIA ARNOVECCHIO 11,SCUOLA INFANZIA,https://www.istitutocomprensivoempoliest.edu.it/,
+FIAA85502V,"""SANDRO PERTINI""",FIRENZE,FIRENZE,VIA ISONZO 21,SCUOLA INFANZIA,https://www.icbotticelli.edu.it/,
+LUAA82902T,ARCOBALENO - CAPOLUOGO,CAMAIORE,LUCCA,VIA ANDREUCCETTI 16,SCUOLA INFANZIA,https://camaiore1.edu.it/,Facebook: https://www.facebook.com/ICCamaiore1 ; YouTube: https://www.youtube.com/channel/UC-v7pCGE90TFszyvk-uapiQ ; Instagram: https://www.instagram.com/ic_camaiore1
+ARAA833015,"""IL GIROTONDO""",LUCIGNANO,AREZZO,LOC.PIEVE VECCHIA,SCUOLA INFANZIA,https://iclucignano.edu.it/,
+SIAA80403B,SCUOLA INFANZIA PETROIO,TREQUANDA,SIENA,VIA SALIMBENI2,SCUOLA INFANZIA,https://ictorrita.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100064299243616&is_tour_dismissed=true
+SIAA82605A,SAN GIMIGNANO,SAN GIMIGNANO,SIENA,VIA DELFO GIACHI 3,SCUOLA INFANZIA,https://www.comprensivo2poggibonsi.edu.it/,
+FIAA82603X,ZANOBI DA STRADA,GREVE IN CHIANTI,FIRENZE,VIA PALMIRO TOGLIATTI 25,SCUOLA INFANZIA,https://www.comprensivogreve.it/,Instagram: https://www.instagram.com/i.c.greveinchianti
+FIAA82602V,S.POLO ALICE STURIALE,GREVE IN CHIANTI,FIRENZE,VIA PIPPO SPANO 8,SCUOLA INFANZIA,https://www.comprensivogreve.it/,Instagram: https://www.instagram.com/i.c.greveinchianti
+FIAA87103T,VIA DE GASPERI,CASTELFIORENTINO,FIRENZE,VIA DE GASPERI 10,SCUOLA INFANZIA,https://www.iccastelfiorentino.edu.it/,
+FIAA85001P,BOCCACCIO,FIRENZE,FIRENZE,VICOLO DEL CIONFO 3,SCUOLA INFANZIA,https://www.iclecure.edu.it/,Facebook: https://www.facebook.com/profile.php?id=61559376921223 ; Instagram: https://www.instagram.com/istitutocomprensivolecure
+FIAA84901E,"GIOTTO""",FIRENZE,FIRENZE,VIA LUCA LANDUCCI 50,SCUOLA INFANZIA,https://www.comprensivomasaccio.edu.it/,
+PIAA82202A,ANGELICA,MONTOPOLI IN VAL D'ARNO,PISA,VIA LAZIO,SCUOLA INFANZIA,https://www.comprensivogalileimontopoli.it/,
+PIAA84205P,SAN LINO,VOLTERRA,PISA,VIA SAN LINO 18,SCUOLA INFANZIA,https://icsvolterra.edu.it/,
+FIAA82703Q,"""BRUNO MUNARI""",CALENZANO,FIRENZE,VIA A. DA SETTIMELLO 90,SCUOLA INFANZIA,https://www.iccalenzano.edu.it/,Facebook: https://www.facebook.com/profile.php?id=100075882026994
+SIAA81601G,VIA AVIGNONE,SIENA,SIENA,VIA AVIGNONE 1,SCUOLA INFANZIA,https://ceccoangiolieri3.edu.it/,
+FIAA87703R,IL GIROTONDO,FUCECCHIO,FIRENZE,VIA TRENTO 184,SCUOLA INFANZIA,https://iccomprensivofucecchio.edu.it/,
